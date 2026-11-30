@@ -44,6 +44,16 @@
    "id": "arafa",
    "name_ar": "عرفة ماركت",
    "name_en": "Arafa Market"
+  },
+  {
+   "id": "zaher",
+   "name_ar": "زاهر ماركت",
+   "name_en": "Zaher Market"
+  },
+  {
+   "id": "abusaleh",
+   "name_ar": "أبو صالح",
+   "name_en": "Abu Saleh Dairy Market"
   }
  ],
  "categories": [
@@ -346,6 +356,64 @@
     "https://www.filloffer.com/storage/magazines/1/19/2439/g20261130062246elap/page-12.webp",
     "https://www.filloffer.com/storage/magazines/1/19/2439/g20261130062246elap/page-13.webp",
     "https://www.filloffer.com/storage/magazines/1/19/2439/g20261130062246elap/page-14.webp"
+   ]
+  },
+  {
+   "id": "zaher-444882",
+   "store": "zaher",
+   "title": "عروض زاهر ماركت من 26 نوفمبر حتى 10 ديسمبر 2026 اختيارات للبيت",
+   "valid_from": "2026-11-26",
+   "valid_to": "2026-12-10",
+   "pages": [
+    "https://images.tsawq.net/2026/nov-26/1795725525-63eca152.webp",
+    "https://images.tsawq.net/2026/nov-26/1795725525-764fb5ff.webp",
+    "https://images.tsawq.net/2026/nov-26/1795725525-7eaafe45.webp",
+    "https://images.tsawq.net/2026/nov-26/1795725525-493a15f1.webp",
+    "https://images.tsawq.net/2026/nov-26/1795725525-a702ad10.webp",
+    "https://images.tsawq.net/2026/nov-26/1795725525-7b7d5253.webp",
+    "https://images.tsawq.net/2026/nov-26/1795725525-84841f04.webp",
+    "https://images.tsawq.net/2026/nov-26/1795725525-ea19a1b0.webp",
+    "https://images.tsawq.net/2026/nov-26/1795725525-93e7d3f7.webp",
+    "https://images.tsawq.net/2026/nov-26/1795725525-7477b19b.webp",
+    "https://images.tsawq.net/2026/nov-26/1795725525-fee7d603.webp",
+    "https://images.tsawq.net/2026/nov-26/1795725525-2c43f684.webp",
+    "https://images.tsawq.net/2026/nov-26/1795725525-f0992503.webp",
+    "https://images.tsawq.net/2026/nov-26/1795725525-2af4f72c.webp",
+    "https://images.tsawq.net/2026/nov-26/1795725525-2cea2208.webp",
+    "https://images.tsawq.net/2026/nov-26/1795725525-0a80cfc9.webp",
+    "https://images.tsawq.net/2026/nov-26/1795725525-98fbc747.webp",
+    "https://images.tsawq.net/2026/nov-26/1795725525-fbbeda26.webp",
+    "https://images.tsawq.net/2026/nov-26/1795725525-01215179.webp",
+    "https://images.tsawq.net/2026/nov-26/1795725525-31cc3ea4.webp",
+    "https://images.tsawq.net/2026/nov-26/1795725525-a0d6caec.webp",
+    "https://images.tsawq.net/2026/nov-26/1795725525-989ed1d6.webp"
+   ]
+  },
+  {
+   "id": "abusaleh-444693",
+   "store": "abusaleh",
+   "title": "عروض ماركت ألبان أبو صالح حتى 7 ديسمبر 2026 الجمعة البيضاء",
+   "valid_from": "2026-11-30",
+   "valid_to": "2026-12-07",
+   "pages": [
+    "https://images.tsawq.net/2026/nov-26/1795616771-ef88b4dd.webp",
+    "https://images.tsawq.net/2026/nov-26/1795616771-c13ab586.webp",
+    "https://images.tsawq.net/2026/nov-26/1795616771-3c2c1539.webp",
+    "https://images.tsawq.net/2026/nov-26/1795616771-972312b2.webp",
+    "https://images.tsawq.net/2026/nov-26/1795616771-be36b84c.webp",
+    "https://images.tsawq.net/2026/nov-26/1795616771-3c3faab1.webp",
+    "https://images.tsawq.net/2026/nov-26/1795616771-f5b7a667.webp",
+    "https://images.tsawq.net/2026/nov-26/1795616771-f3df26e5.webp",
+    "https://images.tsawq.net/2026/nov-26/1795616771-e8d5f52e.webp",
+    "https://images.tsawq.net/2026/nov-26/1795616771-f7dcc8e7.webp",
+    "https://images.tsawq.net/2026/nov-26/1795616771-1c26b5b8.webp",
+    "https://images.tsawq.net/2026/nov-26/1795616771-d05ae887.webp",
+    "https://images.tsawq.net/2026/nov-26/1795616771-7218b2bf.webp",
+    "https://images.tsawq.net/2026/nov-26/1795616771-405ab27c.webp",
+    "https://images.tsawq.net/2026/nov-26/1795616771-e51fd749.webp",
+    "https://images.tsawq.net/2026/nov-26/1795616771-7d13cfa2.webp",
+    "https://images.tsawq.net/2026/nov-26/1795616771-6c1e2319.webp",
+    "https://images.tsawq.net/2026/nov-26/1795616771-fe7064f1.webp"
    ]
   }
  ]
