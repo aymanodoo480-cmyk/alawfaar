@@ -44,3 +44,5 @@ nav{grid-column:1;grid-row:1/3;align-self:center;justify-self:start;margin:0}
 .card .badge{align-self:flex-start}.card.hasimg .badge{align-self:auto}
 .card:not(.hasimg){justify-content:center}.card:not(.hasimg) .pr{margin-top:0}.card.hasimg .pr{margin-top:auto}
 .doc{max-width:720px;line-height:1.9}.doc h2{margin-top:8px}.doc a{color:var(--g)}.legal{font-size:.75rem}.legal a{color:#667}header h1 a{display:block}
+
+.ph.nophoto{background:linear-gradient(135deg,#eef6f0,#dfeee3);}
