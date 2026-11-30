@@ -1,0 +1,207 @@
+{
+ "stores": [
+  {
+   "id": "kazyon",
+   "name_ar": "كازيون",
+   "name_en": "Kazyon"
+  },
+  {
+   "id": "carrefour",
+   "name_ar": "كارفور",
+   "name_en": "Carrefour"
+  },
+  {
+   "id": "bim",
+   "name_ar": "بيم",
+   "name_en": "BIM"
+  },
+  {
+   "id": "othaim",
+   "name_ar": "العثيم",
+   "name_en": "Al Othaim"
+  }
+ ],
+ "categories": [
+  {
+   "id": "grocery",
+   "name_ar": "بقالة (أرز، مكرونة، سكر، دقيق)"
+  },
+  {
+   "id": "oils",
+   "name_ar": "زيوت وسمن"
+  },
+  {
+   "id": "dairy",
+   "name_ar": "ألبان وأجبان"
+  },
+  {
+   "id": "drinks",
+   "name_ar": "مشروبات"
+  },
+  {
+   "id": "cleaning",
+   "name_ar": "منظفات وعناية"
+  },
+  {
+   "id": "sauces",
+   "name_ar": "معلبات وصلصة"
+  },
+  {
+   "id": "frozen",
+   "name_ar": "مجمدات"
+  }
+ ],
+ "channel_url": "https://whatsapp.com/channel/0029Vb9a4GoAjPXTq8QNf33a",
+ "fb_url": "https://www.facebook.com/profile.php?id=61575357581041",
+ "flyers": [
+  {
+   "id": "kazyon-2418",
+   "store": "kazyon",
+   "title": "هتكسب دهب فلوس - تحطيم الأسعار",
+   "valid_from": "2026-11-26",
+   "valid_to": "2026-11-30",
+   "pages": [
+    "https://www.filloffer.com/storage/magazines/1/2/2418/g20261126074200iz2k/page-1.webp",
+    "https://www.filloffer.com/storage/magazines/1/2/2418/g20261126074200iz2k/page-2.webp",
+    "https://www.filloffer.com/storage/magazines/1/2/2418/g20261126074200iz2k/page-3.webp",
+    "https://www.filloffer.com/storage/magazines/1/2/2418/g20261126074200iz2k/page-4.webp"
+   ],
+   "source": "filloffer.com (copy, sample)"
+  },
+  {
+   "id": "carrefour-88912",
+   "store": "carrefour",
+   "title": "عروض فريش",
+   "valid_from": "2026-11-30",
+   "valid_to": "2026-12-02",
+   "pages": [
+    "https://cdn.ilofo.com/img/480x640/storage/catalogs/img/88912/fa3f9e03186120b71796017586.jpg",
+    "https://cdn.ilofo.com/img/480x640/storage/catalogs/img/88912/550bc634e28ad9871796017587.jpg",
+    "https://cdn.ilofo.com/img/480x640/storage/catalogs/img/88912/e2570e44a3410c291796017588.jpg",
+    "https://cdn.ilofo.com/img/480x640/storage/catalogs/img/88912/a3de75c20d66ac1d1796017590.jpg"
+   ],
+   "source": "ilofo.com (copy, sample)"
+  },
+  {
+   "id": "kazyon-2441",
+   "store": "kazyon",
+   "title": "عرض اليوم الواحد - هتكسب دهب وفلوس",
+   "valid_from": "2026-11-30",
+   "valid_to": "2026-11-30",
+   "pages": [
+    "https://www.filloffer.com/storage/magazines/1/2/2441/g202611300623109iba/page-1.webp",
+    "https://www.filloffer.com/storage/magazines/1/2/2441/g202611300623109iba/page-2.webp",
+    "https://www.filloffer.com/storage/magazines/1/2/2441/g202611300623109iba/page-3.webp",
+    "https://www.filloffer.com/storage/magazines/1/2/2441/g202611300623109iba/page-4.webp"
+   ]
+  },
+  {
+   "id": "bim-2442",
+   "store": "bim",
+   "title": "عروض الأسبوع - احتياجات البيت",
+   "valid_from": "2026-11-30",
+   "valid_to": "2026-12-07",
+   "pages": [
+    "https://www.filloffer.com/storage/magazines/1/8/2442/g20261130062322dfqr/page-1.webp",
+    "https://www.filloffer.com/storage/magazines/1/8/2442/g20261130062322dfqr/page-2.webp",
+    "https://www.filloffer.com/storage/magazines/1/8/2442/g20261130062322dfqr/page-3.webp",
+    "https://www.filloffer.com/storage/magazines/1/8/2442/g20261130062322dfqr/page-4.webp",
+    "https://www.filloffer.com/storage/magazines/1/8/2442/g20261130062322dfqr/page-5.webp",
+    "https://www.filloffer.com/storage/magazines/1/8/2442/g20261130062322dfqr/page-6.webp",
+    "https://www.filloffer.com/storage/magazines/1/8/2442/g20261130062322dfqr/page-7.webp",
+    "https://www.filloffer.com/storage/magazines/1/8/2442/g20261130062322dfqr/page-8.webp",
+    "https://www.filloffer.com/storage/magazines/1/8/2442/g20261130062322dfqr/page-9.webp",
+    "https://www.filloffer.com/storage/magazines/1/8/2442/g20261130062322dfqr/page-10.webp",
+    "https://www.filloffer.com/storage/magazines/1/8/2442/g20261130062322dfqr/page-11.webp"
+   ]
+  },
+  {
+   "id": "othaim-2392",
+   "store": "othaim",
+   "title": "عروض الزبادي اليوناني",
+   "valid_from": "2026-11-24",
+   "valid_to": "2026-11-30",
+   "pages": [
+    "https://www.filloffer.com/storage/magazines/1/17/2392/g20261124201717tylw/page-1.webp",
+    "https://www.filloffer.com/storage/magazines/1/17/2392/g20261124201717tylw/page-2.webp",
+    "https://www.filloffer.com/storage/magazines/1/17/2392/g20261124201717tylw/page-3.webp"
+   ]
+  },
+  {
+   "id": "carrefour-2440",
+   "store": "carrefour",
+   "title": "عروض أكتر كل يوم",
+   "valid_from": "2026-11-30",
+   "valid_to": "2026-12-02",
+   "pages": [
+    "https://www.filloffer.com/storage/magazines/1/1/2440/g20261130062300gypw/page-1.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2440/g20261130062300gypw/page-2.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2440/g20261130062300gypw/page-3.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2440/g20261130062300gypw/page-4.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2440/g20261130062300gypw/page-5.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2440/g20261130062300gypw/page-6.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2440/g20261130062300gypw/page-7.webp"
+   ]
+  },
+  {
+   "id": "carrefour-2259",
+   "store": "carrefour",
+   "title": "عروض أسعار شير",
+   "valid_from": "2026-11-01",
+   "valid_to": "2026-11-30",
+   "pages": [
+    "https://www.filloffer.com/storage/magazines/1/1/2259/g20261110205118xaeq/page-1.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2259/g20261110205118xaeq/page-2.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2259/g20261110205118xaeq/page-3.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2259/g20261110205118xaeq/page-4.webp"
+   ]
+  },
+  {
+   "id": "othaim-2310",
+   "store": "othaim",
+   "title": "عروض المنظفات",
+   "valid_from": "2026-11-15",
+   "valid_to": "2026-11-30",
+   "pages": [
+    "https://www.filloffer.com/storage/magazines/1/17/2310/g202611150833372jkl/page-1.webp",
+    "https://www.filloffer.com/storage/magazines/1/17/2310/g202611150833372jkl/page-2.webp",
+    "https://www.filloffer.com/storage/magazines/1/17/2310/g202611150833372jkl/page-3.webp"
+   ]
+  },
+  {
+   "id": "carrefour-2387",
+   "store": "carrefour",
+   "title": "عروض كارفور فرايداي للبقالة والعناية",
+   "valid_from": "2026-11-23",
+   "valid_to": "2026-12-01",
+   "pages": [
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-1.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-2.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-3.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-4.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-5.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-6.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-7.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-8.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-9.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-10.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-11.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-12.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-13.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-14.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-15.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-16.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-17.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-18.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-19.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-20.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-21.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-22.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-23.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-24.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-25.webp",
+    "https://www.filloffer.com/storage/magazines/1/1/2387/g20261123193429uohq/page-26.webp"
+   ]
+  }
+ ]
+}

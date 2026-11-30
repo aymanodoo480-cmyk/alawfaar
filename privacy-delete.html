@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حذف البيانات | الأوفر</title>
+<link rel="icon" type="image/png" href="assets/favicon-64.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png"><link rel="stylesheet" href="style.css"></head><body>
+<header><h1><a href="./"><img class="logo" src="assets/logo-light.png" alt="الأوفر"></a></h1><p>كل عروض السوبر ماركت في مكان واحد</p></header>
+<main class="doc"><h2>حذف البيانات</h2>
+<p>الموقع لا يحتفظ بأي حسابات أو بيانات شخصية، فلا يوجد شيء يلزم حذفه من الموقع.</p>
+<ul><li>للخروج من قناة واتساب: افتح <a class="wal" href="https://whatsapp.com/channel/0029Vb9a4GoAjPXTq8QNf33a">القناة</a> واضغط على إلغاء المتابعة، وتتم المغادرة فورا.</li>
+<li>لو تريد حذف أي شيء آخر يخصك، أو عندك طلب بخصوص بياناتك، راسلنا على <a class="fbl" href="https://www.facebook.com/profile.php?id=61575357581041">صفحتنا على فيسبوك</a> وسنتعامل معه.</li></ul>
+<p><a href="./">← العودة إلى العروض</a></p></main>
+<footer>الأسعار حسب مجلات العروض ومتاحة لفترة محدودة. راجع المتجر قبل الشراء.<br><span class="legal"><a href="privacy.html">سياسة الخصوصية</a> · <a href="terms.html">شروط الاستخدام</a> · <a href="privacy-delete.html">حذف البيانات</a></span></footer>
+<script>fetch('data/flyers.json').then(r=>r.json()).then(f=>{if(f.fb_url)document.querySelectorAll('a.fbl').forEach(a=>a.href=f.fb_url);if(f.channel_url)document.querySelectorAll('a.wal').forEach(a=>a.href=f.channel_url)}).catch(()=>{})</script>
+</body></html>

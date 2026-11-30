@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سياسة الخصوصية | الأوفر</title>
+<link rel="icon" type="image/png" href="assets/favicon-64.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png"><link rel="stylesheet" href="style.css"></head><body>
+<header><h1><a href="./"><img class="logo" src="assets/logo-light.png" alt="الأوفر"></a></h1><p>كل عروض السوبر ماركت في مكان واحد</p></header>
+<main class="doc"><h2>سياسة الخصوصية</h2>
+<p>الأوفر موقع مجاني يجمع عروض السوبر ماركت التي تنشرها المتاجر نفسها في مجلاتها.</p>
+<ul><li>الموقع لا فيه حسابات ولا تسجيل دخول، ولا يطلب منك أي بيانات شخصية.</li>
+<li>لا نستخدم كوكيز أو أدوات تتبع. أي ملفات تقنية تكون من الاستضافة فقط لتشغيل الموقع.</li>
+<li>قناة واتساب اختيارية. تنضم لها بنفسك، وتقدر تغادرها في أي وقت من داخل واتساب.</li></ul>
+<p>لو عندك أي سؤال، راسلنا على <a class="fbl" href="https://www.facebook.com/profile.php?id=61575357581041">صفحتنا على فيسبوك</a>.</p>
+<p><a href="./">← العودة إلى العروض</a></p></main>
+<footer>الأسعار حسب مجلات العروض ومتاحة لفترة محدودة. راجع المتجر قبل الشراء.<br><span class="legal"><a href="privacy.html">سياسة الخصوصية</a> · <a href="terms.html">شروط الاستخدام</a> · <a href="privacy-delete.html">حذف البيانات</a></span></footer>
+<script>fetch('data/flyers.json').then(r=>r.json()).then(f=>{if(f.fb_url)document.querySelectorAll('a.fbl').forEach(a=>a.href=f.fb_url);if(f.channel_url)document.querySelectorAll('a.wal').forEach(a=>a.href=f.channel_url)}).catch(()=>{})</script>
+</body></html>
