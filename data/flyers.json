@@ -39,6 +39,11 @@
    "id": "panda",
    "name_ar": "بنده",
    "name_en": "Panda"
+  },
+  {
+   "id": "arafa",
+   "name_ar": "عرفة ماركت",
+   "name_en": "Arafa Market"
   }
  ],
  "categories": [
@@ -318,6 +323,29 @@
     "https://images.tsawq.net/2026/nov-26/1795980857-f4cfe53c.webp",
     "https://images.tsawq.net/2026/nov-26/1795980857-a03f3785.webp",
     "https://images.tsawq.net/2026/nov-26/1795980857-47143aa4.webp"
+   ]
+  },
+  {
+   "id": "arafa-2439",
+   "store": "arafa",
+   "title": "عروض نوفمبر من عرفة ماركت من 28 نوفمبر حتى 3 ديسمبر 2026",
+   "valid_from": "2026-11-28",
+   "valid_to": "2026-12-03",
+   "pages": [
+    "https://www.filloffer.com/storage/magazines/1/19/2439/g20261130062246elap/page-1.webp",
+    "https://www.filloffer.com/storage/magazines/1/19/2439/g20261130062246elap/page-2.webp",
+    "https://www.filloffer.com/storage/magazines/1/19/2439/g20261130062246elap/page-3.webp",
+    "https://www.filloffer.com/storage/magazines/1/19/2439/g20261130062246elap/page-4.webp",
+    "https://www.filloffer.com/storage/magazines/1/19/2439/g20261130062246elap/page-5.webp",
+    "https://www.filloffer.com/storage/magazines/1/19/2439/g20261130062246elap/page-6.webp",
+    "https://www.filloffer.com/storage/magazines/1/19/2439/g20261130062246elap/page-7.webp",
+    "https://www.filloffer.com/storage/magazines/1/19/2439/g20261130062246elap/page-8.webp",
+    "https://www.filloffer.com/storage/magazines/1/19/2439/g20261130062246elap/page-9.webp",
+    "https://www.filloffer.com/storage/magazines/1/19/2439/g20261130062246elap/page-10.webp",
+    "https://www.filloffer.com/storage/magazines/1/19/2439/g20261130062246elap/page-11.webp",
+    "https://www.filloffer.com/storage/magazines/1/19/2439/g20261130062246elap/page-12.webp",
+    "https://www.filloffer.com/storage/magazines/1/19/2439/g20261130062246elap/page-13.webp",
+    "https://www.filloffer.com/storage/magazines/1/19/2439/g20261130062246elap/page-14.webp"
    ]
   }
  ]
