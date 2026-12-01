@@ -1,4 +1,12 @@
 {
-  "add": [],
+  "add": [
+    {
+      "store": "kazyon",
+      "name_ar": "اختبار",
+      "price": 1,
+      "valid_to": "2026-12-02",
+      "category": "grocery"
+    }
+  ],
   "hide": []
 }
