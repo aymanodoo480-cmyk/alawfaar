@@ -3,27 +3,33 @@
 <style>
 body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;margin:0;background:#f4f7f4;color:#12261a}
 header{background:#12261a;color:#fff;padding:14px 16px;font-weight:700;font-size:1.1rem}
-main{max-width:640px;margin:0 auto;padding:14px}
+main{max-width:680px;margin:0 auto;padding:10px}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:4px 0}.tabs button{margin:0;background:#dfe8e1;color:#12261a;padding:9px 13px;font-size:.92rem;white-space:nowrap}.tabs button.on{background:#1b8a3f;color:#fff}
 .box{background:#fff;border-radius:12px;padding:14px;margin:12px 0;box-shadow:0 1px 4px #0002}
 h2{font-size:1.05rem;margin:0 0 10px}
 label{display:block;margin:8px 0 3px;font-size:.9rem}
 input,select{width:100%;box-sizing:border-box;padding:10px;border:1px solid #bcc8bf;border-radius:8px;font-size:1rem;font-family:inherit}
 button{background:#1b8a3f;color:#fff;border:0;border-radius:10px;padding:11px 16px;font-size:1rem;font-weight:700;margin-top:12px;cursor:pointer;font-family:inherit}
-button.red{background:#c0392b;padding:6px 12px;margin:0;font-size:.85rem}button.gray{background:#667;padding:6px 12px;margin:0;font-size:.85rem}
-.row{display:flex;gap:8px;align-items:center;justify-content:space-between;border-bottom:1px solid #e3e9e4;padding:8px 0;font-size:.92rem}
+button.red{background:#c0392b;padding:6px 12px;margin:0;font-size:.85rem}button.gray{background:#667;padding:6px 12px;margin:0;font-size:.85rem}button.blue{background:#2563b8;padding:6px 12px;margin:0;font-size:.85rem}
+.row{display:flex;gap:8px;align-items:center;justify-content:space-between;border-bottom:1px solid #e3e9e4;padding:8px 0;font-size:.92rem}.row .b{display:flex;gap:6px;flex-shrink:0}
+.sw{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #e3e9e4}.sw button{margin:0;min-width:92px}.sw button.offb{background:#c0392b}
 .msg{padding:10px;border-radius:8px;margin:10px 0}.ok{background:#dff5e5}.err{background:#fde3df}
-small{color:#556}
+small{color:#556}.ed{background:#f1f6f2;border-radius:10px;padding:10px;margin:8px 0}
 </style></head><body><header>إدارة الأوفر</header><main>
-<div id="msg"></div>
+<div id="msg" hidden></div>
 <div id="setup" class="box" hidden>
 <h2>أول مرة: اربط الصفحة بحساب GitHub</h2>
 <p>الصق هنا التوكن اللي عملته من GitHub. بيتخزن على الموبايل ده بس، ومش بيتبعت لأي حد غير GitHub.</p>
 <label for="tok">التوكن</label><input id="tok" dir="ltr" type="password" autocomplete="off" placeholder="github_pat_...">
 <button id="tokgo">ربط</button></div>
 <div id="app" hidden>
-<div class="box"><h2>إضافة عرض</h2>
+<div class="tabs"><button data-p="p1" class="on">العروض</button><button data-p="p2">المتاجر</button><button data-p="p3">النصوص والروابط</button><button data-p="p4">التحديث التلقائي</button></div>
+
+<div id="p1">
+<div class="box"><h2>تعديل أو إخفاء عرض</h2><label>ابحث باسم المنتج</label><input id="q" placeholder="اكتب جزء من الاسم"><div id="found"></div></div>
+<div class="box"><h2>إضافة عرض جديد</h2>
 <label>السوبر ماركت</label><select id="store"></select>
-<label>اسم المنتج (كما يظهر للناس)</label><input id="name" placeholder="مثال: زيت عباد الشمس 1 لتر">
+<label>اسم المنتج</label><input id="name" placeholder="مثال: زيت عباد الشمس 1 لتر">
 <label>الماركة (اختياري)</label><input id="brand">
 <label>القسم</label><select id="cat"></select>
 <label>السعر الحالي (جنيه)</label><input id="price" inputmode="decimal">
@@ -31,29 +37,75 @@ small{color:#556}
 <label>العرض ساري لحد تاريخ</label><input id="to" type="date">
 <button id="add">إضافة العرض</button></div>
 <div class="box"><h2>العروض اللي أضفتها</h2><div id="mine"></div></div>
-<div class="box"><h2>إخفاء عرض من الموقع</h2><label>ابحث باسم المنتج</label><input id="q" placeholder="اكتب جزء من الاسم"><div id="found"></div>
-<h2 style="margin-top:14px">العروض المخفية</h2><div id="hid"></div></div>
-<div class="box"><button class="gray" id="logout">فصل الحساب من الموبايل ده</button><br><small>التعديلات بتظهر على الموقع خلال دقيقة تقريبًا.</small></div>
+<div class="box"><h2>العروض المعدّلة</h2><div id="edited"></div><h2 style="margin-top:14px">العروض المخفية</h2><div id="hid"></div></div>
+</div>
+
+<div id="p2" hidden><div class="box"><h2>المتاجر</h2><small>إخفاء متجر بيشيله وكل عروضه من الصفحة الرئيسية. تغيير الاسم بيظهر في القوايم والبطاقات.</small><div id="stores"></div></div></div>
+
+<div id="p3" hidden><div class="box"><h2>نصوص الصفحة الرئيسية</h2>
+<label>الجملة تحت اللوجو</label><input id="t_tag"><label>الملاحظة فوق العروض (سيبها فاضية لو عايز تخفيها)</label><input id="t_note"><small id="t_hint"></small>
+<h2 style="margin-top:16px">الروابط</h2>
+<label>رابط قناة الواتساب</label><input id="l_ch" dir="ltr"><label>رابط صفحة الفيسبوك</label><input id="l_fb" dir="ltr">
+<button id="savetx">حفظ النصوص والروابط</button><br><button class="gray" id="resettx">رجوع للإعدادات الأصلية</button></div></div>
+
+<div id="p4" hidden><div class="box"><h2>التحديث التلقائي</h2><small>التشغيلة الساعة ٨ الصبح و٩ بالليل. لو قفلته مش هيسحب مجلات جديدة ولا ينشر على الموقع تلقائي، والموقع يفضل زي ما هو.</small>
+<div class="sw"><span id="s_au_t"></span><button id="s_au"></button></div>
+<div class="sw"><span id="s_fb_t"></span><button id="s_fb"></button></div>
+<small>تعديلاتك اليدوية (الصفحة دي) شغالة سواء التحديث التلقائي شغال أو لأ.</small></div></div>
+
+<div class="box"><button class="gray" id="logout">فصل الحساب من الموبايل ده</button><br><small>التعديلات بتظهر على الموقع خلال دقيقة تقريبًا (الصفحة الرئيسية). صفحات المتاجر الثابتة بتتحدث مع التشغيلة الجاية.</small></div>
 </div></main>
 <script src="core.js"></script>
 <script>
-const $=s=>document.querySelector(s);let T=localStorage.getItem('alawfaar_gh'),D=null,SHA=null,ST=[],CT=[],OF=[];
+const $=s=>document.querySelector(s);let T=localStorage.getItem('alawfaar_gh'),D=null,MS=null,S=null,SS=null,ST=[],CT=[],OF=[],OPEN=null;
+const MP='data/manual.json',SP='data/settings.json';
 const msg=(t,c)=>{const m=$('#msg');m.textContent=t;m.className='msg '+(c||'ok');m.hidden=!t};
 const el=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e};
-const sn=id=>(ST.find(s=>s.id===id)||{}).name_ar||id;
-async function save(m){try{SHA=await ghSave(T,D,SHA,m);msg('تم الحفظ. هيظهر على الموقع خلال دقيقة تقريبًا.');draw()}catch(e){msg(e.message,'err');try{const l=await ghLoad(T);D=l.data;SHA=l.sha;draw()}catch(_){}}}
-function draw(){const mine=$('#mine');mine.textContent='';if(!D.add.length)mine.append(el('small','لسه مفيش عروض مضافة'));D.add.forEach((a,i)=>{const r=el('div',null,'row');r.append(el('span',sn(a.store)+' | '+a.name_ar+' | '+a.price+' ج | لحد '+a.valid_to));const b=el('button','حذف','red');b.onclick=()=>{D.add.splice(i,1);save('حذف عرض يدوي')};r.append(b);mine.append(r)});
-const h=$('#hid');h.textContent='';if(!D.hide.length)h.append(el('small','مفيش عروض مخفية'));D.hide.forEach((x,i)=>{const o=OF.find(o=>String(o.id)===String(x));const r=el('div',null,'row');r.append(el('span',o?o.name_ar:x));const b=el('button','إرجاع','gray');b.onclick=()=>{D.hide.splice(i,1);save('إرجاع عرض')};r.append(b);h.append(r)});drawFound()}
-function drawFound(){const f=$('#found');f.textContent='';const q=$('#q').value.trim();if(q.length<2)return;const today=new Date().toLocaleDateString('en-CA',{timeZone:'Africa/Cairo'});OF.filter(o=>o.valid_to>=today&&o.name_ar.includes(q)&&!D.hide.map(String).includes(String(o.id))).slice(0,15).forEach(o=>{const r=el('div',null,'row');r.append(el('span',sn(o.store)+' | '+o.name_ar+' | '+o.price+' ج'));const b=el('button','إخفاء','red');b.onclick=()=>{D.hide.push(o.id);save('إخفاء عرض')};r.append(b);f.append(r)})}
-async function start(){try{await ghCheck(T);const[fl,of,l]=await Promise.all([fetch('../data/flyers.json').then(r=>r.json()),fetch('../data/offers.json').then(r=>r.json()),ghLoad(T)]);ST=fl.stores;CT=fl.categories;OF=of.offers;D=l.data;SHA=l.sha;
+const sn=id=>{const o=(D&&D.stores[id])||{};return o.name_ar||(ST.find(s=>s.id===id)||{}).name_ar||id};
+const today=()=>new Date().toLocaleDateString('en-CA',{timeZone:'Africa/Cairo'});
+async function saveM(m){try{MS=await ghSave(T,MP,D,MS,m);msg('تم الحفظ. هيظهر على الموقع خلال دقيقة تقريبًا.');drawAll()}catch(e){msg(e.message,'err');try{const l=await ghLoad(T,MP);D=l.data;MS=l.sha;drawAll()}catch(_){}}}
+async function saveS(m){try{SS=await ghSave(T,SP,S,SS,m);msg('تم الحفظ. التشغيلة الجاية هتلتزم بالإعداد ده.');drawSettings()}catch(e){msg(e.message,'err');try{const l=await ghLoad(T,SP);S=l.data;SS=l.sha;drawSettings()}catch(_){}}}
+function field(lbl,id,val,type){const w=el('div');w.append(el('label',lbl));const i=el('input');i.id=id;if(type)i.type=type;i.value=val==null?'':val;if(type!=='date'&&type!=='text'&&type)i.inputMode='decimal';w.append(i);return w}
+function drawFound(){const f=$('#found');f.textContent='';const q=$('#q').value.trim();if(q.length<2)return;
+ OF.filter(o=>o.valid_to>=today()&&o.name_ar.includes(q)).slice(0,12).forEach(o=>{const e=D.edit[String(o.id)]||{};const hidden=D.hide.map(String).includes(String(o.id));const r=el('div',null,'row');r.append(el('span',sn(o.store)+' | '+(e.name_ar||o.name_ar)+' | '+(e.price||o.price)+' ج'+(hidden?' (مخفي)':'')));
+  const b=el('div',null,'b');const eb=el('button','تعديل','blue');eb.onclick=()=>{OPEN=OPEN===o.id?null:o.id;drawFound()};b.append(eb);
+  if(!hidden){const hb=el('button','إخفاء','red');hb.onclick=()=>{D.hide.push(o.id);saveM('إخفاء عرض')};b.append(hb)}r.append(b);f.append(r);
+  if(OPEN===o.id){const ed=el('div',null,'ed');const cur=Object.assign({},o,e);
+   ed.append(field('الاسم','e_name',cur.name_ar,'text'),field('الماركة','e_brand',cur.brand||'','text'),field('السعر الحالي','e_price',cur.price,'number'),field('السعر قبل الخصم (فاضي = بدون خصم)','e_old',cur.old_price||'','number'),field('ينتهي في','e_to',cur.valid_to,'date'));
+   const lc=el('label','القسم');const sel=el('select');sel.id='e_cat';CT.forEach(c=>{const op=el('option',c.name_ar);op.value=c.id;if(c.id===cur.category)op.selected=true;sel.append(op)});ed.append(lc,sel);
+   const sv=el('button','حفظ التعديل');sv.onclick=()=>{const p=parseFloat($('#e_price').value),ol=parseFloat($('#e_old').value),n=$('#e_name').value.trim();if(!n||!(p>0))return msg('الاسم والسعر مطلوبين','err');if($('#e_old').value&&!(ol>p))return msg('السعر قبل الخصم لازم يكون أكبر من الحالي','err');if(!$('#e_to').value)return msg('اختار تاريخ','err');
+    D.edit[String(o.id)]={name_ar:n,brand:$('#e_brand').value.trim(),price:p,old_price:ol>p?ol:0,valid_to:$('#e_to').value,category:$('#e_cat').value};OPEN=null;saveM('تعديل عرض: '+n)};ed.append(sv);
+   if(D.edit[String(o.id)]){const rv=el('button','إلغاء التعديل (رجوع للأصلي)','gray');rv.onclick=()=>{delete D.edit[String(o.id)];OPEN=null;saveM('إلغاء تعديل')};ed.append(rv)}
+   f.append(ed)}})}
+function drawAll(){const mine=$('#mine');mine.textContent='';if(!D.add.length)mine.append(el('small','لسه مفيش عروض مضافة'));D.add.forEach((a,i)=>{const r=el('div',null,'row');r.append(el('span',sn(a.store)+' | '+a.name_ar+' | '+a.price+' ج | لحد '+a.valid_to));const b=el('button','حذف','red');b.onclick=()=>{D.add.splice(i,1);saveM('حذف عرض يدوي')};r.append(b);mine.append(r)});
+ const h=$('#hid');h.textContent='';if(!D.hide.length)h.append(el('small','مفيش عروض مخفية'));D.hide.forEach((x,i)=>{const o=OF.find(o=>String(o.id)===String(x));const r=el('div',null,'row');r.append(el('span',o?o.name_ar:x));const b=el('button','إرجاع','gray');b.onclick=()=>{D.hide.splice(i,1);saveM('إرجاع عرض')};r.append(b);h.append(r)});
+ const e=$('#edited');e.textContent='';const ks=Object.keys(D.edit);if(!ks.length)e.append(el('small','مفيش عروض معدّلة'));ks.forEach(k=>{const o=OF.find(o=>String(o.id)===k);const r=el('div',null,'row');r.append(el('span',D.edit[k].name_ar||(o&&o.name_ar)||k));const b=el('button','إلغاء التعديل','gray');b.onclick=()=>{delete D.edit[k];saveM('إلغاء تعديل')};r.append(b);e.append(r)});
+ drawFound();
+ const st=$('#stores');st.textContent='';ST.forEach(s=>{const o=D.stores[s.id]||{};const r=el('div',null,'row');const i=el('input');i.value=o.name_ar||s.name_ar;i.style.flex='1';const b=el('div',null,'b');
+  const sv=el('button','حفظ الاسم','blue');sv.onclick=()=>{const v=i.value.trim();const c=Object.assign({},D.stores[s.id]);if(v&&v!==s.name_ar)c.name_ar=v;else delete c.name_ar;if(c.name_ar||c.hidden)D.stores[s.id]=c;else delete D.stores[s.id];saveM('اسم متجر')};
+  const hb=el('button',o.hidden?'إظهار':'إخفاء',o.hidden?'gray':'red');hb.onclick=()=>{const c=Object.assign({},D.stores[s.id]);if(o.hidden)delete c.hidden;else c.hidden=true;if(c.name_ar||c.hidden)D.stores[s.id]=c;else delete D.stores[s.id];saveM('ظهور متجر')};
+  b.append(sv,hb);r.append(i,b);st.append(r)});
+ $('#t_tag').value=D.texts.tagline||'';$('#t_note').value='note' in D.texts?D.texts.note:ORIGNOTE;$('#t_hint').textContent='لو سيبت الجملة فاضية بيرجع النص الأصلي. الملاحظة الأصلية: '+(ORIGNOTE||'—');$('#l_ch').value=D.links.channel_url||'';$('#l_fb').value=D.links.fb_url||''}
+function drawSettings(){const au=S.auto_update!==false,fb=S.facebook_post!==false;
+ $('#s_au_t').textContent='التحديث التلقائي للعروض: '+(au?'شغال':'متوقف');$('#s_au').textContent=au?'إيقاف':'تشغيل';$('#s_au').className=au?'offb':'';
+ $('#s_fb_t').textContent='النشر التلقائي على فيسبوك: '+(fb?'شغال':'متوقف');$('#s_fb').textContent=fb?'إيقاف':'تشغيل';$('#s_fb').className=fb?'offb':''}
+let ORIGNOTE='';
+async function start(){try{await ghCheck(T);const[fl,of,l,l2]=await Promise.all([fetch('../data/flyers.json').then(r=>r.json()),fetch('../data/offers.json').then(r=>r.json()),ghLoad(T,MP),ghLoad(T,SP)]);ST=fl.stores;CT=fl.categories;OF=of.offers;ORIGNOTE=of.note||'';D=l.data;MS=l.sha;S=l2.data;SS=l2.sha;
 $('#store').replaceChildren(...ST.map(s=>{const o=el('option',s.name_ar);o.value=s.id;return o}));$('#cat').replaceChildren(...CT.map(c=>{const o=el('option',c.name_ar);o.value=c.id;return o}));
-const d=new Date(Date.now()+7*864e5);$('#to').value=d.toLocaleDateString('en-CA',{timeZone:'Africa/Cairo'});
-$('#setup').hidden=true;$('#app').hidden=false;msg('');draw()}catch(e){msg(e.message,'err');localStorage.removeItem('alawfaar_gh');T=null;$('#setup').hidden=false;$('#app').hidden=true}}
+$('#to').value=new Date(Date.now()+7*864e5).toLocaleDateString('en-CA',{timeZone:'Africa/Cairo'});
+$('#setup').hidden=true;$('#app').hidden=false;msg('');drawAll();drawSettings()}catch(e){msg(e.message,'err');localStorage.removeItem('alawfaar_gh');T=null;$('#setup').hidden=false;$('#app').hidden=true}}
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));['p1','p2','p3','p4'].forEach(p=>$('#'+p).hidden=p!==b.dataset.p)});
 $('#tokgo').onclick=()=>{const v=$('#tok').value.trim();if(!v)return;T=v;localStorage.setItem('alawfaar_gh',v);$('#tok').value='';start()};
 $('#logout').onclick=()=>{localStorage.removeItem('alawfaar_gh');location.reload()};
 $('#q').oninput=drawFound;
+$('#s_au').onclick=()=>{S.auto_update=!(S.auto_update!==false);saveS('التحديث التلقائي: '+(S.auto_update?'تشغيل':'إيقاف'))};
+$('#s_fb').onclick=()=>{S.facebook_post=!(S.facebook_post!==false);saveS('النشر على فيسبوك: '+(S.facebook_post?'تشغيل':'إيقاف'))};
+$('#savetx').onclick=()=>{const u=v=>/^https:\/\/[^\s]+$/.test(v);const ch=$('#l_ch').value.trim(),fb=$('#l_fb').value.trim();if((ch&&!u(ch))||(fb&&!u(fb)))return msg('الرابط لازم يبدأ بـ https://','err');
+ const tx={};if($('#t_tag').value.trim())tx.tagline=$('#t_tag').value.trim();if($('#t_note').value!==ORIGNOTE&&($('#t_note').value||'note' in D.texts||ORIGNOTE))tx.note=$('#t_note').value.trim();
+ D.texts=tx;const lk={};if(ch)lk.channel_url=ch;if(fb)lk.fb_url=fb;D.links=lk;saveM('نصوص وروابط')};
+$('#resettx').onclick=()=>{D.texts={};D.links={};saveM('رجوع للنصوص الأصلية')};
 $('#add').onclick=()=>{const p=parseFloat($('#price').value.replace(',','.')),o=parseFloat(($('#old').value||'').replace(',','.')),n=$('#name').value.trim(),to=$('#to').value;
 if(!n)return msg('اكتب اسم المنتج','err');if(!(p>0))return msg('اكتب السعر الحالي','err');if(!to)return msg('اختار تاريخ نهاية العرض','err');if($('#old').value&&!(o>p))return msg('السعر قبل الخصم لازم يكون أكبر من السعر الحالي','err');
-const a={store:$('#store').value,name_ar:n,brand:$('#brand').value.trim(),category:$('#cat').value,price:p,valid_to:to};if(o>p)a.old_price=o;D.add.push(a);['name','brand','price','old'].forEach(k=>$('#'+k).value='');save('إضافة عرض يدوي: '+n)};
+const a={store:$('#store').value,name_ar:n,brand:$('#brand').value.trim(),category:$('#cat').value,price:p,valid_to:to};if(o>p)a.old_price=o;D.add.push(a);['name','brand','price','old'].forEach(k=>$('#'+k).value='');saveM('إضافة عرض: '+n)};
 if(T)start();else $('#setup').hidden=false;
 </script></body></html>
