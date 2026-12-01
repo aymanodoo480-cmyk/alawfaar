@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>إدارة الأوفر</title>
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;margin:0;background:#f4f7f4;color:#12261a}
+header{background:#12261a;color:#fff;padding:14px 16px;font-weight:700;font-size:1.1rem}
+main{max-width:640px;margin:0 auto;padding:14px}
+.box{background:#fff;border-radius:12px;padding:14px;margin:12px 0;box-shadow:0 1px 4px #0002}
+h2{font-size:1.05rem;margin:0 0 10px}
+label{display:block;margin:8px 0 3px;font-size:.9rem}
+input,select{width:100%;box-sizing:border-box;padding:10px;border:1px solid #bcc8bf;border-radius:8px;font-size:1rem;font-family:inherit}
+button{background:#1b8a3f;color:#fff;border:0;border-radius:10px;padding:11px 16px;font-size:1rem;font-weight:700;margin-top:12px;cursor:pointer;font-family:inherit}
+button.red{background:#c0392b;padding:6px 12px;margin:0;font-size:.85rem}button.gray{background:#667;padding:6px 12px;margin:0;font-size:.85rem}
+.row{display:flex;gap:8px;align-items:center;justify-content:space-between;border-bottom:1px solid #e3e9e4;padding:8px 0;font-size:.92rem}
+.msg{padding:10px;border-radius:8px;margin:10px 0}.ok{background:#dff5e5}.err{background:#fde3df}
+small{color:#556}
+</style></head><body><header>إدارة الأوفر</header><main>
+<div id="msg"></div>
+<div id="setup" class="box" hidden>
+<h2>أول مرة: اربط الصفحة بحساب GitHub</h2>
+<p>الصق هنا التوكن اللي عملته من GitHub. بيتخزن على الموبايل ده بس، ومش بيتبعت لأي حد غير GitHub.</p>
+<label for="tok">التوكن</label><input id="tok" type="password" autocomplete="off" placeholder="github_pat_...">
+<button id="tokgo">ربط</button></div>
+<div id="app" hidden>
+<div class="box"><h2>إضافة عرض</h2>
+<label>السوبر ماركت</label><select id="store"></select>
+<label>اسم المنتج (كما يظهر للناس)</label><input id="name" placeholder="مثال: زيت عباد الشمس 1 لتر">
+<label>الماركة (اختياري)</label><input id="brand">
+<label>القسم</label><select id="cat"></select>
+<label>السعر الحالي (جنيه)</label><input id="price" inputmode="decimal">
+<label>السعر قبل الخصم (اختياري)</label><input id="old" inputmode="decimal">
+<label>العرض ساري لحد تاريخ</label><input id="to" type="date">
+<button id="add">إضافة العرض</button></div>
+<div class="box"><h2>العروض اللي أضفتها</h2><div id="mine"></div></div>
+<div class="box"><h2>إخفاء عرض من الموقع</h2><label>ابحث باسم المنتج</label><input id="q" placeholder="اكتب جزء من الاسم"><div id="found"></div>
+<h2 style="margin-top:14px">العروض المخفية</h2><div id="hid"></div></div>
+<div class="box"><button class="gray" id="logout">فصل الحساب من الموبايل ده</button><br><small>التعديلات بتظهر على الموقع خلال دقيقة تقريبًا.</small></div>
+</div></main>
+<script src="core.js"></script>
+<script>
+const $=s=>document.querySelector(s);let T=localStorage.getItem('alawfaar_gh'),D=null,SHA=null,ST=[],CT=[],OF=[];
+const msg=(t,c)=>{const m=$('#msg');m.textContent=t;m.className='msg '+(c||'ok');m.hidden=!t};
+const el=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e};
+const sn=id=>(ST.find(s=>s.id===id)||{}).name_ar||id;
+async function save(m){try{SHA=await ghSave(T,D,SHA,m);msg('تم الحفظ. هيظهر على الموقع خلال دقيقة تقريبًا.');draw()}catch(e){msg(e.message,'err');try{const l=await ghLoad(T);D=l.data;SHA=l.sha;draw()}catch(_){}}}
+function draw(){const mine=$('#mine');mine.textContent='';if(!D.add.length)mine.append(el('small','لسه مفيش عروض مضافة'));D.add.forEach((a,i)=>{const r=el('div',null,'row');r.append(el('span',sn(a.store)+' | '+a.name_ar+' | '+a.price+' ج | لحد '+a.valid_to));const b=el('button','حذف','red');b.onclick=()=>{D.add.splice(i,1);save('حذف عرض يدوي')};r.append(b);mine.append(r)});
+const h=$('#hid');h.textContent='';if(!D.hide.length)h.append(el('small','مفيش عروض مخفية'));D.hide.forEach((x,i)=>{const o=OF.find(o=>String(o.id)===String(x));const r=el('div',null,'row');r.append(el('span',o?o.name_ar:x));const b=el('button','إرجاع','gray');b.onclick=()=>{D.hide.splice(i,1);save('إرجاع عرض')};r.append(b);h.append(r)});drawFound()}
+function drawFound(){const f=$('#found');f.textContent='';const q=$('#q').value.trim();if(q.length<2)return;const today=new Date().toLocaleDateString('en-CA',{timeZone:'Africa/Cairo'});OF.filter(o=>o.valid_to>=today&&o.name_ar.includes(q)&&!D.hide.map(String).includes(String(o.id))).slice(0,15).forEach(o=>{const r=el('div',null,'row');r.append(el('span',sn(o.store)+' | '+o.name_ar+' | '+o.price+' ج'));const b=el('button','إخفاء','red');b.onclick=()=>{D.hide.push(o.id);save('إخفاء عرض')};r.append(b);f.append(r)})}
+async function start(){try{await ghCheck(T);const[fl,of,l]=await Promise.all([fetch('../data/flyers.json').then(r=>r.json()),fetch('../data/offers.json').then(r=>r.json()),ghLoad(T)]);ST=fl.stores;CT=fl.categories;OF=of.offers;D=l.data;SHA=l.sha;
+$('#store').replaceChildren(...ST.map(s=>{const o=el('option',s.name_ar);o.value=s.id;return o}));$('#cat').replaceChildren(...CT.map(c=>{const o=el('option',c.name_ar);o.value=c.id;return o}));
+const d=new Date(Date.now()+7*864e5);$('#to').value=d.toLocaleDateString('en-CA',{timeZone:'Africa/Cairo'});
+$('#setup').hidden=true;$('#app').hidden=false;msg('');draw()}catch(e){msg(e.message,'err');localStorage.removeItem('alawfaar_gh');T=null;$('#setup').hidden=false;$('#app').hidden=true}}
+$('#tokgo').onclick=()=>{const v=$('#tok').value.trim();if(!v)return;T=v;localStorage.setItem('alawfaar_gh',v);$('#tok').value='';start()};
+$('#logout').onclick=()=>{localStorage.removeItem('alawfaar_gh');location.reload()};
+$('#q').oninput=drawFound;
+$('#add').onclick=()=>{const p=parseFloat($('#price').value.replace(',','.')),o=parseFloat(($('#old').value||'').replace(',','.')),n=$('#name').value.trim(),to=$('#to').value;
+if(!n)return msg('اكتب اسم المنتج','err');if(!(p>0))return msg('اكتب السعر الحالي','err');if(!to)return msg('اختار تاريخ نهاية العرض','err');if($('#old').value&&!(o>p))return msg('السعر قبل الخصم لازم يكون أكبر من السعر الحالي','err');
+const a={store:$('#store').value,name_ar:n,brand:$('#brand').value.trim(),category:$('#cat').value,price:p,valid_to:to};if(o>p)a.old_price=o;D.add.push(a);['name','brand','price','old'].forEach(k=>$('#'+k).value='');save('إضافة عرض يدوي: '+n)};
+if(T)start();else $('#setup').hidden=false;
+</script></body></html>
