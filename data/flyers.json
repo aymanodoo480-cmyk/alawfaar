@@ -54,6 +54,11 @@
    "id": "abusaleh",
    "name_ar": "أبو صالح",
    "name_en": "Abu Saleh Dairy Market"
+  },
+  {
+   "id": "supeco",
+   "name_ar": "سوبيكو",
+   "name_en": "Supeco"
   }
  ],
  "categories": [
@@ -414,6 +419,23 @@
     "https://images.tsawq.net/2026/nov-26/1795616771-7d13cfa2.webp",
     "https://images.tsawq.net/2026/nov-26/1795616771-6c1e2319.webp",
     "https://images.tsawq.net/2026/nov-26/1795616771-fe7064f1.webp"
+   ]
+  },
+  {
+   "id": "supeco-445285",
+   "store": "supeco",
+   "title": "عروض سوبيكو مصر من 1 حتى 15 ديسمبر 2026 توفير أخر السنة",
+   "valid_from": "2026-12-01",
+   "valid_to": "2026-12-15",
+   "pages": [
+    "https://images.tsawq.net/2026/nov-26/1796069787-386b5903.webp",
+    "https://images.tsawq.net/2026/nov-26/1796069787-6eaf5015.webp",
+    "https://images.tsawq.net/2026/nov-26/1796069787-714614f2.webp",
+    "https://images.tsawq.net/2026/nov-26/1796069787-7f438209.webp",
+    "https://images.tsawq.net/2026/nov-26/1796069787-b9647d6b.webp",
+    "https://images.tsawq.net/2026/nov-26/1796069787-559f99b1.webp",
+    "https://images.tsawq.net/2026/nov-26/1796069787-107ceb89.webp",
+    "https://images.tsawq.net/2026/nov-26/1796069787-14b02a18.webp"
    ]
   }
  ]
