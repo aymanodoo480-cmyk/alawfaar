@@ -59,6 +59,11 @@
    "id": "supeco",
    "name_ar": "سوبيكو",
    "name_en": "Supeco"
+  },
+  {
+   "id": "kheirzaman",
+   "name_ar": "خير زمان",
+   "name_en": "Kheir Zaman"
   }
  ],
  "categories": [
@@ -493,6 +498,36 @@
     "https://www.filloffer.com/storage/magazines/1/17/2373/g20261123143252msuu/page-39.webp",
     "https://www.filloffer.com/storage/magazines/1/17/2373/g20261123143252msuu/page-40.webp",
     "https://www.filloffer.com/storage/magazines/1/17/2373/g20261123143252msuu/page-41.webp"
+   ]
+  },
+  {
+   "id": "kheirzaman-2446",
+   "store": "kheirzaman",
+   "title": "عروض أقوى عروض نهاية السنة من خير زمان",
+   "valid_from": "2026-12-01",
+   "valid_to": "2026-12-15",
+   "pages": [
+    "https://www.filloffer.com/storage/magazines/1/5/2446/g202612011725118xv4/page-1.webp",
+    "https://www.filloffer.com/storage/magazines/1/5/2446/g202612011725118xv4/page-2.webp",
+    "https://www.filloffer.com/storage/magazines/1/5/2446/g202612011725118xv4/page-3.webp",
+    "https://www.filloffer.com/storage/magazines/1/5/2446/g202612011725118xv4/page-4.webp",
+    "https://www.filloffer.com/storage/magazines/1/5/2446/g202612011725118xv4/page-5.webp",
+    "https://www.filloffer.com/storage/magazines/1/5/2446/g202612011725118xv4/page-6.webp",
+    "https://www.filloffer.com/storage/magazines/1/5/2446/g202612011725118xv4/page-7.webp",
+    "https://www.filloffer.com/storage/magazines/1/5/2446/g202612011725118xv4/page-8.webp",
+    "https://www.filloffer.com/storage/magazines/1/5/2446/g202612011725118xv4/page-9.webp",
+    "https://www.filloffer.com/storage/magazines/1/5/2446/g202612011725118xv4/page-10.webp",
+    "https://www.filloffer.com/storage/magazines/1/5/2446/g202612011725118xv4/page-11.webp",
+    "https://www.filloffer.com/storage/magazines/1/5/2446/g202612011725118xv4/page-12.webp",
+    "https://www.filloffer.com/storage/magazines/1/5/2446/g202612011725118xv4/page-13.webp",
+    "https://www.filloffer.com/storage/magazines/1/5/2446/g202612011725118xv4/page-14.webp",
+    "https://www.filloffer.com/storage/magazines/1/5/2446/g202612011725118xv4/page-15.webp",
+    "https://www.filloffer.com/storage/magazines/1/5/2446/g202612011725118xv4/page-16.webp",
+    "https://www.filloffer.com/storage/magazines/1/5/2446/g202612011725118xv4/page-17.webp",
+    "https://www.filloffer.com/storage/magazines/1/5/2446/g202612011725118xv4/page-18.webp",
+    "https://www.filloffer.com/storage/magazines/1/5/2446/g202612011725118xv4/page-19.webp",
+    "https://www.filloffer.com/storage/magazines/1/5/2446/g202612011725118xv4/page-20.webp",
+    "https://www.filloffer.com/storage/magazines/1/5/2446/g202612011725118xv4/page-21.webp"
    ]
   }
  ]

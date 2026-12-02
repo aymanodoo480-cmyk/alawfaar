@@ -20,6 +20,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [زاهر ماركت](https://alawfaar.com/zaher/)
 - [أبو صالح](https://alawfaar.com/abusaleh/)
 - [سوبيكو](https://alawfaar.com/supeco/)
+- [خير زمان](https://alawfaar.com/kheirzaman/)
 
 ## Category pages
 - [عروض البقالة (أرز ومكرونة وسكر ودقيق)](https://alawfaar.com/grocery/)
