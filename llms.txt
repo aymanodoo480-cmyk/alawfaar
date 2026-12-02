@@ -1,0 +1,34 @@
+# الأوفر (Al Awfaar)
+
+> أفضل عروض السوبر ماركت في مصر: عروض حقيقية من مجلات كازيون وكارفور وبيم والعثيم وغيرها في مكان واحد.
+> Real Egyptian supermarket flyer offers (Kazyon, Carrefour, BIM, Al Othaim and more) in one place.
+
+Site: https://alawfaar.com/
+Language: Arabic (ar-EG)
+Update frequency: twice daily (about 08:00 and 21:00 Cairo time)
+Sitemap: https://alawfaar.com/sitemap.xml
+
+## Supermarket pages
+- [كازيون](https://alawfaar.com/kazyon/)
+- [كارفور](https://alawfaar.com/carrefour/)
+- [بيم](https://alawfaar.com/bim/)
+- [العثيم](https://alawfaar.com/othaim/)
+- [أولاد رجب](https://alawfaar.com/awlad-ragab/)
+- [الفرجاني](https://alawfaar.com/alfarjani/)
+- [الهواري](https://alawfaar.com/hawary/)
+- [عرفة ماركت](https://alawfaar.com/arafa/)
+- [زاهر ماركت](https://alawfaar.com/zaher/)
+- [أبو صالح](https://alawfaar.com/abusaleh/)
+- [سوبيكو](https://alawfaar.com/supeco/)
+
+## Category pages
+- [عروض البقالة (أرز ومكرونة وسكر ودقيق)](https://alawfaar.com/grocery/)
+- [عروض الزيوت والسمن](https://alawfaar.com/oils/)
+- [عروض الألبان والأجبان](https://alawfaar.com/dairy/)
+- [عروض المشروبات](https://alawfaar.com/drinks/)
+- [عروض المنظفات والعناية](https://alawfaar.com/cleaning/)
+- [عروض المعلبات والصلصة](https://alawfaar.com/canned-sauces/)
+- [عروض المجمدات](https://alawfaar.com/frozen/)
+
+## Notes
+Prices come from the stores' own printed flyers and are valid for a limited period. Check the store before buying.

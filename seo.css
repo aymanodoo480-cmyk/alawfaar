@@ -1,1 +1,2 @@
+header .brand{grid-column:2;grid-row:1;justify-self:center;align-self:end;margin:0}header .brand a{display:block}.brand .logo{height:96px;width:auto}.pre-note{display:none}
 .meta a{color:var(--g);font-weight:700;text-decoration:none}.seonav{margin:28px 0 8px}.seonav h2{font-size:1.1rem;margin:14px 0 4px}.seonav .chip{text-decoration:none;color:var(--d);font-size:.9rem;box-shadow:0 1px 3px #0002}
