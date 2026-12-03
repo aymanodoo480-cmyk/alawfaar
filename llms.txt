@@ -23,6 +23,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [خير زمان](https://alawfaar.com/kheirzaman/)
 - [هايبر وان](https://alawfaar.com/hyperone/)
 - [محمود الفار](https://alawfaar.com/elfar/)
+- [مترو ماركت](https://alawfaar.com/metro/)
 
 ## Category pages
 - [عروض البقالة (أرز ومكرونة وسكر ودقيق)](https://alawfaar.com/grocery/)

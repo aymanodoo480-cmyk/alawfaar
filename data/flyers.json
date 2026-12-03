@@ -74,6 +74,11 @@
    "id": "elfar",
    "name_ar": "محمود الفار",
    "name_en": "Mahmoud El Far"
+  },
+  {
+   "id": "metro",
+   "name_ar": "مترو ماركت",
+   "name_en": "Metro Markets"
   }
  ],
  "categories": [
@@ -606,6 +611,83 @@
     "/assets/flyers/elfar-2433/p49.webp",
     "/assets/flyers/elfar-2433/p50.webp",
     "/assets/flyers/elfar-2433/p51.webp"
+   ]
+  },
+  {
+   "id": "metro-2447",
+   "store": "metro",
+   "title": "عروض ديسمبر من مترو ماركت من 1 ديسمبر حتى 15 ديسمبر 2026",
+   "valid_from": "2026-12-01",
+   "valid_to": "2026-12-15",
+   "pages": [
+    "/assets/flyers/metro-2447/p1.webp",
+    "/assets/flyers/metro-2447/p2.webp",
+    "/assets/flyers/metro-2447/p3.webp",
+    "/assets/flyers/metro-2447/p4.webp",
+    "/assets/flyers/metro-2447/p5.webp",
+    "/assets/flyers/metro-2447/p6.webp",
+    "/assets/flyers/metro-2447/p7.webp",
+    "/assets/flyers/metro-2447/p8.webp",
+    "/assets/flyers/metro-2447/p9.webp",
+    "/assets/flyers/metro-2447/p10.webp",
+    "/assets/flyers/metro-2447/p11.webp",
+    "/assets/flyers/metro-2447/p12.webp",
+    "/assets/flyers/metro-2447/p13.webp",
+    "/assets/flyers/metro-2447/p14.webp",
+    "/assets/flyers/metro-2447/p15.webp",
+    "/assets/flyers/metro-2447/p16.webp",
+    "/assets/flyers/metro-2447/p17.webp",
+    "/assets/flyers/metro-2447/p18.webp",
+    "/assets/flyers/metro-2447/p19.webp",
+    "/assets/flyers/metro-2447/p20.webp",
+    "/assets/flyers/metro-2447/p21.webp",
+    "/assets/flyers/metro-2447/p22.webp",
+    "/assets/flyers/metro-2447/p23.webp",
+    "/assets/flyers/metro-2447/p24.webp",
+    "/assets/flyers/metro-2447/p25.webp",
+    "/assets/flyers/metro-2447/p26.webp",
+    "/assets/flyers/metro-2447/p27.webp",
+    "/assets/flyers/metro-2447/p28.webp",
+    "/assets/flyers/metro-2447/p29.webp",
+    "/assets/flyers/metro-2447/p30.webp",
+    "/assets/flyers/metro-2447/p31.webp",
+    "/assets/flyers/metro-2447/p32.webp",
+    "/assets/flyers/metro-2447/p33.webp",
+    "/assets/flyers/metro-2447/p34.webp",
+    "/assets/flyers/metro-2447/p35.webp",
+    "/assets/flyers/metro-2447/p36.webp",
+    "/assets/flyers/metro-2447/p37.webp",
+    "/assets/flyers/metro-2447/p38.webp",
+    "/assets/flyers/metro-2447/p39.webp",
+    "/assets/flyers/metro-2447/p40.webp",
+    "/assets/flyers/metro-2447/p41.webp",
+    "/assets/flyers/metro-2447/p42.webp",
+    "/assets/flyers/metro-2447/p43.webp",
+    "/assets/flyers/metro-2447/p44.webp",
+    "/assets/flyers/metro-2447/p45.webp",
+    "/assets/flyers/metro-2447/p46.webp",
+    "/assets/flyers/metro-2447/p47.webp",
+    "/assets/flyers/metro-2447/p48.webp",
+    "/assets/flyers/metro-2447/p49.webp",
+    "/assets/flyers/metro-2447/p50.webp",
+    "/assets/flyers/metro-2447/p51.webp",
+    "/assets/flyers/metro-2447/p52.webp",
+    "/assets/flyers/metro-2447/p53.webp",
+    "/assets/flyers/metro-2447/p54.webp",
+    "/assets/flyers/metro-2447/p55.webp",
+    "/assets/flyers/metro-2447/p56.webp"
+   ]
+  },
+  {
+   "id": "metro-445634",
+   "store": "metro",
+   "title": "عروض مترو ماركت من 3 حتى 5 ديسمبر 2026 نهاية الأسبوع",
+   "valid_from": "2026-12-03",
+   "valid_to": "2026-12-05",
+   "pages": [
+    "/assets/flyers/metro-445634/p1.webp",
+    "/assets/flyers/metro-445634/p2.webp",
+    "/assets/flyers/metro-445634/p3.webp"
    ]
   }
  ]
