@@ -21,6 +21,8 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [أبو صالح](https://alawfaar.com/abusaleh/)
 - [سوبيكو](https://alawfaar.com/supeco/)
 - [خير زمان](https://alawfaar.com/kheirzaman/)
+- [هايبر وان](https://alawfaar.com/hyperone/)
+- [محمود الفار](https://alawfaar.com/elfar/)
 
 ## Category pages
 - [عروض البقالة (أرز ومكرونة وسكر ودقيق)](https://alawfaar.com/grocery/)

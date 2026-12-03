@@ -64,6 +64,16 @@
    "id": "kheirzaman",
    "name_ar": "خير زمان",
    "name_en": "Kheir Zaman"
+  },
+  {
+   "id": "hyperone",
+   "name_ar": "هايبر وان",
+   "name_en": "Hyper One"
+  },
+  {
+   "id": "elfar",
+   "name_ar": "محمود الفار",
+   "name_en": "Mahmoud El Far"
   }
  ],
  "categories": [
@@ -100,20 +110,6 @@
  "fb_url": "https://www.facebook.com/profile.php?id=61575357581041",
  "flyers": [
   {
-   "id": "carrefour-88912",
-   "store": "carrefour",
-   "title": "عروض فريش",
-   "valid_from": "2026-11-30",
-   "valid_to": "2026-12-02",
-   "pages": [
-    "https://cdn.ilofo.com/img/480x640/storage/catalogs/img/88912/fa3f9e03186120b71796017586.jpg",
-    "https://cdn.ilofo.com/img/480x640/storage/catalogs/img/88912/550bc634e28ad9871796017587.jpg",
-    "https://cdn.ilofo.com/img/480x640/storage/catalogs/img/88912/e2570e44a3410c291796017588.jpg",
-    "https://cdn.ilofo.com/img/480x640/storage/catalogs/img/88912/a3de75c20d66ac1d1796017590.jpg"
-   ],
-   "source": "ilofo.com (copy, sample)"
-  },
-  {
    "id": "bim-2442",
    "store": "bim",
    "title": "عروض الأسبوع - احتياجات البيت",
@@ -131,22 +127,6 @@
     "https://www.filloffer.com/storage/magazines/1/8/2442/g20261130062322dfqr/page-9.webp",
     "https://www.filloffer.com/storage/magazines/1/8/2442/g20261130062322dfqr/page-10.webp",
     "https://www.filloffer.com/storage/magazines/1/8/2442/g20261130062322dfqr/page-11.webp"
-   ]
-  },
-  {
-   "id": "carrefour-2440",
-   "store": "carrefour",
-   "title": "عروض أكتر كل يوم",
-   "valid_from": "2026-11-30",
-   "valid_to": "2026-12-02",
-   "pages": [
-    "https://www.filloffer.com/storage/magazines/1/1/2440/g20261130062300gypw/page-1.webp",
-    "https://www.filloffer.com/storage/magazines/1/1/2440/g20261130062300gypw/page-2.webp",
-    "https://www.filloffer.com/storage/magazines/1/1/2440/g20261130062300gypw/page-3.webp",
-    "https://www.filloffer.com/storage/magazines/1/1/2440/g20261130062300gypw/page-4.webp",
-    "https://www.filloffer.com/storage/magazines/1/1/2440/g20261130062300gypw/page-5.webp",
-    "https://www.filloffer.com/storage/magazines/1/1/2440/g20261130062300gypw/page-6.webp",
-    "https://www.filloffer.com/storage/magazines/1/1/2440/g20261130062300gypw/page-7.webp"
    ]
   },
   {
@@ -345,19 +325,6 @@
    ]
   },
   {
-   "id": "kazyon-2451",
-   "store": "kazyon",
-   "title": "عروض اليوم الواحد من كازيون",
-   "valid_from": "2026-12-02",
-   "valid_to": "2026-12-02",
-   "pages": [
-    "https://www.filloffer.com/storage/magazines/1/2/2451/g20261201172842sdsi/page-1.webp",
-    "https://www.filloffer.com/storage/magazines/1/2/2451/g20261201172842sdsi/page-2.webp",
-    "https://www.filloffer.com/storage/magazines/1/2/2451/g20261201172842sdsi/page-3.webp",
-    "https://www.filloffer.com/storage/magazines/1/2/2451/g20261201172842sdsi/page-4.webp"
-   ]
-  },
-  {
    "id": "kazyon-2452",
    "store": "kazyon",
    "title": "عروض مفاجأة أسعار من كازيون",
@@ -438,19 +405,6 @@
    ]
   },
   {
-   "id": "bim-2457",
-   "store": "bim",
-   "title": "عروض احتياجات البيت من بيم",
-   "valid_from": "2026-11-30",
-   "valid_to": "2026-12-02",
-   "pages": [
-    "https://www.filloffer.com/storage/magazines/1/8/2457/g20261201173122cdsd/page-1.webp",
-    "https://www.filloffer.com/storage/magazines/1/8/2457/g20261201173122cdsd/page-2.webp",
-    "https://www.filloffer.com/storage/magazines/1/8/2457/g20261201173122cdsd/page-3.webp",
-    "https://www.filloffer.com/storage/magazines/1/8/2457/g20261201173122cdsd/page-4.webp"
-   ]
-  },
-  {
    "id": "othaim-2373",
    "store": "othaim",
    "title": "عروض الجمعة البيضاء (الموجة الثالثة) من العثيم",
@@ -528,6 +482,130 @@
     "https://www.filloffer.com/storage/magazines/1/5/2446/g202612011725118xv4/page-19.webp",
     "https://www.filloffer.com/storage/magazines/1/5/2446/g202612011725118xv4/page-20.webp",
     "https://www.filloffer.com/storage/magazines/1/5/2446/g202612011725118xv4/page-21.webp"
+   ]
+  },
+  {
+   "id": "hyperone-2413",
+   "store": "hyperone",
+   "title": "عروض الأيام الذهبية من هايبر وان من 25 نوفمبر حتى 5 ديسمبر 2026",
+   "valid_from": "2026-11-25",
+   "valid_to": "2026-12-05",
+   "pages": [
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-1.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-2.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-3.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-4.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-5.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-6.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-7.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-8.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-9.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-10.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-11.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-12.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-13.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-14.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-15.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-16.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-17.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-18.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-19.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-20.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-21.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-22.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-23.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-24.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-25.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-26.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-27.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-28.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-29.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-30.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-31.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-32.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-33.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-34.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-35.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-36.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-37.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-38.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-39.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-40.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-41.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-42.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-43.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-44.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-45.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-46.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-47.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-48.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-49.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-50.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-51.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-52.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-53.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-54.webp",
+    "https://www.filloffer.com/storage/magazines/1/4/2413/g20261126074100hsvf/page-55.webp"
+   ]
+  },
+  {
+   "id": "elfar-2433",
+   "store": "elfar",
+   "title": "عروض عيد الشكر من محمود الفار ماركت من 25 نوفمبر حتى 10 ديسمبر 2026",
+   "valid_from": "2026-11-25",
+   "valid_to": "2026-12-10",
+   "pages": [
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-1.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-2.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-3.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-4.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-5.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-6.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-7.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-8.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-9.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-10.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-11.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-12.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-13.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-14.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-15.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-16.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-17.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-18.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-19.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-20.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-21.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-22.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-23.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-24.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-25.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-26.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-27.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-28.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-29.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-30.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-31.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-32.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-33.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-34.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-35.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-36.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-37.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-38.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-39.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-40.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-41.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-42.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-43.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-44.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-45.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-46.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-47.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-48.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-49.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-50.webp",
+    "https://www.filloffer.com/storage/magazines/1/18/2433/g20261127201405czqx/page-51.webp"
    ]
   }
  ]
