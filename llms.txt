@@ -16,6 +16,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [أولاد رجب](https://alawfaar.com/awlad-ragab/)
 - [الفرجاني](https://alawfaar.com/alfarjani/)
 - [الهواري](https://alawfaar.com/hawary/)
+- [بنده](https://alawfaar.com/panda/)
 - [زاهر ماركت](https://alawfaar.com/zaher/)
 - [أبو صالح](https://alawfaar.com/abusaleh/)
 - [سوبيكو](https://alawfaar.com/supeco/)
@@ -25,6 +26,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [مترو ماركت](https://alawfaar.com/metro/)
 - [الراية](https://alawfaar.com/rayah/)
 - [زهران ماركت](https://alawfaar.com/zahran/)
+- [لولو](https://alawfaar.com/lulu/)
 
 ## Category pages
 - [عروض البقالة (أرز ومكرونة وسكر ودقيق)](https://alawfaar.com/grocery/)
