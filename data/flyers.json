@@ -79,6 +79,16 @@
    "id": "metro",
    "name_ar": "مترو ماركت",
    "name_en": "Metro Markets"
+  },
+  {
+   "id": "rayah",
+   "name_ar": "الراية",
+   "name_en": "Al Rayah"
+  },
+  {
+   "id": "zahran",
+   "name_ar": "زهران ماركت",
+   "name_en": "Zahran Market"
   }
  ],
  "categories": [
@@ -688,6 +698,51 @@
     "/assets/flyers/metro-445634/p1.webp",
     "/assets/flyers/metro-445634/p2.webp",
     "/assets/flyers/metro-445634/p3.webp"
+   ]
+  },
+  {
+   "id": "zahran-2478",
+   "store": "zahran",
+   "title": "عروض بيج سيفينج من زهران ماركت من ٣ ديسمبر حتى ٢٠ ديسمبر ٢٠٢٦",
+   "valid_from": "2026-12-03",
+   "valid_to": "2026-12-20",
+   "pages": [
+    "/assets/flyers/zahran-2478/p1.webp",
+    "/assets/flyers/zahran-2478/p2.webp",
+    "/assets/flyers/zahran-2478/p3.webp",
+    "/assets/flyers/zahran-2478/p4.webp",
+    "/assets/flyers/zahran-2478/p5.webp",
+    "/assets/flyers/zahran-2478/p6.webp",
+    "/assets/flyers/zahran-2478/p7.webp",
+    "/assets/flyers/zahran-2478/p8.webp",
+    "/assets/flyers/zahran-2478/p9.webp",
+    "/assets/flyers/zahran-2478/p10.webp",
+    "/assets/flyers/zahran-2478/p11.webp",
+    "/assets/flyers/zahran-2478/p12.webp",
+    "/assets/flyers/zahran-2478/p13.webp",
+    "/assets/flyers/zahran-2478/p14.webp",
+    "/assets/flyers/zahran-2478/p15.webp",
+    "/assets/flyers/zahran-2478/p16.webp",
+    "/assets/flyers/zahran-2478/p17.webp",
+    "/assets/flyers/zahran-2478/p18.webp",
+    "/assets/flyers/zahran-2478/p19.webp"
+   ]
+  },
+  {
+   "id": "rayah-2477",
+   "store": "rayah",
+   "title": "عروض نهاية الأسبوع من الراية ماركت من ٣ ديسمبر حتى ٥ ديسمبر ٢٠٢٦",
+   "valid_from": "2026-12-03",
+   "valid_to": "2026-12-05",
+   "pages": [
+    "/assets/flyers/rayah-2477/p1.webp",
+    "/assets/flyers/rayah-2477/p2.webp",
+    "/assets/flyers/rayah-2477/p3.webp",
+    "/assets/flyers/rayah-2477/p4.webp",
+    "/assets/flyers/rayah-2477/p5.webp",
+    "/assets/flyers/rayah-2477/p6.webp",
+    "/assets/flyers/rayah-2477/p7.webp",
+    "/assets/flyers/rayah-2477/p8.webp"
    ]
   }
  ]
