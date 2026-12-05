@@ -99,6 +99,11 @@
    "id": "spinneys",
    "name_ar": "سبينيس",
    "name_en": "Spinneys"
+  },
+  {
+   "id": "beitgomla",
+   "name_ar": "بيت الجملة",
+   "name_en": "Beit El Gomla"
   }
  ],
  "categories": [
@@ -967,6 +972,63 @@
     "/assets/flyers/spinneys-2483/p52.webp",
     "/assets/flyers/spinneys-2483/p53.webp",
     "/assets/flyers/spinneys-2483/p54.webp"
+   ]
+  },
+  {
+   "id": "rayah-2492",
+   "store": "rayah",
+   "title": "عروض الجملة من الراية ماركت من ٥ ديسمبر حتى ١٢ ديسمبر ٢٠٢٦",
+   "valid_from": "2026-12-05",
+   "valid_to": "2026-12-12",
+   "pages": [
+    "/assets/flyers/rayah-2492/p1.webp",
+    "/assets/flyers/rayah-2492/p2.webp",
+    "/assets/flyers/rayah-2492/p3.webp",
+    "/assets/flyers/rayah-2492/p4.webp",
+    "/assets/flyers/rayah-2492/p5.webp"
+   ]
+  },
+  {
+   "id": "beitgomla-2480",
+   "store": "beitgomla",
+   "title": "عروض الشتاء من بيت الجملة من ٢ ديسمبر حتى ١٢ ديسمبر ٢٠٢٦",
+   "valid_from": "2026-12-02",
+   "valid_to": "2026-12-12",
+   "pages": [
+    "/assets/flyers/beitgomla-2480/p1.webp",
+    "/assets/flyers/beitgomla-2480/p2.webp",
+    "/assets/flyers/beitgomla-2480/p3.webp",
+    "/assets/flyers/beitgomla-2480/p4.webp",
+    "/assets/flyers/beitgomla-2480/p5.webp",
+    "/assets/flyers/beitgomla-2480/p6.webp",
+    "/assets/flyers/beitgomla-2480/p7.webp",
+    "/assets/flyers/beitgomla-2480/p8.webp",
+    "/assets/flyers/beitgomla-2480/p9.webp",
+    "/assets/flyers/beitgomla-2480/p10.webp",
+    "/assets/flyers/beitgomla-2480/p11.webp",
+    "/assets/flyers/beitgomla-2480/p12.webp",
+    "/assets/flyers/beitgomla-2480/p13.webp",
+    "/assets/flyers/beitgomla-2480/p14.webp",
+    "/assets/flyers/beitgomla-2480/p15.webp",
+    "/assets/flyers/beitgomla-2480/p16.webp",
+    "/assets/flyers/beitgomla-2480/p17.webp",
+    "/assets/flyers/beitgomla-2480/p18.webp",
+    "/assets/flyers/beitgomla-2480/p19.webp",
+    "/assets/flyers/beitgomla-2480/p20.webp",
+    "/assets/flyers/beitgomla-2480/p21.webp",
+    "/assets/flyers/beitgomla-2480/p22.webp",
+    "/assets/flyers/beitgomla-2480/p23.webp",
+    "/assets/flyers/beitgomla-2480/p24.webp",
+    "/assets/flyers/beitgomla-2480/p25.webp",
+    "/assets/flyers/beitgomla-2480/p26.webp",
+    "/assets/flyers/beitgomla-2480/p27.webp",
+    "/assets/flyers/beitgomla-2480/p28.webp",
+    "/assets/flyers/beitgomla-2480/p29.webp",
+    "/assets/flyers/beitgomla-2480/p30.webp",
+    "/assets/flyers/beitgomla-2480/p31.webp",
+    "/assets/flyers/beitgomla-2480/p32.webp",
+    "/assets/flyers/beitgomla-2480/p33.webp",
+    "/assets/flyers/beitgomla-2480/p34.webp"
    ]
   }
  ]
