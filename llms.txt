@@ -27,6 +27,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [الراية](https://alawfaar.com/rayah/)
 - [زهران ماركت](https://alawfaar.com/zahran/)
 - [لولو](https://alawfaar.com/lulu/)
+- [سبينيس](https://alawfaar.com/spinneys/)
 
 ## Category pages
 - [عروض البقالة (أرز ومكرونة وسكر ودقيق)](https://alawfaar.com/grocery/)
