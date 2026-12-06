@@ -1102,6 +1102,36 @@
     "/assets/flyers/seoudi-2505/p86.webp",
     "/assets/flyers/seoudi-2505/p87.webp"
    ]
+  },
+  {
+   "id": "lulu-445456",
+   "store": "lulu",
+   "title": "عروض لولو هايبر مصر من 1 حتى 10 ديسمبر 2026 عروض الهيلثي",
+   "valid_from": "2026-12-01",
+   "valid_to": "2026-12-10",
+   "pages": [
+    "/assets/flyers/lulu-445456/p1.webp",
+    "/assets/flyers/lulu-445456/p2.webp",
+    "/assets/flyers/lulu-445456/p3.webp",
+    "/assets/flyers/lulu-445456/p4.webp",
+    "/assets/flyers/lulu-445456/p5.webp",
+    "/assets/flyers/lulu-445456/p6.webp",
+    "/assets/flyers/lulu-445456/p7.webp"
+   ]
+  },
+  {
+   "id": "lulu-445468",
+   "store": "lulu",
+   "title": "عروض لولو بارك مول القاهرة الجديدة حتى 8 ديسمبر 2026 عروض حصرية",
+   "valid_from": "2026-12-06",
+   "valid_to": "2026-12-08",
+   "pages": [
+    "/assets/flyers/lulu-445468/p1.webp",
+    "/assets/flyers/lulu-445468/p2.webp",
+    "/assets/flyers/lulu-445468/p3.webp",
+    "/assets/flyers/lulu-445468/p4.webp",
+    "/assets/flyers/lulu-445468/p5.webp"
+   ]
   }
  ]
 }
