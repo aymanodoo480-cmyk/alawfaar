@@ -12,7 +12,6 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [كازيون](https://alawfaar.com/kazyon/)
 - [كارفور](https://alawfaar.com/carrefour/)
 - [بيم](https://alawfaar.com/bim/)
-- [العثيم](https://alawfaar.com/othaim/)
 - [أولاد رجب](https://alawfaar.com/awlad-ragab/)
 - [الفرجاني](https://alawfaar.com/alfarjani/)
 - [الهواري](https://alawfaar.com/hawary/)
@@ -21,7 +20,6 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [أبو صالح](https://alawfaar.com/abusaleh/)
 - [سوبيكو](https://alawfaar.com/supeco/)
 - [خير زمان](https://alawfaar.com/kheirzaman/)
-- [هايبر وان](https://alawfaar.com/hyperone/)
 - [محمود الفار](https://alawfaar.com/elfar/)
 - [مترو ماركت](https://alawfaar.com/metro/)
 - [الراية](https://alawfaar.com/rayah/)
@@ -29,6 +27,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [لولو](https://alawfaar.com/lulu/)
 - [سبينيس](https://alawfaar.com/spinneys/)
 - [بيت الجملة](https://alawfaar.com/beitgomla/)
+- [سعودي](https://alawfaar.com/seoudi/)
 
 ## Category pages
 - [عروض البقالة (أرز ومكرونة وسكر ودقيق)](https://alawfaar.com/grocery/)
