@@ -28,6 +28,8 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [سبينيس](https://alawfaar.com/spinneys/)
 - [بيت الجملة](https://alawfaar.com/beitgomla/)
 - [سعودي](https://alawfaar.com/seoudi/)
+- [رويال هاوس](https://alawfaar.com/royalhouse/)
+- [إكسبشن](https://alawfaar.com/exception/)
 
 ## Category pages
 - [عروض البقالة (أرز ومكرونة وسكر ودقيق)](https://alawfaar.com/grocery/)
