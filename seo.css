@@ -1,2 +1,7 @@
 header .brand{grid-column:2;grid-row:1;justify-self:center;align-self:end;margin:0}header .brand a{display:block}.brand .logo{height:96px;width:auto}.pre-note{display:none}
 .meta a{color:var(--g);font-weight:700;text-decoration:none}.seonav{margin:28px 0 8px}.seonav h2{font-size:1.1rem;margin:14px 0 4px}.seonav .chip{text-decoration:none;color:var(--d);font-size:.9rem;box-shadow:0 1px 3px #0002}
+.exp-h{margin:20px 0 6px;font-size:1.15rem;color:#8a5a00;display:flex;gap:8px;flex-wrap:wrap;align-items:baseline}.exp-h span{font-size:.85rem;font-weight:400;color:#667}
+.exp-note{margin:0 0 12px;font-size:.85rem;color:#7a5000;background:#fff6e0;border:1px solid #f0dfb4;border-radius:8px;padding:8px 10px}
+.expgrid .card{background:#fbfaf5}.expgrid .ph{background:#f1efe8}.expgrid .ph img{filter:grayscale(.6)}.expgrid .pr{color:#7b7b7b}.expgrid .badge{background:#a8a29a}
+.expgrid .meta{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px}.xbadge{display:inline-block;background:#f6e2b8;color:#6b4500;border:1px solid #e6cf9a;border-radius:6px;padding:1px 7px;font-size:.75rem;font-weight:700}
+@media(min-width:900px){.exp-h{font-size:1.3rem}}
