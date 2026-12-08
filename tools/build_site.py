@@ -102,6 +102,15 @@ STAPLES = [
 
 
 # ---------------------------------------------------------------- small helpers
+def url_of(path):
+    """Make a site-relative asset path absolute so it works from any depth."""
+    if not path:
+        return path
+    if str(path).startswith(("http://", "https://", "//")):
+        return path
+    return path if str(path).startswith("/") else "/" + str(path)
+
+
 def esc(s):
     return (str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
             .replace('"', "&quot;"))
@@ -132,6 +141,22 @@ def fmt_date(iso):
         return iso
 
 
+def norm_img_map(m):
+    """Accept {id: "path"} or {id: {...}} and return {id: "path"}."""
+    out = {}
+    if not isinstance(m, dict):
+        return out
+    for k, v in m.items():
+        if isinstance(v, str) and v:
+            out[str(k)] = v
+        elif isinstance(v, dict):
+            for key in ("src", "url", "path", "img", "image", "file"):
+                if isinstance(v.get(key), str) and v[key]:
+                    out[str(k)] = v[key]
+                    break
+    return out
+
+
 def load(name):
     with open(os.path.join(ROOT, "data", name), encoding="utf-8") as f:
         return json.load(f)
@@ -157,6 +182,12 @@ class Site(object):
         self.flyers_doc = load("flyers.json")
         self.offers_doc = load("offers.json")
         self.images = load("images.json") if os.path.exists(os.path.join(ROOT, "data", "images.json")) else {}
+        self.crops = {}
+        if os.path.exists(os.path.join(ROOT, "data", "crops.json")):
+            try:
+                self.crops = norm_img_map(load("crops.json"))
+            except Exception as e:
+                print("crops.json ignored: %s" % e)
         self.dims = load("imgdims.json") if os.path.exists(os.path.join(ROOT, "data", "imgdims.json")) else {}
         self.stores = self.flyers_doc["stores"]
         self.categories = self.flyers_doc["categories"]
@@ -232,7 +263,8 @@ class Site(object):
         return f["pages"][i]
 
     def offer_img(self, o):
-        return self.images.get(str(o["id"])) or self.flyer_page_img(o)
+        return (self.crops.get(str(o["id"])) or self.images.get(str(o["id"]))
+                or self.flyer_page_img(o))
 
     def cat_path(self, cid):
         return "/%s/" % CATDIR.get(cid, cid)
@@ -276,13 +308,18 @@ def head(title, desc, path, og_image=None, noindex=False, ld=None, kind="website
 
 
 def header_html(site):
+    feat = getattr(site, "feat", {})
+    tools = '<div class="tools">'
+    if feat.get("search"):
+        tools += ('<form class="sform" action="/search/" method="get" role="search">'
+                  '<input type="search" name="q" placeholder="ابحث عن سلعة: أرز، لبن، بامبرز" '
+                  'aria-label="بحث في العروض"><button type="submit">بحث</button></form>')
+    if feat.get("prices"):
+        tools += '<a class="todaybtn" href="/price/">أسعار النهارده</a>'
+    tools += '</div>'
     return ('<header><div class="brand"><a href="/"><img class="logo" src="/assets/logo-light.png" '
             'width="91" height="96" alt="الأوفر"></a></div>'
-            '<p>كل عروض السوبر ماركت في مكان واحد</p>'
-            '<div class="tools"><form class="sform" action="/search/" method="get" role="search">'
-            '<input type="search" name="q" placeholder="ابحث عن سلعة: أرز، لبن، بامبرز" '
-            'aria-label="بحث في العروض"><button type="submit">بحث</button></form>'
-            '<a class="todaybtn" href="/price/">أسعار النهارده</a></div></header>')
+            '<p>كل عروض السوبر ماركت في مكان واحد</p>' + tools + '</header>')
 
 
 def footer_html():
@@ -311,9 +348,10 @@ def seonav_html(site, skip_store=None):
     out.append('<h2>عروض حسب القسم</h2>')
     for c in site.categories:
         out.append('<a class="chip" href="%s">%s</a>' % (site.cat_path(c["id"]), esc(c["name_ar"])))
-    out.append('<h2>أسعار النهارده</h2>')
-    for slug, name, _k, _x, _c in STAPLES:
-        out.append('<a class="chip" href="/price/%s/">سعر %s</a>' % (slug, esc(name)))
+    if getattr(site, "feat", {}).get("prices"):
+        out.append('<h2>أسعار النهارده</h2>')
+        for slug, name, _k, _x, _c in STAPLES:
+            out.append('<a class="chip" href="/price/%s/">سعر %s</a>' % (slug, esc(name)))
     out.append('</nav>')
     return "".join(out)
 
@@ -342,7 +380,7 @@ def share_row(site, url, text):
 
 
 def offer_card(site, o, link=None, img_link=None, show_store=True):
-    crop = site.images.get(str(o["id"]))
+    crop = site.crops.get(str(o["id"])) or site.images.get(str(o["id"]))
     img = crop or site.offer_img(o)
     dims = site.dims.get(str(o["id"])) if crop else None
     disc = float(o.get("old_price") or 0) > float(o["price"])
@@ -350,7 +388,7 @@ def offer_card(site, o, link=None, img_link=None, show_store=True):
     if img:
         inner = ('<img loading="lazy" decoding="async"%s src="%s" alt="%s - %s">'
                  % ((' width="%s" height="%s"' % (dims[0], dims[1])) if dims else "",
-                    esc(img), esc(o["name_ar"]), esc(site.store_name(o["store"]))))
+                    esc(url_of(img)), esc(o["name_ar"]), esc(site.store_name(o["store"]))))
         if img_link:
             inner = '<a href="%s">%s</a>' % (esc(img_link), inner)
         ph = '<div class="ph%s">%s</div>' % ("" if crop else " pageimg", inner)
@@ -430,7 +468,7 @@ def build_flyer_page(site, f):
         b.append('<h2 class="h2s">صفحات المجلة (%d)</h2><div class="pages">' % len(f["pages"]))
         for i, p in enumerate(f["pages"]):
             b.append('<figure id="p%d"><img loading="lazy" decoding="async" src="%s" alt="صفحة %d من مجلة عروض %s">'
-                     '<figcaption>صفحة %d</figcaption></figure>' % (i + 1, esc(p), i + 1, esc(sname), i + 1))
+                     '<figcaption>صفحة %d</figcaption></figure>' % (i + 1, esc(url_of(p)), i + 1, esc(sname), i + 1))
         b.append('</div>')
     if offers:
         b.append('<h2 class="h2s">العروض اللي في المجلة (%d)</h2><div class="grid">' % len(offers))
@@ -720,7 +758,8 @@ def transform_card(site, card, feat):
                     r'<div class="ph nophoto"[^>]*>.*?</div>',
                     lambda m: ('<div class="ph pageimg"><a href="%s"><img loading="lazy" decoding="async" '
                                'src="%s" alt="%s - %s"></a></div>'
-                               % (url, esc(img), esc(offer["name_ar"]), esc(site.store_name(offer["store"])))),
+                               % (url, esc(url_of(img)), esc(offer["name_ar"]),
+                                  esc(site.store_name(offer["store"])))),
                     card, count=1, flags=re.S)
         if feat.get("cards", True) and '<div class="ph"><img' in card:
             card = re.sub(r'(<div class="ph">)(<img[^>]*>)(</div>)',

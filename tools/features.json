@@ -3,7 +3,7 @@
   "cards": false,
   "collapse": false,
   "alts": false,
-  "flyers": false,
+  "flyers": true,
   "prices": false,
   "search": false
 }
