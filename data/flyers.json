@@ -1435,6 +1435,37 @@
     "/assets/flyers/hawary-2313/p31.webp",
     "/assets/flyers/hawary-2313/p32.webp"
    ]
+  },
+  {
+   "id": "bim-2512",
+   "store": "bim",
+   "title": "عروض كل احتياجات البيت من بيم من ٧ ديسمبر حتى ٩ ديسمبر ٢٠٢٦",
+   "valid_from": "2026-12-07",
+   "valid_to": "2026-12-09",
+   "pages": [
+    "/assets/flyers/bim-2512/p1.webp",
+    "/assets/flyers/bim-2512/p2.webp",
+    "/assets/flyers/bim-2512/p3.webp"
+   ]
+  },
+  {
+   "id": "kheirzaman-2510",
+   "store": "kheirzaman",
+   "title": "أقوى عروض نهاية السنة من خير زمان من ١ ديسمبر حتى ١٥ ديسمبر ٢٠٢٦",
+   "valid_from": "2026-12-01",
+   "valid_to": "2026-12-15",
+   "pages": [
+    "/assets/flyers/kheirzaman-2510/p1.webp",
+    "/assets/flyers/kheirzaman-2510/p2.webp",
+    "/assets/flyers/kheirzaman-2510/p3.webp",
+    "/assets/flyers/kheirzaman-2510/p4.webp",
+    "/assets/flyers/kheirzaman-2510/p5.webp",
+    "/assets/flyers/kheirzaman-2510/p6.webp",
+    "/assets/flyers/kheirzaman-2510/p7.webp",
+    "/assets/flyers/kheirzaman-2510/p8.webp",
+    "/assets/flyers/kheirzaman-2510/p9.webp",
+    "/assets/flyers/kheirzaman-2510/p10.webp"
+   ]
   }
  ]
 }
