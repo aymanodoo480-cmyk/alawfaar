@@ -54,7 +54,8 @@
                  store_name: SN[o.store] || o.store,
                  cat_path: catPaths[o.category] || 'grocery',
                  cat_name: CN[o.category] || '',
-                 img: IM[o.id] || page || ''});
+                 discount_pct: (+o.old_price > +o.price) ? Math.round((o.old_price - o.price) / o.old_price * 100) : 0,
+                 img: (function(u){ if(!u) return ''; return (u.indexOf('http') === 0 || u.charAt(0) === '/') ? u : '/' + u; })(IM[o.id] || page)});
     });
     list.sort(function(a,b){ return (b.discount_pct||0)-(a.discount_pct||0) || a.price-b.price; });
     state.list = list; state.F = FL;

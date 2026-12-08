@@ -673,7 +673,8 @@ SEARCH_JS = r"""
                  store_name: SN[o.store] || o.store,
                  cat_path: catPaths[o.category] || 'grocery',
                  cat_name: CN[o.category] || '',
-                 img: IM[o.id] || page || ''});
+                 discount_pct: (+o.old_price > +o.price) ? Math.round((o.old_price - o.price) / o.old_price * 100) : 0,
+                 img: (function(u){ if(!u) return ''; return (u.indexOf('http') === 0 || u.charAt(0) === '/') ? u : '/' + u; })(IM[o.id] || page)});
     });
     list.sort(function(a,b){ return (b.discount_pct||0)-(a.discount_pct||0) || a.price-b.price; });
     state.list = list; state.F = FL;
@@ -728,6 +729,23 @@ def card_spans(s, start=0, end=None):
         spans.append((m.start(), j))
         i = j
     return spans
+
+
+def first_grid_span(s):
+    m = re.search(r'<div class="grid[^"]*">', s)
+    if not m:
+        return None
+    depth = 0
+    j = m.start()
+    pat = re.compile(r'<div\b|</div>')
+    while True:
+        mm = pat.search(s, j)
+        if not mm:
+            return None
+        depth += -1 if mm.group(0) == '</div>' else 1
+        j = mm.end()
+        if depth == 0:
+            return (m.start(), j)
 
 
 def parse_card(card):
@@ -861,7 +879,8 @@ def enhance_page(site, relpath, kind, store=None):
             if m:
                 s = s[:m.start()] + block + s[m.start():]
     # 6. collapse long grids: first 72 cards, rest behind "شوف الباقي"
-    spans = card_spans(s)
+    g = first_grid_span(s)
+    spans = [sp for sp in card_spans(s) if g and g[0] <= sp[0] < g[1]]
     if feat.get("collapse") and len(spans) > 80:
         keep = 72
         cut = spans[keep][0]
