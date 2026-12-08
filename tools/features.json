@@ -1,9 +1,9 @@
 {
   "noicon": true,
-  "cards": false,
-  "collapse": false,
-  "alts": false,
+  "cards": true,
+  "collapse": true,
+  "alts": true,
   "flyers": true,
-  "prices": false,
-  "search": false
+  "prices": true,
+  "search": true
 }
