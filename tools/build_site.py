@@ -451,7 +451,7 @@ def build_flyer_page(site, f):
                                                   "url": url + "#p%d" % max(1, int(o.get("page") or 1))}}}
                              for i, o in enumerate(offers[:60])]}}
     b = [head(title, desc, path, og_image=f["pages"][0] if f["pages"] else None,
-              ld=ld, kind="article"), '<body>', header_html(site), '<main>']
+              noindex=not live, ld=ld, kind="article"), '<body>', header_html(site), '<main>']
     b.append('<nav class="crumbs"><a href="/">الرئيسية</a> › <a href="/%s/">عروض %s</a> › <span>مجلة %s</span></nav>'
              % (site.store_dir.get(store, store), esc(sname), esc(fmt_date(f["valid_from"]))))
     b.append('<h1>مجلة عروض %s — %s</h1>' % (esc(sname), esc(dates)))
@@ -929,8 +929,13 @@ def build_sitemap(site):
         if u not in seen:
             seen.add(u)
             urls.append(u)
+    expired = set(site.flyer_url(f) for f in site.flyers if not site.live(f))
+    if expired:
+        urls = [u for u in urls if u not in expired]
+        seen = set(urls)
     for f in site.flyers:
-        add(site.flyer_url(f))
+        if site.live(f):
+            add(site.flyer_url(f))
     add(BASE + "/price/")
     for slug, _n, _k, _x, _c in STAPLES:
         add(BASE + "/price/%s/" % slug)
