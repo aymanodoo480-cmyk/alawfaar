@@ -185,7 +185,10 @@ class Site(object):
         self.crops = {}
         if os.path.exists(os.path.join(ROOT, "data", "crops.json")):
             try:
-                self.crops = norm_img_map(load("crops.json"))
+                _cj = load("crops.json")
+                if isinstance(_cj, dict) and isinstance(_cj.get("crops"), dict):
+                    _cj = _cj["crops"]
+                self.crops = norm_img_map(_cj)
             except Exception as e:
                 print("crops.json ignored: %s" % e)
         self.dims = load("imgdims.json") if os.path.exists(os.path.join(ROOT, "data", "imgdims.json")) else {}
