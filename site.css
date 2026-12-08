@@ -50,3 +50,6 @@ table.pt td.o{color:#98a;text-decoration:line-through;white-space:nowrap}
 .pcard .pr{font-size:1.3rem;color:#b45309;font-weight:800}
 .alts{margin:20px 0}
 .alts h2{font-size:1.15rem;color:#8a5a00}
+.sharemini{margin-inline-start:8px;font-size:.8rem;font-weight:700;color:#14532d;background:#e6f6ec;border-radius:6px;padding:2px 8px;text-decoration:none;white-space:nowrap;display:inline-block}
+.morelink{text-align:center;margin:16px 0}
+header .tools{margin-top:12px}

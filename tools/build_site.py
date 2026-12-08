@@ -873,6 +873,18 @@ def enhance_page(site, relpath, kind, store=None):
     return write_if_changed(relpath, s)
 
 
+def enhance_home(site):
+    """The homepage is client-rendered by app.js; it only needs the extra stylesheet."""
+    p = os.path.join(ROOT, "index.html")
+    if not os.path.exists(p):
+        return False
+    with open(p, encoding="utf-8") as f:
+        s = f.read()
+    if "/site.css" in s or "</head>" not in s:
+        return False
+    return write_if_changed("index.html", s.replace("</head>", '<link rel="stylesheet" href="/site.css"></head>', 1))
+
+
 def enhance_all(site):
     changed = []
     for sid, d in site.store_dir.items():
@@ -946,6 +958,8 @@ def main():
     if feat.get("search") and build_search_page(site):
         changed.append("/search/")
     changed += enhance_all(site)
+    if enhance_home(site):
+        changed.append("/")
     if (feat.get("flyers") or feat.get("prices")) and build_sitemap(site):
         changed.append("sitemap.xml")
     print("features: %s" % json.dumps(feat, sort_keys=True))
