@@ -9,7 +9,6 @@ Update frequency: twice daily (about 08:00 and 21:00 Cairo time)
 Sitemap: https://alawfaar.com/sitemap.xml
 
 ## Supermarket pages
-- [كازيون](https://alawfaar.com/kazyon/)
 - [كارفور](https://alawfaar.com/carrefour/)
 - [بيم](https://alawfaar.com/bim/)
 - [أولاد رجب](https://alawfaar.com/awlad-ragab/)
@@ -17,7 +16,6 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [الهواري](https://alawfaar.com/hawary/)
 - [بنده](https://alawfaar.com/panda/)
 - [زاهر ماركت](https://alawfaar.com/zaher/)
-- [أبو صالح](https://alawfaar.com/abusaleh/)
 - [سوبيكو](https://alawfaar.com/supeco/)
 - [خير زمان](https://alawfaar.com/kheirzaman/)
 - [محمود الفار](https://alawfaar.com/elfar/)
