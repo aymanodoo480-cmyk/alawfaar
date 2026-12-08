@@ -220,29 +220,6 @@
    ]
   },
   {
-   "id": "arafa-2439",
-   "store": "arafa",
-   "title": "عروض نوفمبر من عرفة ماركت من 28 نوفمبر حتى 3 ديسمبر 2026",
-   "valid_from": "2026-11-28",
-   "valid_to": "2026-12-03",
-   "pages": [
-    "/assets/flyers/arafa-2439/p1.webp",
-    "/assets/flyers/arafa-2439/p2.webp",
-    "/assets/flyers/arafa-2439/p3.webp",
-    "/assets/flyers/arafa-2439/p4.webp",
-    "/assets/flyers/arafa-2439/p5.webp",
-    "/assets/flyers/arafa-2439/p6.webp",
-    "/assets/flyers/arafa-2439/p7.webp",
-    "/assets/flyers/arafa-2439/p8.webp",
-    "/assets/flyers/arafa-2439/p9.webp",
-    "/assets/flyers/arafa-2439/p10.webp",
-    "/assets/flyers/arafa-2439/p11.webp",
-    "/assets/flyers/arafa-2439/p12.webp",
-    "/assets/flyers/arafa-2439/p13.webp",
-    "/assets/flyers/arafa-2439/p14.webp"
-   ]
-  },
-  {
    "id": "supeco-445285",
    "store": "supeco",
    "title": "عروض سوبيكو مصر من 1 حتى 15 ديسمبر 2026 توفير أخر السنة",
@@ -271,36 +248,6 @@
     "/assets/flyers/hawary-2430/p3.webp",
     "/assets/flyers/hawary-2430/p4.webp",
     "/assets/flyers/hawary-2430/p5.webp"
-   ]
-  },
-  {
-   "id": "kazyon-2452",
-   "store": "kazyon",
-   "title": "عروض مفاجأة أسعار من كازيون",
-   "valid_from": "2026-12-01",
-   "valid_to": "2026-12-07",
-   "pages": [
-    "/assets/flyers/kazyon-2452/p1.webp",
-    "/assets/flyers/kazyon-2452/p2.webp",
-    "/assets/flyers/kazyon-2452/p3.webp",
-    "/assets/flyers/kazyon-2452/p4.webp",
-    "/assets/flyers/kazyon-2452/p5.webp",
-    "/assets/flyers/kazyon-2452/p6.webp",
-    "/assets/flyers/kazyon-2452/p7.webp",
-    "/assets/flyers/kazyon-2452/p8.webp",
-    "/assets/flyers/kazyon-2452/p9.webp",
-    "/assets/flyers/kazyon-2452/p10.webp",
-    "/assets/flyers/kazyon-2452/p11.webp",
-    "/assets/flyers/kazyon-2452/p12.webp",
-    "/assets/flyers/kazyon-2452/p13.webp",
-    "/assets/flyers/kazyon-2452/p14.webp",
-    "/assets/flyers/kazyon-2452/p15.webp",
-    "/assets/flyers/kazyon-2452/p16.webp",
-    "/assets/flyers/kazyon-2452/p17.webp",
-    "/assets/flyers/kazyon-2452/p18.webp",
-    "/assets/flyers/kazyon-2452/p19.webp",
-    "/assets/flyers/kazyon-2452/p20.webp",
-    "/assets/flyers/kazyon-2452/p21.webp"
    ]
   },
   {
@@ -1244,6 +1191,135 @@
     "/assets/flyers/bim-2513/p6.webp",
     "/assets/flyers/bim-2513/p7.webp",
     "/assets/flyers/bim-2513/p8.webp"
+   ]
+  },
+  {
+   "id": "beitgomla-2515",
+   "store": "beitgomla",
+   "title": "عروض الفريش من بيت الجملة من ٧ ديسمبر حتى ٩ ديسمبر ٢٠٢٦",
+   "valid_from": "2026-12-07",
+   "valid_to": "2026-12-09",
+   "pages": [
+    "/assets/flyers/beitgomla-2515/p1.webp",
+    "/assets/flyers/beitgomla-2515/p2.webp",
+    "/assets/flyers/beitgomla-2515/p3.webp",
+    "/assets/flyers/beitgomla-2515/p4.webp",
+    "/assets/flyers/beitgomla-2515/p5.webp",
+    "/assets/flyers/beitgomla-2515/p6.webp",
+    "/assets/flyers/beitgomla-2515/p7.webp",
+    "/assets/flyers/beitgomla-2515/p8.webp",
+    "/assets/flyers/beitgomla-2515/p9.webp",
+    "/assets/flyers/beitgomla-2515/p10.webp",
+    "/assets/flyers/beitgomla-2515/p11.webp",
+    "/assets/flyers/beitgomla-2515/p12.webp",
+    "/assets/flyers/beitgomla-2515/p13.webp"
+   ]
+  },
+  {
+   "id": "arafa-2519",
+   "store": "arafa",
+   "title": "عروض مهرجان المنظفات والتجميل من عرفة ماركت من ٨ ديسمبر حتى ١٥ ديسمبر ٢٠٢٦",
+   "valid_from": "2026-12-08",
+   "valid_to": "2026-12-15",
+   "pages": [
+    "/assets/flyers/arafa-2519/p1.webp",
+    "/assets/flyers/arafa-2519/p2.webp",
+    "/assets/flyers/arafa-2519/p3.webp",
+    "/assets/flyers/arafa-2519/p4.webp",
+    "/assets/flyers/arafa-2519/p5.webp",
+    "/assets/flyers/arafa-2519/p6.webp",
+    "/assets/flyers/arafa-2519/p7.webp",
+    "/assets/flyers/arafa-2519/p8.webp",
+    "/assets/flyers/arafa-2519/p9.webp"
+   ]
+  },
+  {
+   "id": "metro-2520",
+   "store": "metro",
+   "title": "عروض هوت بيكس من مترو ماركت من ٧ ديسمبر حتى ١٤ ديسمبر ٢٠٢٦",
+   "valid_from": "2026-12-07",
+   "valid_to": "2026-12-14",
+   "pages": [
+    "/assets/flyers/metro-2520/p1.webp",
+    "/assets/flyers/metro-2520/p2.webp",
+    "/assets/flyers/metro-2520/p3.webp",
+    "/assets/flyers/metro-2520/p4.webp",
+    "/assets/flyers/metro-2520/p5.webp",
+    "/assets/flyers/metro-2520/p6.webp",
+    "/assets/flyers/metro-2520/p7.webp",
+    "/assets/flyers/metro-2520/p8.webp",
+    "/assets/flyers/metro-2520/p9.webp",
+    "/assets/flyers/metro-2520/p10.webp",
+    "/assets/flyers/metro-2520/p11.webp"
+   ]
+  },
+  {
+   "id": "kazyon-2521",
+   "store": "kazyon",
+   "title": "عروض الأسبوع من كازيون من ٨ ديسمبر حتى ١٤ ديسمبر ٢٠٢٦",
+   "valid_from": "2026-12-08",
+   "valid_to": "2026-12-14",
+   "pages": [
+    "/assets/flyers/kazyon-2521/p1.webp",
+    "/assets/flyers/kazyon-2521/p2.webp",
+    "/assets/flyers/kazyon-2521/p3.webp",
+    "/assets/flyers/kazyon-2521/p4.webp",
+    "/assets/flyers/kazyon-2521/p5.webp",
+    "/assets/flyers/kazyon-2521/p6.webp",
+    "/assets/flyers/kazyon-2521/p7.webp",
+    "/assets/flyers/kazyon-2521/p8.webp",
+    "/assets/flyers/kazyon-2521/p9.webp",
+    "/assets/flyers/kazyon-2521/p10.webp",
+    "/assets/flyers/kazyon-2521/p11.webp",
+    "/assets/flyers/kazyon-2521/p12.webp",
+    "/assets/flyers/kazyon-2521/p13.webp",
+    "/assets/flyers/kazyon-2521/p14.webp",
+    "/assets/flyers/kazyon-2521/p15.webp",
+    "/assets/flyers/kazyon-2521/p16.webp",
+    "/assets/flyers/kazyon-2521/p17.webp",
+    "/assets/flyers/kazyon-2521/p18.webp",
+    "/assets/flyers/kazyon-2521/p19.webp",
+    "/assets/flyers/kazyon-2521/p20.webp",
+    "/assets/flyers/kazyon-2521/p21.webp",
+    "/assets/flyers/kazyon-2521/p22.webp",
+    "/assets/flyers/kazyon-2521/p23.webp"
+   ]
+  },
+  {
+   "id": "rayah-2518",
+   "store": "rayah",
+   "title": "عروض الشتاء من الراية ماركت من ٧ ديسمبر حتى ١٤ ديسمبر ٢٠٢٦",
+   "valid_from": "2026-12-07",
+   "valid_to": "2026-12-14",
+   "pages": [
+    "/assets/flyers/rayah-2518/p1.webp",
+    "/assets/flyers/rayah-2518/p2.webp",
+    "/assets/flyers/rayah-2518/p3.webp",
+    "/assets/flyers/rayah-2518/p4.webp",
+    "/assets/flyers/rayah-2518/p5.webp",
+    "/assets/flyers/rayah-2518/p6.webp",
+    "/assets/flyers/rayah-2518/p7.webp",
+    "/assets/flyers/rayah-2518/p8.webp",
+    "/assets/flyers/rayah-2518/p9.webp",
+    "/assets/flyers/rayah-2518/p10.webp",
+    "/assets/flyers/rayah-2518/p11.webp",
+    "/assets/flyers/rayah-2518/p12.webp",
+    "/assets/flyers/rayah-2518/p13.webp",
+    "/assets/flyers/rayah-2518/p14.webp",
+    "/assets/flyers/rayah-2518/p15.webp",
+    "/assets/flyers/rayah-2518/p16.webp",
+    "/assets/flyers/rayah-2518/p17.webp",
+    "/assets/flyers/rayah-2518/p18.webp",
+    "/assets/flyers/rayah-2518/p19.webp",
+    "/assets/flyers/rayah-2518/p20.webp",
+    "/assets/flyers/rayah-2518/p21.webp",
+    "/assets/flyers/rayah-2518/p22.webp",
+    "/assets/flyers/rayah-2518/p23.webp",
+    "/assets/flyers/rayah-2518/p24.webp",
+    "/assets/flyers/rayah-2518/p25.webp",
+    "/assets/flyers/rayah-2518/p26.webp",
+    "/assets/flyers/rayah-2518/p27.webp",
+    "/assets/flyers/rayah-2518/p28.webp"
    ]
   }
  ]
