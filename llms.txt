@@ -27,7 +27,6 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [لولو](https://alawfaar.com/lulu/)
 - [سبينيس](https://alawfaar.com/spinneys/)
 - [بيت الجملة](https://alawfaar.com/beitgomla/)
-- [سعودي](https://alawfaar.com/seoudi/)
 - [رويال هاوس](https://alawfaar.com/royalhouse/)
 - [إكسبشن](https://alawfaar.com/exception/)
 

@@ -676,67 +676,6 @@
    ]
   },
   {
-   "id": "lulu-445527",
-   "store": "lulu",
-   "title": "عروض لولو هايبر مصر من 2 حتى 8 ديسمبر 2026 عروض احتفالية",
-   "valid_from": "2026-12-02",
-   "valid_to": "2026-12-08",
-   "pages": [
-    "/assets/flyers/lulu-445527/p1.webp",
-    "/assets/flyers/lulu-445527/p2.webp",
-    "/assets/flyers/lulu-445527/p3.webp",
-    "/assets/flyers/lulu-445527/p4.webp",
-    "/assets/flyers/lulu-445527/p5.webp",
-    "/assets/flyers/lulu-445527/p6.webp",
-    "/assets/flyers/lulu-445527/p7.webp",
-    "/assets/flyers/lulu-445527/p8.webp",
-    "/assets/flyers/lulu-445527/p9.webp",
-    "/assets/flyers/lulu-445527/p10.webp",
-    "/assets/flyers/lulu-445527/p11.webp",
-    "/assets/flyers/lulu-445527/p12.webp",
-    "/assets/flyers/lulu-445527/p13.webp",
-    "/assets/flyers/lulu-445527/p14.webp",
-    "/assets/flyers/lulu-445527/p15.webp",
-    "/assets/flyers/lulu-445527/p16.webp",
-    "/assets/flyers/lulu-445527/p17.webp",
-    "/assets/flyers/lulu-445527/p18.webp",
-    "/assets/flyers/lulu-445527/p19.webp",
-    "/assets/flyers/lulu-445527/p20.webp",
-    "/assets/flyers/lulu-445527/p21.webp",
-    "/assets/flyers/lulu-445527/p22.webp",
-    "/assets/flyers/lulu-445527/p23.webp",
-    "/assets/flyers/lulu-445527/p24.webp",
-    "/assets/flyers/lulu-445527/p25.webp",
-    "/assets/flyers/lulu-445527/p26.webp",
-    "/assets/flyers/lulu-445527/p27.webp",
-    "/assets/flyers/lulu-445527/p28.webp",
-    "/assets/flyers/lulu-445527/p29.webp",
-    "/assets/flyers/lulu-445527/p30.webp",
-    "/assets/flyers/lulu-445527/p31.webp",
-    "/assets/flyers/lulu-445527/p32.webp",
-    "/assets/flyers/lulu-445527/p33.webp",
-    "/assets/flyers/lulu-445527/p34.webp",
-    "/assets/flyers/lulu-445527/p35.webp",
-    "/assets/flyers/lulu-445527/p36.webp",
-    "/assets/flyers/lulu-445527/p37.webp",
-    "/assets/flyers/lulu-445527/p38.webp",
-    "/assets/flyers/lulu-445527/p39.webp",
-    "/assets/flyers/lulu-445527/p40.webp",
-    "/assets/flyers/lulu-445527/p41.webp",
-    "/assets/flyers/lulu-445527/p42.webp",
-    "/assets/flyers/lulu-445527/p43.webp",
-    "/assets/flyers/lulu-445527/p44.webp",
-    "/assets/flyers/lulu-445527/p45.webp",
-    "/assets/flyers/lulu-445527/p46.webp",
-    "/assets/flyers/lulu-445527/p47.webp",
-    "/assets/flyers/lulu-445527/p48.webp",
-    "/assets/flyers/lulu-445527/p49.webp",
-    "/assets/flyers/lulu-445527/p50.webp",
-    "/assets/flyers/lulu-445527/p51.webp",
-    "/assets/flyers/lulu-445527/p52.webp"
-   ]
-  },
-  {
    "id": "rayah-2492",
    "store": "rayah",
    "title": "عروض الجملة من الراية ماركت من ٥ ديسمبر حتى ١٢ ديسمبر ٢٠٢٦",
@@ -860,20 +799,6 @@
     "/assets/flyers/lulu-445456/p5.webp",
     "/assets/flyers/lulu-445456/p6.webp",
     "/assets/flyers/lulu-445456/p7.webp"
-   ]
-  },
-  {
-   "id": "lulu-445468",
-   "store": "lulu",
-   "title": "عروض لولو بارك مول القاهرة الجديدة حتى 8 ديسمبر 2026 عروض حصرية",
-   "valid_from": "2026-12-06",
-   "valid_to": "2026-12-08",
-   "pages": [
-    "/assets/flyers/lulu-445468/p1.webp",
-    "/assets/flyers/lulu-445468/p2.webp",
-    "/assets/flyers/lulu-445468/p3.webp",
-    "/assets/flyers/lulu-445468/p4.webp",
-    "/assets/flyers/lulu-445468/p5.webp"
    ]
   },
   {
@@ -1465,6 +1390,32 @@
     "/assets/flyers/kheirzaman-2510/p8.webp",
     "/assets/flyers/kheirzaman-2510/p9.webp",
     "/assets/flyers/kheirzaman-2510/p10.webp"
+   ]
+  },
+  {
+   "id": "spinneys-2538",
+   "store": "spinneys",
+   "title": "عروض سبينيس إكسترا الأسبوعية من سبينيس من ٩ ديسمبر حتى ١٥ ديسمبر ٢٠٢٦",
+   "valid_from": "2026-12-09",
+   "valid_to": "2026-12-15",
+   "pages": [
+    "/assets/flyers/spinneys-2538/p1.webp",
+    "/assets/flyers/spinneys-2538/p2.webp",
+    "/assets/flyers/spinneys-2538/p3.webp",
+    "/assets/flyers/spinneys-2538/p4.webp"
+   ]
+  },
+  {
+   "id": "alfarjani-2532",
+   "store": "alfarjani",
+   "title": "عروض عيد ميلاد الفرجاني على المنظفات من الفرجاني من ٨ ديسمبر حتى ١٤ ديسمبر ٢٠٢٦",
+   "valid_from": "2026-12-08",
+   "valid_to": "2026-12-14",
+   "pages": [
+    "/assets/flyers/alfarjani-2532/p1.webp",
+    "/assets/flyers/alfarjani-2532/p2.webp",
+    "/assets/flyers/alfarjani-2532/p3.webp",
+    "/assets/flyers/alfarjani-2532/p4.webp"
    ]
   }
  ]
