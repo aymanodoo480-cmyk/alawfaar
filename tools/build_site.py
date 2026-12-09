@@ -269,6 +269,17 @@ class Site(object):
         return (self.crops.get(str(o["id"])) or self.images.get(str(o["id"]))
                 or self.flyer_page_img(o))
 
+    def asset_exists(self, url):
+        """True when a site-relative asset really exists on disk (external URLs count)."""
+        if not url:
+            return False
+        p = str(url)
+        if p.startswith(("http://", "https://", "//")):
+            return True
+        if p.startswith(BASE):
+            p = p[len(BASE):]
+        return os.path.exists(os.path.join(ROOT, p.lstrip("/")))
+
     def cat_path(self, cid):
         return "/%s/" % CATDIR.get(cid, cid)
 
@@ -385,6 +396,8 @@ def share_row(site, url, text):
 def offer_card(site, o, link=None, img_link=None, show_store=True):
     crop = site.crops.get(str(o["id"])) or site.images.get(str(o["id"]))
     img = crop or site.offer_img(o)
+    if img and not site.asset_exists(img):
+        img, crop = None, None
     dims = site.dims.get(str(o["id"])) if crop else None
     disc = float(o.get("old_price") or 0) > float(o["price"])
     ph = ""
@@ -434,10 +447,11 @@ def build_flyer_page(site, f):
     live = site.live(f)
     offers = sorted(site.offers_by_flyer.get(f["id"], []),
                     key=lambda o: (-(float(o.get("discount_pct") or 0)), float(o["price"])))
+    pages = [p for p in (f.get("pages") or []) if site.asset_exists(p)]
     dates = "من %s إلى %s" % (fmt_date(f["valid_from"]), fmt_date(f["valid_to"]))
     title = "مجلة عروض %s %s | %d عرض وصفحات المجلة كاملة" % (sname, dates, len(offers))
     desc = "مجلة عروض %s %s: %d صفحة و%d عرض مستخرج منها بأسعارها، وصفحة لكل عرض. الأوفر." % (
-        sname, dates, len(f["pages"]), len(offers))
+        sname, dates, len(pages), len(offers))
     ld = {"@context": "https://schema.org", "@type": "CollectionPage",
           "name": "مجلة عروض %s %s" % (sname, dates), "url": url, "inLanguage": "ar",
           "dateModified": site.today,
@@ -453,13 +467,13 @@ def build_flyer_page(site, f):
                                                   "seller": {"@type": "Organization", "name": sname},
                                                   "url": url + "#p%d" % max(1, int(o.get("page") or 1))}}}
                              for i, o in enumerate(offers[:60])]}}
-    b = [head(title, desc, path, og_image=f["pages"][0] if f["pages"] else None,
+    b = [head(title, desc, path, og_image=pages[0] if pages else None,
               noindex=not live, ld=ld, kind="article"), '<body>', header_html(site), '<main>']
     b.append('<nav class="crumbs"><a href="/">الرئيسية</a> › <a href="/%s/">عروض %s</a> › <span>مجلة %s</span></nav>'
              % (site.store_dir.get(store, store), esc(sname), esc(fmt_date(f["valid_from"]))))
     b.append('<h1>مجلة عروض %s — %s</h1>' % (esc(sname), esc(dates)))
     b.append('<p class="sub">%d صفحة · %d عرض مستخرج من المجلة · <span class="badge2 %s">%s</span></p>'
-             % (len(f["pages"]), len(offers), "ok" if live else "exp",
+             % (len(pages), len(offers), "ok" if live else "exp",
                 "سارية النهارده" if live else "انتهت صلاحيتها"))
     if not live:
         nxt = site.live_flyers(store)
@@ -467,17 +481,18 @@ def build_flyer_page(site, f):
             ('شوف <a href="%s">أحدث مجلة لـ%s</a>.' % (site.flyer_path(nxt[0]), esc(sname)))
             if nxt else ('شوف <a href="/%s/">كل عروض %s</a>.' % (site.store_dir.get(store, store), esc(sname)))))
     b.append(share_row(site, url, "مجلة عروض %s %s" % (sname, dates)))
-    if f["pages"]:
-        b.append('<h2 class="h2s">صفحات المجلة (%d)</h2><div class="pages">' % len(f["pages"]))
-        for i, p in enumerate(f["pages"]):
+    if pages:
+        b.append('<h2 class="h2s">صفحات المجلة (%d)</h2><div class="pages">' % len(pages))
+        for i, p in enumerate(pages):
             b.append('<figure id="p%d"><img loading="lazy" decoding="async" src="%s" alt="صفحة %d من مجلة عروض %s">'
                      '<figcaption>صفحة %d</figcaption></figure>' % (i + 1, esc(url_of(p)), i + 1, esc(sname), i + 1))
         b.append('</div>')
     if offers:
         b.append('<h2 class="h2s">العروض اللي في المجلة (%d)</h2><div class="grid">' % len(offers))
+        store_path = "/%s/" % site.store_dir.get(store, store)
         for o in offers:
-            b.append(offer_card(site, o, link="#p%d" % max(1, int(o.get("page") or 1)),
-                                img_link="#p%d" % max(1, int(o.get("page") or 1)), show_store=False))
+            anchor = ("#p%d" % max(1, int(o.get("page") or 1))) if pages else store_path
+            b.append(offer_card(site, o, link=anchor, img_link=anchor, show_store=False))
         b.append('</div>')
     others = [x for x in site.flyers_by_store.get(store, []) if x["id"] != f["id"]]
     others.sort(key=lambda x: (not site.live(x), x["valid_from"]), reverse=False)
@@ -502,6 +517,44 @@ def build_flyer_pages(site):
     for f in site.flyers:
         if build_flyer_page(site, f):
             changed.append(site.flyer_path(f))
+    return changed
+
+
+def build_orphan_flyer_pages(site):
+    """Keep flyer pages whose flyer was pruned from the data alive and honest.
+
+    The URL stays live, the page is marked noindex (it is over), and page images
+    that no longer exist are dropped instead of being referenced as broken files.
+    """
+    known = set(f["id"] for f in site.flyers)
+    changed = []
+    for sid, d in sorted(site.store_dir.items()):
+        base = os.path.join(ROOT, d)
+        if not os.path.isdir(base):
+            continue
+        for name in sorted(os.listdir(base)):
+            full = os.path.join(base, name)
+            if not name.isdigit() or not os.path.isdir(full):
+                continue
+            if not os.path.exists(os.path.join(full, "index.html")):
+                continue
+            fid = "%s-%s" % (sid, name)
+            if fid in known:
+                continue
+            offers = site.offers_by_flyer.get(fid, [])
+            pages = []
+            adir = os.path.join(ROOT, "assets", "flyers", fid)
+            if os.path.isdir(adir):
+                imgs = [n for n in os.listdir(adir) if re.match(r"^p\d+\.webp$", n)]
+                imgs.sort(key=lambda n: int(n[1:-5]))
+                pages = ["/assets/flyers/%s/%s" % (fid, n) for n in imgs]
+            vf = min([o.get("valid_from") or "" for o in offers] or [""])
+            vt = max([o.get("valid_to") or "" for o in offers] or [""])
+            if not vf or not vt or (not pages and not offers):
+                continue
+            f = {"id": fid, "store": sid, "valid_from": vf, "valid_to": vt, "pages": pages}
+            if build_flyer_page(site, f):
+                changed.append(site.flyer_path(f))
     return changed
 
 
@@ -978,6 +1031,7 @@ def main():
     summary = []
     if feat.get("flyers"):
         changed += build_flyer_pages(site)
+        changed += build_orphan_flyer_pages(site)
     if feat.get("prices"):
         changed += clean_stale_prices(site)
         price_changed, summary = build_price_pages(site)
