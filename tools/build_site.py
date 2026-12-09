@@ -222,6 +222,7 @@ class Site(object):
         for o in self.offers_doc["offers"]:
             k = (o["store"], o["name_ar"], round(float(o["price"]), 2))
             self.by_key.setdefault(k, o)
+        self.orphans = {}
 
     def live(self, x):
         return str(x.get("valid_to", "")) >= self.today
@@ -249,7 +250,7 @@ class Site(object):
         for f in self.flyers:
             if f["id"] == fid:
                 return f
-        return None
+        return self.orphans.get(fid)
 
     def offer_link(self, o):
         f = self.flyer_by_id(o.get("flyer_id"))
@@ -553,6 +554,7 @@ def build_orphan_flyer_pages(site):
             if not vf or not vt or (not pages and not offers):
                 continue
             f = {"id": fid, "store": sid, "valid_from": vf, "valid_to": vt, "pages": pages}
+            site.orphans[fid] = f
             if build_flyer_page(site, f):
                 changed.append(site.flyer_path(f))
     return changed
