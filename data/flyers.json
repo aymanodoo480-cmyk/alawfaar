@@ -1417,6 +1417,38 @@
     "/assets/flyers/alfarjani-2532/p3.webp",
     "/assets/flyers/alfarjani-2532/p4.webp"
    ]
+  },
+  {
+   "id": "supeco-446298",
+   "store": "supeco",
+   "title": "عروض سوبيكو مصر من اليوم 9 ديسمبر 2026 عروض التوفير",
+   "valid_from": "2026-12-09",
+   "valid_to": "2026-12-09",
+   "pages": [
+    "/assets/flyers/supeco-446298/p1.webp",
+    "/assets/flyers/supeco-446298/p2.webp",
+    "/assets/flyers/supeco-446298/p3.webp",
+    "/assets/flyers/supeco-446298/p4.webp"
+   ]
+  },
+  {
+   "id": "exception-446215",
+   "store": "exception",
+   "title": "عروض إكسبشن ماركت من 10 حتى 12 ديسمبر 2026 عروض نهاية الأسبوع",
+   "valid_from": "2026-12-10",
+   "valid_to": "2026-12-12",
+   "pages": [
+    "/assets/flyers/exception-446215/p1.webp",
+    "/assets/flyers/exception-446215/p2.webp",
+    "/assets/flyers/exception-446215/p3.webp",
+    "/assets/flyers/exception-446215/p4.webp",
+    "/assets/flyers/exception-446215/p5.webp",
+    "/assets/flyers/exception-446215/p6.webp",
+    "/assets/flyers/exception-446215/p7.webp",
+    "/assets/flyers/exception-446215/p8.webp",
+    "/assets/flyers/exception-446215/p9.webp",
+    "/assets/flyers/exception-446215/p10.webp"
+   ]
   }
  ]
 }
