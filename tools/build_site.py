@@ -223,6 +223,11 @@ class Site(object):
             k = (o["store"], o["name_ar"], round(float(o["price"]), 2))
             self.by_key.setdefault(k, o)
         self.orphans = {}
+        self.title_keys = {}
+        for f in self.flyers:
+            k = (f["store"], f.get("valid_from"), f.get("valid_to"),
+                 len(self.offers_by_flyer.get(f["id"], [])))
+            self.title_keys[k] = self.title_keys.get(k, 0) + 1
 
     def live(self, x):
         return str(x.get("valid_to", "")) >= self.today
@@ -269,6 +274,16 @@ class Site(object):
     def offer_img(self, o):
         return (self.crops.get(str(o["id"])) or self.images.get(str(o["id"]))
                 or self.flyer_page_img(o))
+
+    def flyer_thin(self, f, n_offers=None):
+        """A flyer page with almost nothing on it: few offers and few page images.
+
+        Thin pages stay live and linked, but they are kept out of the sitemap and
+        marked noindex, because Google crawls them and declines to index them.
+        """
+        offers = len(self.offers_by_flyer.get(f["id"], [])) if n_offers is None else n_offers
+        pages = [p for p in (f.get("pages") or []) if self.asset_exists(p)]
+        return offers < 6 and len(pages) < 6
 
     def asset_exists(self, url):
         """True when a site-relative asset really exists on disk (external URLs count)."""
@@ -451,8 +466,16 @@ def build_flyer_page(site, f):
     pages = [p for p in (f.get("pages") or []) if site.asset_exists(p)]
     dates = "من %s إلى %s" % (fmt_date(f["valid_from"]), fmt_date(f["valid_to"]))
     title = "مجلة عروض %s %s | %d عرض وصفحات المجلة كاملة" % (sname, dates, len(offers))
-    desc = "مجلة عروض %s %s: %d صفحة و%d عرض مستخرج منها بأسعارها، وصفحة لكل عرض. الأوفر." % (
-        sname, dates, len(pages), len(offers))
+    if site.title_keys.get((store, f.get("valid_from"), f.get("valid_to"), len(offers)), 0) > 1:
+        # two flyers of the same chain can share dates and offer counts: keep the
+        # titles and descriptions distinct so Google does not read them as duplicates
+        title = "مجلة عروض %s %s | %d عرض · مجلة %s" % (sname, dates, len(offers), num)
+        desc_suffix = " مجلة %s." % num
+    else:
+        desc_suffix = ""
+    thin = site.flyer_thin(f, len(offers))
+    desc = "مجلة عروض %s %s: %d صفحة و%d عرض مستخرج منها بأسعارها، وصفحة لكل عرض.%s الأوفر." % (
+        sname, dates, len(pages), len(offers), desc_suffix)
     ld = {"@context": "https://schema.org", "@type": "CollectionPage",
           "name": "مجلة عروض %s %s" % (sname, dates), "url": url, "inLanguage": "ar",
           "dateModified": site.today,
@@ -469,7 +492,7 @@ def build_flyer_page(site, f):
                                                   "url": url + "#p%d" % max(1, int(o.get("page") or 1))}}}
                              for i, o in enumerate(offers[:60])]}}
     b = [head(title, desc, path, og_image=pages[0] if pages else None,
-              noindex=not live, ld=ld, kind="article"), '<body>', header_html(site), '<main>']
+              noindex=(not live) or thin, ld=ld, kind="article"), '<body>', header_html(site), '<main>']
     b.append('<nav class="crumbs"><a href="/">الرئيسية</a> › <a href="/%s/">عروض %s</a> › <span>مجلة %s</span></nav>'
              % (site.store_dir.get(store, store), esc(sname), esc(fmt_date(f["valid_from"]))))
     b.append('<h1>مجلة عروض %s — %s</h1>' % (esc(sname), esc(dates)))
@@ -624,6 +647,14 @@ def build_price_pages(site):
             b.append('<div class="notice">مفيش عرض ساري لـ%s في المجلات الحالية. جرّب تاني بعد تحديث المجلات.</div>' % esc(name))
         b.append('<p class="meta">آخر تحديث: %s · الأسعار من مجلات العروض السارية النهارده (%d عرض).</p>'
                  % (esc(fmt_date(site.today)), len(offers)))
+        if len(offers) > 1:
+            hi = offers[-1]
+            chains = len(set(o["store"] for o in offers))
+            b.append('<p class="meta">بين %d سلسلة: من %.2f ج (%s) لـ%.2f ج (%s)، فرق %.2f ج '
+                     'بين أرخص وأغلى سعر ساري النهارده.</p>'
+                     % (chains, float(best["price"]), esc(site.store_name(best["store"])),
+                        float(hi["price"]), esc(site.store_name(hi["store"])),
+                        float(hi["price"]) - float(best["price"])))
         if offers:
             b.append('<table class="pt"><thead><tr><th>السلعة</th><th>السعر</th><th>كان</th>'
                      '<th>السلسلة</th><th>لحد</th><th>المجلة</th></tr></thead><tbody>')
@@ -975,6 +1006,131 @@ def enhance_all(site):
     return changed
 
 
+# ---------------------------------------------------------------- internal links
+LINKS_MARK = "<!--ALW-LINKS-->"
+
+
+def latest_per_store_block(site):
+    """One chip per chain pointing at its newest live flyer.
+
+    Every chain and category page carries it, so every live magazine page picks
+    up inbound links from the whole site instead of only from its own chain page.
+    """
+    newest = {}
+    for f in site.flyers:
+        if not site.live(f):
+            continue
+        cur = newest.get(f["store"])
+        if cur is None or f["valid_from"] > cur["valid_from"]:
+            newest[f["store"]] = f
+    # a thin flyer is noindex: prefer the newest magazine that is worth indexing
+    for sid, f in list(newest.items()):
+        if not site.flyer_thin(f):
+            continue
+        better = [x for x in site.flyers
+                  if x["store"] == sid and site.live(x) and not site.flyer_thin(x)]
+        if better:
+            newest[sid] = sorted(better, key=lambda x: x["valid_from"])[-1]
+    if not newest:
+        return ""
+    order = [s["id"] for s in site.stores if s["id"] in newest]
+    out = ['<section class="latest">' + LINKS_MARK,
+           '<h2>أحدث مجلة في كل سلسلة</h2>',
+           '<p class="meta">لينك مباشر لآخر مجلة نزلت في كل سوبر ماركت.</p><div class="flyernav">']
+    for sid in order:
+        f = newest[sid]
+        out.append('<a class="chip" href="%s">%s — %s</a>'
+                   % (site.flyer_path(f), esc(site.store_name(sid)), esc(fmt_date(f["valid_from"]))))
+    out.append('</div></section>')
+    return "".join(out)
+
+
+def add_latest_links(site):
+    """Insert the newest-flyer-per-chain block into chain and category pages."""
+    block = latest_per_store_block(site)
+    if not block:
+        return []
+    changed = []
+    dirs = [d for d in site.store_dir.values()] + [c for c in CATDIR.values()]
+    for d in dirs:
+        rel = os.path.join(d, "index.html")
+        full = os.path.join(ROOT, rel)
+        if not os.path.exists(full):
+            continue
+        with open(full, encoding="utf-8") as fh:
+            s = fh.read()
+        if "</main>" not in s:
+            continue
+        if LINKS_MARK in s:
+            s2 = re.sub(r'<section class="latest">.*?</section>', lambda m: block, s, count=1, flags=re.S)
+        else:
+            s2 = s.replace("</main>", block + "</main>", 1)
+        if s2 != s and write_if_changed(rel, s2):
+            changed.append("/%s/" % d)
+    return changed
+
+
+# ---------------------------------------------------------------- structured data
+DATASET_MARK = "<!--ALW-NODATASET-->"
+
+
+def drop_unlicensed_dataset(site):
+    """Drop Dataset entities that describe a dataset the site does not publish.
+
+    Search Console reports them as incomplete (missing license), and the page is
+    a daily price article, not a published, licensed dataset. If the site ever
+    publishes a machine-readable feed, Dataset can come back with a real
+    distribution URL and a license we can actually assert.
+    """
+    changed = []
+    for root, dirs, files in os.walk(ROOT):
+        dirs[:] = [d for d in dirs if d not in ("assets", "data", "tools", ".git")]
+        for fn in files:
+            if not fn.endswith(".html"):
+                continue
+            full = os.path.join(root, fn)
+            with open(full, encoding="utf-8") as fh:
+                s = fh.read()
+            if '"Dataset"' not in s or DATASET_MARK in s:
+                continue
+
+            def clean(node):
+                if isinstance(node, dict):
+                    if node.get("@type") == "Dataset":
+                        return None
+                    out = {}
+                    for k, v in node.items():
+                        cv = clean(v)
+                        if cv is not None:
+                            out[k] = cv
+                    return out
+                if isinstance(node, list):
+                    return [x for x in (clean(v) for v in node) if x is not None]
+                return node
+
+            def strip(m):
+                try:
+                    doc = json.loads(m.group(1))
+                except Exception:
+                    return m.group(0)
+                doc = clean(doc)
+                if doc is None:
+                    return ""
+                return ('<script type="application/ld+json">'
+                        + json.dumps(doc, ensure_ascii=False, separators=(",", ":"))
+                        + '</script>')
+
+            s2 = re.sub(r'<script type="application/ld\+json">(.*?)</script>', strip, s, flags=re.S)
+            if s2 == s:
+                continue
+            s2 = (s2.replace("</head>", DATASET_MARK + "</head>", 1)
+                  if "</head>" in s2 else s2 + DATASET_MARK)
+            rel = os.path.relpath(full, ROOT)
+            if write_if_changed(rel, s2):
+                changed.append("/" + rel.replace(os.sep, "/").replace("index.html", ""))
+    return changed
+
+
 # ---------------------------------------------------------------- sitemap
 def build_sitemap(site):
     path = os.path.join(ROOT, "sitemap.xml")
@@ -987,12 +1143,13 @@ def build_sitemap(site):
         if u not in seen:
             seen.add(u)
             urls.append(u)
-    expired = set(site.flyer_url(f) for f in site.flyers if not site.live(f))
+    expired = set(site.flyer_url(f) for f in site.flyers
+                  if (not site.live(f)) or site.flyer_thin(f))
     if expired:
         urls = [u for u in urls if u not in expired]
         seen = set(urls)
     for f in site.flyers:
-        if site.live(f):
+        if site.live(f) and not site.flyer_thin(f):
             add(site.flyer_url(f))
     add(BASE + "/price/")
     for slug, _n, _k, _x, _c in STAPLES:
@@ -1041,6 +1198,8 @@ def main():
     if feat.get("search") and build_search_page(site):
         changed.append("/search/")
     changed += enhance_all(site)
+    changed += add_latest_links(site)
+    changed += drop_unlicensed_dataset(site)
     if enhance_home(site):
         changed.append("/")
     if (feat.get("flyers") or feat.get("prices")) and build_sitemap(site):
