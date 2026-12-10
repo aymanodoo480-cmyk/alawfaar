@@ -29,6 +29,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [بيت الجملة](https://alawfaar.com/beitgomla/)
 - [رويال هاوس](https://alawfaar.com/royalhouse/)
 - [إكسبشن](https://alawfaar.com/exception/)
+- [الضحى](https://alawfaar.com/dahaa/)
 
 ## Category pages
 - [عروض البقالة (أرز ومكرونة وسكر ودقيق)](https://alawfaar.com/grocery/)

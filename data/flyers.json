@@ -119,6 +119,11 @@
    "id": "exception",
    "name_ar": "إكسبشن",
    "name_en": "Exception"
+  },
+  {
+   "id": "dahaa",
+   "name_ar": "الضحى",
+   "name_en": "Asswak El Dahaa"
   }
  ],
  "categories": [
@@ -154,35 +159,6 @@
  "channel_url": "https://whatsapp.com/channel/0029Vb9a4GoAjPXTq8QNf33a",
  "fb_url": "https://www.facebook.com/profile.php?id=61575357581041",
  "flyers": [
-  {
-   "id": "awladragab-2436",
-   "store": "awladragab",
-   "title": "عروض شتاء العروض من أولاد رجب من 26 نوفمبر حتى 9 ديسمبر 2026",
-   "valid_from": "2026-11-26",
-   "valid_to": "2026-12-09",
-   "pages": [
-    "/assets/flyers/awladragab-2436/p1.webp",
-    "/assets/flyers/awladragab-2436/p2.webp",
-    "/assets/flyers/awladragab-2436/p3.webp",
-    "/assets/flyers/awladragab-2436/p4.webp",
-    "/assets/flyers/awladragab-2436/p5.webp",
-    "/assets/flyers/awladragab-2436/p6.webp",
-    "/assets/flyers/awladragab-2436/p7.webp",
-    "/assets/flyers/awladragab-2436/p8.webp",
-    "/assets/flyers/awladragab-2436/p9.webp",
-    "/assets/flyers/awladragab-2436/p10.webp",
-    "/assets/flyers/awladragab-2436/p11.webp",
-    "/assets/flyers/awladragab-2436/p12.webp",
-    "/assets/flyers/awladragab-2436/p13.webp",
-    "/assets/flyers/awladragab-2436/p14.webp",
-    "/assets/flyers/awladragab-2436/p15.webp",
-    "/assets/flyers/awladragab-2436/p16.webp",
-    "/assets/flyers/awladragab-2436/p17.webp",
-    "/assets/flyers/awladragab-2436/p18.webp",
-    "/assets/flyers/awladragab-2436/p19.webp",
-    "/assets/flyers/awladragab-2436/p20.webp"
-   ]
-  },
   {
    "id": "alfarjani-2428",
    "store": "alfarjani",
@@ -1119,28 +1095,6 @@
    ]
   },
   {
-   "id": "beitgomla-2515",
-   "store": "beitgomla",
-   "title": "عروض الفريش من بيت الجملة من ٧ ديسمبر حتى ٩ ديسمبر ٢٠٢٦",
-   "valid_from": "2026-12-07",
-   "valid_to": "2026-12-09",
-   "pages": [
-    "/assets/flyers/beitgomla-2515/p1.webp",
-    "/assets/flyers/beitgomla-2515/p2.webp",
-    "/assets/flyers/beitgomla-2515/p3.webp",
-    "/assets/flyers/beitgomla-2515/p4.webp",
-    "/assets/flyers/beitgomla-2515/p5.webp",
-    "/assets/flyers/beitgomla-2515/p6.webp",
-    "/assets/flyers/beitgomla-2515/p7.webp",
-    "/assets/flyers/beitgomla-2515/p8.webp",
-    "/assets/flyers/beitgomla-2515/p9.webp",
-    "/assets/flyers/beitgomla-2515/p10.webp",
-    "/assets/flyers/beitgomla-2515/p11.webp",
-    "/assets/flyers/beitgomla-2515/p12.webp",
-    "/assets/flyers/beitgomla-2515/p13.webp"
-   ]
-  },
-  {
    "id": "arafa-2519",
    "store": "arafa",
    "title": "عروض مهرجان المنظفات والتجميل من عرفة ماركت من ٨ ديسمبر حتى ١٥ ديسمبر ٢٠٢٦",
@@ -1362,18 +1316,6 @@
    ]
   },
   {
-   "id": "bim-2512",
-   "store": "bim",
-   "title": "عروض كل احتياجات البيت من بيم من ٧ ديسمبر حتى ٩ ديسمبر ٢٠٢٦",
-   "valid_from": "2026-12-07",
-   "valid_to": "2026-12-09",
-   "pages": [
-    "/assets/flyers/bim-2512/p1.webp",
-    "/assets/flyers/bim-2512/p2.webp",
-    "/assets/flyers/bim-2512/p3.webp"
-   ]
-  },
-  {
    "id": "kheirzaman-2510",
    "store": "kheirzaman",
    "title": "أقوى عروض نهاية السنة من خير زمان من ١ ديسمبر حتى ١٥ ديسمبر ٢٠٢٦",
@@ -1419,19 +1361,6 @@
    ]
   },
   {
-   "id": "supeco-446298",
-   "store": "supeco",
-   "title": "عروض سوبيكو مصر من اليوم 9 ديسمبر 2026 عروض التوفير",
-   "valid_from": "2026-12-09",
-   "valid_to": "2026-12-09",
-   "pages": [
-    "/assets/flyers/supeco-446298/p1.webp",
-    "/assets/flyers/supeco-446298/p2.webp",
-    "/assets/flyers/supeco-446298/p3.webp",
-    "/assets/flyers/supeco-446298/p4.webp"
-   ]
-  },
-  {
    "id": "exception-446215",
    "store": "exception",
    "title": "عروض إكسبشن ماركت من 10 حتى 12 ديسمبر 2026 عروض نهاية الأسبوع",
@@ -1448,6 +1377,49 @@
     "/assets/flyers/exception-446215/p8.webp",
     "/assets/flyers/exception-446215/p9.webp",
     "/assets/flyers/exception-446215/p10.webp"
+   ]
+  },
+  {
+   "id": "dahaa-445245",
+   "store": "dahaa",
+   "title": "عروض أسواق الضحى المعادى الجديدة حتى 12 ديسمبر 2026 أفضل سعر",
+   "valid_from": "2026-12-10",
+   "valid_to": "2026-12-12",
+   "pages": [
+    "/assets/flyers/dahaa-445245/p1.webp",
+    "/assets/flyers/dahaa-445245/p2.webp",
+    "/assets/flyers/dahaa-445245/p3.webp",
+    "/assets/flyers/dahaa-445245/p4.webp",
+    "/assets/flyers/dahaa-445245/p5.webp",
+    "/assets/flyers/dahaa-445245/p6.webp",
+    "/assets/flyers/dahaa-445245/p7.webp",
+    "/assets/flyers/dahaa-445245/p8.webp"
+   ]
+  },
+  {
+   "id": "arafa-2542",
+   "store": "arafa",
+   "title": "عروض الشتاء من عرفة ماركت من ١٠ ديسمبر حتى ١٢ ديسمبر ٢٠٢٦",
+   "valid_from": "2026-12-10",
+   "valid_to": "2026-12-12",
+   "pages": [
+    "/assets/flyers/arafa-2542/p1.webp",
+    "/assets/flyers/arafa-2542/p2.webp",
+    "/assets/flyers/arafa-2542/p3.webp",
+    "/assets/flyers/arafa-2542/p4.webp",
+    "/assets/flyers/arafa-2542/p5.webp",
+    "/assets/flyers/arafa-2542/p6.webp",
+    "/assets/flyers/arafa-2542/p7.webp",
+    "/assets/flyers/arafa-2542/p8.webp",
+    "/assets/flyers/arafa-2542/p9.webp",
+    "/assets/flyers/arafa-2542/p10.webp",
+    "/assets/flyers/arafa-2542/p11.webp",
+    "/assets/flyers/arafa-2542/p12.webp",
+    "/assets/flyers/arafa-2542/p13.webp",
+    "/assets/flyers/arafa-2542/p14.webp",
+    "/assets/flyers/arafa-2542/p15.webp",
+    "/assets/flyers/arafa-2542/p16.webp",
+    "/assets/flyers/arafa-2542/p17.webp"
    ]
   }
  ]
