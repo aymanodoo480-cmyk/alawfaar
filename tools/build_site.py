@@ -650,11 +650,10 @@ def build_price_pages(site):
         if len(offers) > 1:
             hi = offers[-1]
             chains = len(set(o["store"] for o in offers))
-            b.append('<p class="meta">بين %d سلسلة: من %.2f ج (%s) لـ%.2f ج (%s)، فرق %.2f ج '
-                     'بين أرخص وأغلى سعر ساري النهارده.</p>'
+            b.append('<p class="meta">بين %d سلسلة، الأسعار السارية من %.2f ج (%s) لـ%.2f ج (%s) '
+                     'حسب العبوة والسلسلة.</p>'
                      % (chains, float(best["price"]), esc(site.store_name(best["store"])),
-                        float(hi["price"]), esc(site.store_name(hi["store"])),
-                        float(hi["price"]) - float(best["price"])))
+                        float(hi["price"]), esc(site.store_name(hi["store"]))))
         if offers:
             b.append('<table class="pt"><thead><tr><th>السلعة</th><th>السعر</th><th>كان</th>'
                      '<th>السلسلة</th><th>لحد</th><th>المجلة</th></tr></thead><tbody>')
