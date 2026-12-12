@@ -13,7 +13,6 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [كارفور](https://alawfaar.com/carrefour/)
 - [بيم](https://alawfaar.com/bim/)
 - [الفرجاني](https://alawfaar.com/alfarjani/)
-- [الهواري](https://alawfaar.com/hawary/)
 - [بنده](https://alawfaar.com/panda/)
 - [عرفة ماركت](https://alawfaar.com/arafa/)
 - [سوبيكو](https://alawfaar.com/supeco/)
@@ -26,6 +25,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [رويال هاوس](https://alawfaar.com/royalhouse/)
 - [إكسبشن](https://alawfaar.com/exception/)
 - [الضحى](https://alawfaar.com/dahaa/)
+- [هايبر النسر](https://alawfaar.com/hypernasr/)
 
 ## Category pages
 - [عروض البقالة (أرز ومكرونة وسكر ودقيق)](https://alawfaar.com/grocery/)

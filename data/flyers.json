@@ -124,6 +124,11 @@
    "id": "dahaa",
    "name_ar": "الضحى",
    "name_en": "Asswak El Dahaa"
+  },
+  {
+   "id": "hypernasr",
+   "name_ar": "هايبر النسر",
+   "name_en": "Hyper El Nasr"
   }
  ],
  "categories": [
@@ -1320,6 +1325,35 @@
     "/assets/flyers/carrefour-2449/p26.webp",
     "/assets/flyers/carrefour-2449/p27.webp",
     "/assets/flyers/carrefour-2449/p28.webp"
+   ]
+  },
+  {
+   "id": "hypernasr-445805",
+   "store": "hypernasr",
+   "title": "عروض هايبر النسر من 4 حتى 17 ديسمبر 2026 عروض الشتاء",
+   "valid_from": "2026-12-04",
+   "valid_to": "2026-12-17",
+   "pages": [
+    "/assets/flyers/hypernasr-445805/p1.webp",
+    "/assets/flyers/hypernasr-445805/p2.webp",
+    "/assets/flyers/hypernasr-445805/p3.webp",
+    "/assets/flyers/hypernasr-445805/p4.webp",
+    "/assets/flyers/hypernasr-445805/p5.webp",
+    "/assets/flyers/hypernasr-445805/p6.webp",
+    "/assets/flyers/hypernasr-445805/p7.webp",
+    "/assets/flyers/hypernasr-445805/p8.webp",
+    "/assets/flyers/hypernasr-445805/p9.webp",
+    "/assets/flyers/hypernasr-445805/p10.webp",
+    "/assets/flyers/hypernasr-445805/p11.webp",
+    "/assets/flyers/hypernasr-445805/p12.webp",
+    "/assets/flyers/hypernasr-445805/p13.webp",
+    "/assets/flyers/hypernasr-445805/p14.webp",
+    "/assets/flyers/hypernasr-445805/p15.webp",
+    "/assets/flyers/hypernasr-445805/p16.webp",
+    "/assets/flyers/hypernasr-445805/p17.webp",
+    "/assets/flyers/hypernasr-445805/p18.webp",
+    "/assets/flyers/hypernasr-445805/p19.webp",
+    "/assets/flyers/hypernasr-445805/p20.webp"
    ]
   }
  ]
