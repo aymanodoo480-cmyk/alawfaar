@@ -20,11 +20,9 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [مترو ماركت](https://alawfaar.com/metro/)
 - [الراية](https://alawfaar.com/rayah/)
 - [زهران ماركت](https://alawfaar.com/zahran/)
+- [لولو](https://alawfaar.com/lulu/)
 - [سبينيس](https://alawfaar.com/spinneys/)
-- [بيت الجملة](https://alawfaar.com/beitgomla/)
 - [رويال هاوس](https://alawfaar.com/royalhouse/)
-- [إكسبشن](https://alawfaar.com/exception/)
-- [الضحى](https://alawfaar.com/dahaa/)
 - [هايبر النسر](https://alawfaar.com/hypernasr/)
 
 ## Category pages
