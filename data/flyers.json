@@ -134,6 +134,11 @@
    "id": "halalmarket",
    "name_ar": "حلال ماركت",
    "name_en": "Halal Market"
+  },
+  {
+   "id": "yasin",
+   "name_ar": "الياسين",
+   "name_en": "El Yasin"
   }
  ],
  "categories": [
@@ -1373,6 +1378,50 @@
     "/assets/flyers/rayah-446638/p4.webp",
     "/assets/flyers/rayah-446638/p5.webp",
     "/assets/flyers/rayah-446638/p6.webp"
+   ]
+  },
+  {
+   "id": "lulu-446225",
+   "store": "lulu",
+   "title": "عروض لولو بارك مول القاهرة الجديدة حتى 15 ديسمبر 2026 عروض حصرية",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-15",
+   "pages": [
+    "/assets/flyers/lulu-446225/p1.webp",
+    "/assets/flyers/lulu-446225/p2.webp",
+    "/assets/flyers/lulu-446225/p3.webp",
+    "/assets/flyers/lulu-446225/p4.webp",
+    "/assets/flyers/lulu-446225/p5.webp"
+   ]
+  },
+  {
+   "id": "yasin-446841",
+   "store": "yasin",
+   "title": "عروض الياسين بلقاس المنصورة اليوم الإثنين 14 ديسمبر 2026 عروض اليوم",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-14",
+   "pages": [
+    "/assets/flyers/yasin-446841/p1.webp"
+   ]
+  },
+  {
+   "id": "panda-446794",
+   "store": "panda",
+   "title": "عروض بنده مصر يوم الإثنين 14 ديسمبر 2026 عروض يوم الإثنين",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-14",
+   "pages": [
+    "/assets/flyers/panda-446794/p1.webp",
+    "/assets/flyers/panda-446794/p2.webp",
+    "/assets/flyers/panda-446794/p3.webp",
+    "/assets/flyers/panda-446794/p4.webp",
+    "/assets/flyers/panda-446794/p5.webp",
+    "/assets/flyers/panda-446794/p6.webp",
+    "/assets/flyers/panda-446794/p7.webp",
+    "/assets/flyers/panda-446794/p8.webp",
+    "/assets/flyers/panda-446794/p9.webp",
+    "/assets/flyers/panda-446794/p10.webp",
+    "/assets/flyers/panda-446794/p11.webp"
    ]
   }
  ]

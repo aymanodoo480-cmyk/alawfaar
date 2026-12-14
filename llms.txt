@@ -25,6 +25,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [رويال هاوس](https://alawfaar.com/royalhouse/)
 - [هايبر النسر](https://alawfaar.com/hypernasr/)
 - [حلال ماركت](https://alawfaar.com/halalmarket/)
+- [الياسين](https://alawfaar.com/yasin/)
 
 ## Category pages
 - [عروض البقالة (أرز ومكرونة وسكر ودقيق)](https://alawfaar.com/grocery/)
