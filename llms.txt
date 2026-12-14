@@ -24,6 +24,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [سبينيس](https://alawfaar.com/spinneys/)
 - [رويال هاوس](https://alawfaar.com/royalhouse/)
 - [هايبر النسر](https://alawfaar.com/hypernasr/)
+- [حلال ماركت](https://alawfaar.com/halalmarket/)
 
 ## Category pages
 - [عروض البقالة (أرز ومكرونة وسكر ودقيق)](https://alawfaar.com/grocery/)

@@ -129,6 +129,11 @@
    "id": "hypernasr",
    "name_ar": "هايبر النسر",
    "name_en": "Hyper El Nasr"
+  },
+  {
+   "id": "halalmarket",
+   "name_ar": "حلال ماركت",
+   "name_en": "Halal Market"
   }
  ],
  "categories": [
@@ -1330,6 +1335,44 @@
     "/assets/flyers/lulu-446333/p58.webp",
     "/assets/flyers/lulu-446333/p59.webp",
     "/assets/flyers/lulu-446333/p60.webp"
+   ]
+  },
+  {
+   "id": "lulu-446811",
+   "store": "lulu",
+   "title": "عروض لولو هايبر مصر يوم الإثنين 14 ديسمبر 2026 الإثنين الطازج",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-14",
+   "pages": [
+    "/assets/flyers/lulu-446811/p1.webp",
+    "/assets/flyers/lulu-446811/p2.webp",
+    "/assets/flyers/lulu-446811/p3.webp"
+   ]
+  },
+  {
+   "id": "halalmarket-446608",
+   "store": "halalmarket",
+   "title": "عروض حلال ماركت المرج والخانكة حتى 14 ديسمبر 2026 عرض الإسبوع",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-14",
+   "pages": [
+    "/assets/flyers/halalmarket-446608/p1.webp",
+    "/assets/flyers/halalmarket-446608/p2.webp"
+   ]
+  },
+  {
+   "id": "rayah-446638",
+   "store": "rayah",
+   "title": "عروض الراية ماركت من 11 حتى 17 ديسمبر 2026 عروض الجملة",
+   "valid_from": "2026-12-11",
+   "valid_to": "2026-12-17",
+   "pages": [
+    "/assets/flyers/rayah-446638/p1.webp",
+    "/assets/flyers/rayah-446638/p2.webp",
+    "/assets/flyers/rayah-446638/p3.webp",
+    "/assets/flyers/rayah-446638/p4.webp",
+    "/assets/flyers/rayah-446638/p5.webp",
+    "/assets/flyers/rayah-446638/p6.webp"
    ]
   }
  ]
