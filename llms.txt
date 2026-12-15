@@ -14,6 +14,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [الفرجاني](https://alawfaar.com/alfarjani/)
 - [بنده](https://alawfaar.com/panda/)
 - [عرفة ماركت](https://alawfaar.com/arafa/)
+- [أبو صالح](https://alawfaar.com/abusaleh/)
 - [سوبيكو](https://alawfaar.com/supeco/)
 - [خير زمان](https://alawfaar.com/kheirzaman/)
 - [مترو ماركت](https://alawfaar.com/metro/)
@@ -24,6 +25,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [بيت الجملة](https://alawfaar.com/beitgomla/)
 - [رويال هاوس](https://alawfaar.com/royalhouse/)
 - [هايبر النسر](https://alawfaar.com/hypernasr/)
+- [الدنيا بخير](https://alawfaar.com/donia/)
 
 ## Category pages
 - [عروض البقالة (أرز ومكرونة وسكر ودقيق)](https://alawfaar.com/grocery/)

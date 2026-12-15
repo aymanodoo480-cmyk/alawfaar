@@ -139,6 +139,11 @@
    "id": "yasin",
    "name_ar": "الياسين",
    "name_en": "El Yasin"
+  },
+  {
+   "id": "donia",
+   "name_ar": "الدنيا بخير",
+   "name_en": "El Donia Bekheir"
   }
  ],
  "categories": [
@@ -878,33 +883,6 @@
    ]
   },
   {
-   "id": "abusaleh-444693",
-   "store": "abusaleh",
-   "title": "عروض ماركت ألبان أبو صالح حتى 7 ديسمبر 2026 الجمعة البيضاء",
-   "valid_from": "2026-12-07",
-   "valid_to": "2026-12-07",
-   "pages": [
-    "/assets/flyers/abusaleh-444693/p1.webp",
-    "/assets/flyers/abusaleh-444693/p2.webp",
-    "/assets/flyers/abusaleh-444693/p3.webp",
-    "/assets/flyers/abusaleh-444693/p4.webp",
-    "/assets/flyers/abusaleh-444693/p5.webp",
-    "/assets/flyers/abusaleh-444693/p6.webp",
-    "/assets/flyers/abusaleh-444693/p7.webp",
-    "/assets/flyers/abusaleh-444693/p8.webp",
-    "/assets/flyers/abusaleh-444693/p9.webp",
-    "/assets/flyers/abusaleh-444693/p10.webp",
-    "/assets/flyers/abusaleh-444693/p11.webp",
-    "/assets/flyers/abusaleh-444693/p12.webp",
-    "/assets/flyers/abusaleh-444693/p13.webp",
-    "/assets/flyers/abusaleh-444693/p14.webp",
-    "/assets/flyers/abusaleh-444693/p15.webp",
-    "/assets/flyers/abusaleh-444693/p16.webp",
-    "/assets/flyers/abusaleh-444693/p17.webp",
-    "/assets/flyers/abusaleh-444693/p18.webp"
-   ]
-  },
-  {
    "id": "bim-2513",
    "store": "bim",
    "title": "عروض الأسبوع لاحتياجات البيت من بيم من ٧ ديسمبر حتى ١٤ ديسمبر ٢٠٢٦",
@@ -1245,6 +1223,54 @@
     "/assets/flyers/alfarjani-2600/p2.webp",
     "/assets/flyers/alfarjani-2600/p3.webp",
     "/assets/flyers/alfarjani-2600/p4.webp"
+   ]
+  },
+  {
+   "id": "abusaleh-446932",
+   "store": "abusaleh",
+   "title": "عروض ماركت ألبان أبو صالح حتى 19 ديسمبر 2026 عروض نهاية السنة",
+   "valid_from": "2026-12-15",
+   "valid_to": "2026-12-19",
+   "pages": [
+    "https://images.tsawq.net/2026/dec-26/1797284823-71bb5407.webp",
+    "https://images.tsawq.net/2026/dec-26/1797284823-1febe6e0.webp",
+    "https://images.tsawq.net/2026/dec-26/1797284823-2ccfa13c.webp"
+   ]
+  },
+  {
+   "id": "supeco-446968",
+   "store": "supeco",
+   "title": "عروض سوبيكو مصر من اليوم 15 ديسمبر 2026 افتتاح فرع دمياط الجديدة",
+   "valid_from": "2026-12-15",
+   "valid_to": "2026-12-15",
+   "pages": [
+    "https://images.tsawq.net/2026/dec-26/1797341655-a9504ac4.webp",
+    "https://images.tsawq.net/2026/dec-26/1797341655-b6fd0a45.webp",
+    "https://images.tsawq.net/2026/dec-26/1797341655-9643832c.webp",
+    "https://images.tsawq.net/2026/dec-26/1797341655-4de2c31e.webp",
+    "https://images.tsawq.net/2026/dec-26/1797341655-6da41d9b.webp",
+    "https://images.tsawq.net/2026/dec-26/1797341655-b7a047d9.webp",
+    "https://images.tsawq.net/2026/dec-26/1797341655-3a3c8df9.webp",
+    "https://images.tsawq.net/2026/dec-26/1797341655-6a9abaf2.webp",
+    "https://images.tsawq.net/2026/dec-26/1797341655-9dc14d42.webp"
+   ]
+  },
+  {
+   "id": "donia-446764",
+   "store": "donia",
+   "title": "عروض الدنيا بخير الإسماعيلية من 13 حتى 24 ديسمبر 2026 عرض خاص",
+   "valid_from": "2026-12-13",
+   "valid_to": "2026-12-24",
+   "pages": [
+    "https://images.tsawq.net/2026/dec-26/1797166993-011e5a12.webp",
+    "https://images.tsawq.net/2026/dec-26/1797166993-b510bfd3.webp",
+    "https://images.tsawq.net/2026/dec-26/1797166993-b2a02086.webp",
+    "https://images.tsawq.net/2026/dec-26/1797166993-40130902.webp",
+    "https://images.tsawq.net/2026/dec-26/1797166993-88195751.webp",
+    "https://images.tsawq.net/2026/dec-26/1797166993-8d41af1e.webp",
+    "https://images.tsawq.net/2026/dec-26/1797166993-5de94ac2.webp",
+    "https://images.tsawq.net/2026/dec-26/1797166993-1f681160.webp",
+    "https://images.tsawq.net/2026/dec-26/1797166993-e1e5373c.webp"
    ]
   }
  ]
