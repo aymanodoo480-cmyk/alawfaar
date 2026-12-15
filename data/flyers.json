@@ -500,25 +500,6 @@
    ]
   },
   {
-   "id": "awladragab-2490",
-   "store": "awladragab",
-   "title": "عروض الويك اند من أولاد رجب من ٣ ديسمبر حتى ١٠ ديسمبر ٢٠٢٦",
-   "valid_from": "2026-12-03",
-   "valid_to": "2026-12-10",
-   "pages": [
-    "/assets/flyers/awladragab-2490/p1.webp",
-    "/assets/flyers/awladragab-2490/p2.webp",
-    "/assets/flyers/awladragab-2490/p3.webp",
-    "/assets/flyers/awladragab-2490/p4.webp",
-    "/assets/flyers/awladragab-2490/p5.webp",
-    "/assets/flyers/awladragab-2490/p6.webp",
-    "/assets/flyers/awladragab-2490/p7.webp",
-    "/assets/flyers/awladragab-2490/p8.webp",
-    "/assets/flyers/awladragab-2490/p9.webp",
-    "/assets/flyers/awladragab-2490/p10.webp"
-   ]
-  },
-  {
    "id": "hawary-2327",
    "store": "hawary",
    "title": "عروض الشتاء من الهواري من 18 نوفمبر حتى 11 ديسمبر 2026",
@@ -1023,19 +1004,6 @@
    ]
   },
   {
-   "id": "alfarjani-2532",
-   "store": "alfarjani",
-   "title": "عروض عيد ميلاد الفرجاني على المنظفات من الفرجاني من ٨ ديسمبر حتى ١٤ ديسمبر ٢٠٢٦",
-   "valid_from": "2026-12-08",
-   "valid_to": "2026-12-14",
-   "pages": [
-    "/assets/flyers/alfarjani-2532/p1.webp",
-    "/assets/flyers/alfarjani-2532/p2.webp",
-    "/assets/flyers/alfarjani-2532/p3.webp",
-    "/assets/flyers/alfarjani-2532/p4.webp"
-   ]
-  },
-  {
    "id": "exception-446215",
    "store": "exception",
    "title": "عروض إكسبشن ماركت من 10 حتى 12 ديسمبر 2026 عروض نهاية الأسبوع",
@@ -1250,6 +1218,33 @@
     "/assets/flyers/beitgomla-2533/p22.webp",
     "/assets/flyers/beitgomla-2533/p23.webp",
     "/assets/flyers/beitgomla-2533/p24.webp"
+   ]
+  },
+  {
+   "id": "awladragab-2598",
+   "store": "awladragab",
+   "title": "عروض وسط الأسبوع من أولاد رجب من 14 ديسمبر حتى 20 ديسمبر 2026",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-20",
+   "pages": [
+    "/assets/flyers/awladragab-2598/p1.webp",
+    "/assets/flyers/awladragab-2598/p2.webp",
+    "/assets/flyers/awladragab-2598/p3.webp",
+    "/assets/flyers/awladragab-2598/p4.webp",
+    "/assets/flyers/awladragab-2598/p5.webp"
+   ]
+  },
+  {
+   "id": "alfarjani-2600",
+   "store": "alfarjani",
+   "title": "عروض الشتاء على الألبان من الفرجاني من 10 ديسمبر حتى 21 ديسمبر 2026",
+   "valid_from": "2026-12-10",
+   "valid_to": "2026-12-21",
+   "pages": [
+    "/assets/flyers/alfarjani-2600/p1.webp",
+    "/assets/flyers/alfarjani-2600/p2.webp",
+    "/assets/flyers/alfarjani-2600/p3.webp",
+    "/assets/flyers/alfarjani-2600/p4.webp"
    ]
   }
  ]

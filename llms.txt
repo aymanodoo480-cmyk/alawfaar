@@ -10,6 +10,8 @@ Sitemap: https://alawfaar.com/sitemap.xml
 
 ## Supermarket pages
 - [كارفور](https://alawfaar.com/carrefour/)
+- [أولاد رجب](https://alawfaar.com/awlad-ragab/)
+- [الفرجاني](https://alawfaar.com/alfarjani/)
 - [بنده](https://alawfaar.com/panda/)
 - [عرفة ماركت](https://alawfaar.com/arafa/)
 - [سوبيكو](https://alawfaar.com/supeco/)
