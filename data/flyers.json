@@ -194,23 +194,6 @@
    ]
   },
   {
-   "id": "supeco-445285",
-   "store": "supeco",
-   "title": "عروض سوبيكو مصر من 1 حتى 15 ديسمبر 2026 توفير أخر السنة",
-   "valid_from": "2026-12-01",
-   "valid_to": "2026-12-15",
-   "pages": [
-    "/assets/flyers/supeco-445285/p1.webp",
-    "/assets/flyers/supeco-445285/p2.webp",
-    "/assets/flyers/supeco-445285/p3.webp",
-    "/assets/flyers/supeco-445285/p4.webp",
-    "/assets/flyers/supeco-445285/p5.webp",
-    "/assets/flyers/supeco-445285/p6.webp",
-    "/assets/flyers/supeco-445285/p7.webp",
-    "/assets/flyers/supeco-445285/p8.webp"
-   ]
-  },
-  {
    "id": "hawary-2430",
    "store": "hawary",
    "title": "عروض الشتاء من الهواري من 26 نوفمبر حتى 11 ديسمبر 2026",
@@ -883,23 +866,6 @@
    ]
   },
   {
-   "id": "bim-2513",
-   "store": "bim",
-   "title": "عروض الأسبوع لاحتياجات البيت من بيم من ٧ ديسمبر حتى ١٤ ديسمبر ٢٠٢٦",
-   "valid_from": "2026-12-07",
-   "valid_to": "2026-12-14",
-   "pages": [
-    "/assets/flyers/bim-2513/p1.webp",
-    "/assets/flyers/bim-2513/p2.webp",
-    "/assets/flyers/bim-2513/p3.webp",
-    "/assets/flyers/bim-2513/p4.webp",
-    "/assets/flyers/bim-2513/p5.webp",
-    "/assets/flyers/bim-2513/p6.webp",
-    "/assets/flyers/bim-2513/p7.webp",
-    "/assets/flyers/bim-2513/p8.webp"
-   ]
-  },
-  {
    "id": "arafa-2519",
    "store": "arafa",
    "title": "عروض مهرجان المنظفات والتجميل من عرفة ماركت من ٨ ديسمبر حتى ١٥ ديسمبر ٢٠٢٦",
@@ -915,38 +881,6 @@
     "/assets/flyers/arafa-2519/p7.webp",
     "/assets/flyers/arafa-2519/p8.webp",
     "/assets/flyers/arafa-2519/p9.webp"
-   ]
-  },
-  {
-   "id": "kazyon-2521",
-   "store": "kazyon",
-   "title": "عروض الأسبوع من كازيون من ٨ ديسمبر حتى ١٤ ديسمبر ٢٠٢٦",
-   "valid_from": "2026-12-08",
-   "valid_to": "2026-12-14",
-   "pages": [
-    "/assets/flyers/kazyon-2521/p1.webp",
-    "/assets/flyers/kazyon-2521/p2.webp",
-    "/assets/flyers/kazyon-2521/p3.webp",
-    "/assets/flyers/kazyon-2521/p4.webp",
-    "/assets/flyers/kazyon-2521/p5.webp",
-    "/assets/flyers/kazyon-2521/p6.webp",
-    "/assets/flyers/kazyon-2521/p7.webp",
-    "/assets/flyers/kazyon-2521/p8.webp",
-    "/assets/flyers/kazyon-2521/p9.webp",
-    "/assets/flyers/kazyon-2521/p10.webp",
-    "/assets/flyers/kazyon-2521/p11.webp",
-    "/assets/flyers/kazyon-2521/p12.webp",
-    "/assets/flyers/kazyon-2521/p13.webp",
-    "/assets/flyers/kazyon-2521/p14.webp",
-    "/assets/flyers/kazyon-2521/p15.webp",
-    "/assets/flyers/kazyon-2521/p16.webp",
-    "/assets/flyers/kazyon-2521/p17.webp",
-    "/assets/flyers/kazyon-2521/p18.webp",
-    "/assets/flyers/kazyon-2521/p19.webp",
-    "/assets/flyers/kazyon-2521/p20.webp",
-    "/assets/flyers/kazyon-2521/p21.webp",
-    "/assets/flyers/kazyon-2521/p22.webp",
-    "/assets/flyers/kazyon-2521/p23.webp"
    ]
   },
   {
@@ -966,19 +900,6 @@
     "/assets/flyers/kheirzaman-2510/p8.webp",
     "/assets/flyers/kheirzaman-2510/p9.webp",
     "/assets/flyers/kheirzaman-2510/p10.webp"
-   ]
-  },
-  {
-   "id": "spinneys-2538",
-   "store": "spinneys",
-   "title": "عروض سبينيس إكسترا الأسبوعية من سبينيس من ٩ ديسمبر حتى ١٥ ديسمبر ٢٠٢٦",
-   "valid_from": "2026-12-09",
-   "valid_to": "2026-12-15",
-   "pages": [
-    "/assets/flyers/spinneys-2538/p1.webp",
-    "/assets/flyers/spinneys-2538/p2.webp",
-    "/assets/flyers/spinneys-2538/p3.webp",
-    "/assets/flyers/spinneys-2538/p4.webp"
    ]
   },
   {
@@ -1238,24 +1159,6 @@
    ]
   },
   {
-   "id": "supeco-446968",
-   "store": "supeco",
-   "title": "عروض سوبيكو مصر من اليوم 15 ديسمبر 2026 افتتاح فرع دمياط الجديدة",
-   "valid_from": "2026-12-15",
-   "valid_to": "2026-12-15",
-   "pages": [
-    "/assets/flyers/supeco-446968/p1.webp",
-    "/assets/flyers/supeco-446968/p2.webp",
-    "/assets/flyers/supeco-446968/p3.webp",
-    "/assets/flyers/supeco-446968/p4.webp",
-    "/assets/flyers/supeco-446968/p5.webp",
-    "/assets/flyers/supeco-446968/p6.webp",
-    "/assets/flyers/supeco-446968/p7.webp",
-    "/assets/flyers/supeco-446968/p8.webp",
-    "/assets/flyers/supeco-446968/p9.webp"
-   ]
-  },
-  {
    "id": "donia-446764",
    "store": "donia",
    "title": "عروض الدنيا بخير الإسماعيلية من 13 حتى 24 ديسمبر 2026 عرض خاص",
@@ -1271,6 +1174,83 @@
     "/assets/flyers/donia-446764/p7.webp",
     "/assets/flyers/donia-446764/p8.webp",
     "/assets/flyers/donia-446764/p9.webp"
+   ]
+  },
+  {
+   "id": "bim-2588",
+   "store": "bim",
+   "title": "عروض احتياجات البيت من بيم من 14 ديسمبر حتى 20 ديسمبر 2026",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-20",
+   "pages": [
+    "/assets/flyers/bim-2588/p1.webp",
+    "/assets/flyers/bim-2588/p2.webp",
+    "/assets/flyers/bim-2588/p3.webp",
+    "/assets/flyers/bim-2588/p4.webp",
+    "/assets/flyers/bim-2588/p5.webp",
+    "/assets/flyers/bim-2588/p6.webp",
+    "/assets/flyers/bim-2588/p7.webp",
+    "/assets/flyers/bim-2588/p8.webp",
+    "/assets/flyers/bim-2588/p9.webp",
+    "/assets/flyers/bim-2588/p10.webp"
+   ]
+  },
+  {
+   "id": "supeco-447018",
+   "store": "supeco",
+   "title": "عروض سوبيكو مصر من 16 حتى 31 ديسمبر 2026 توفير أخر السنة",
+   "valid_from": "2026-12-16",
+   "valid_to": "2026-12-31",
+   "pages": [
+    "/assets/flyers/supeco-447018/p1.webp",
+    "/assets/flyers/supeco-447018/p2.webp",
+    "/assets/flyers/supeco-447018/p3.webp",
+    "/assets/flyers/supeco-447018/p4.webp",
+    "/assets/flyers/supeco-447018/p5.webp",
+    "/assets/flyers/supeco-447018/p6.webp",
+    "/assets/flyers/supeco-447018/p7.webp",
+    "/assets/flyers/supeco-447018/p8.webp"
+   ]
+  },
+  {
+   "id": "kazyon-2596",
+   "store": "kazyon",
+   "title": "عروض مفاجأة أسعار من كازيون من 15 ديسمبر حتى 21 ديسمبر 2026",
+   "valid_from": "2026-12-15",
+   "valid_to": "2026-12-21",
+   "pages": [
+    "/assets/flyers/kazyon-2596/p1.webp",
+    "/assets/flyers/kazyon-2596/p2.webp",
+    "/assets/flyers/kazyon-2596/p3.webp",
+    "/assets/flyers/kazyon-2596/p4.webp",
+    "/assets/flyers/kazyon-2596/p5.webp",
+    "/assets/flyers/kazyon-2596/p6.webp",
+    "/assets/flyers/kazyon-2596/p7.webp",
+    "/assets/flyers/kazyon-2596/p8.webp",
+    "/assets/flyers/kazyon-2596/p9.webp",
+    "/assets/flyers/kazyon-2596/p10.webp",
+    "/assets/flyers/kazyon-2596/p11.webp",
+    "/assets/flyers/kazyon-2596/p12.webp",
+    "/assets/flyers/kazyon-2596/p13.webp",
+    "/assets/flyers/kazyon-2596/p14.webp",
+    "/assets/flyers/kazyon-2596/p15.webp",
+    "/assets/flyers/kazyon-2596/p16.webp",
+    "/assets/flyers/kazyon-2596/p17.webp",
+    "/assets/flyers/kazyon-2596/p18.webp",
+    "/assets/flyers/kazyon-2596/p19.webp",
+    "/assets/flyers/kazyon-2596/p20.webp",
+    "/assets/flyers/kazyon-2596/p21.webp",
+    "/assets/flyers/kazyon-2596/p22.webp",
+    "/assets/flyers/kazyon-2596/p23.webp",
+    "/assets/flyers/kazyon-2596/p24.webp",
+    "/assets/flyers/kazyon-2596/p25.webp",
+    "/assets/flyers/kazyon-2596/p26.webp",
+    "/assets/flyers/kazyon-2596/p27.webp",
+    "/assets/flyers/kazyon-2596/p28.webp",
+    "/assets/flyers/kazyon-2596/p29.webp",
+    "/assets/flyers/kazyon-2596/p30.webp",
+    "/assets/flyers/kazyon-2596/p31.webp",
+    "/assets/flyers/kazyon-2596/p32.webp"
    ]
   }
  ]
