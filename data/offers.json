@@ -40395,6 +40395,20 @@
   {
    "id": "su447018-15",
    "store": "supeco",
+   "name_ar": "دابل لانشون سادة أو زيتون أو فلفل 200 جم",
+   "brand": "دليمي",
+   "category": "frozen",
+   "price": 41.99,
+   "old_price": 58.99,
+   "discount_pct": 29,
+   "valid_from": "2026-12-16",
+   "valid_to": "2026-12-31",
+   "flyer_id": "supeco-447018",
+   "page": 2
+  },
+  {
+   "id": "su447018-16",
+   "store": "supeco",
    "name_ar": "صلصة طماطم 360 جم",
    "brand": "درة",
    "category": "sauces",
@@ -40407,7 +40421,7 @@
    "page": 3
   },
   {
-   "id": "su447018-16",
+   "id": "su447018-17",
    "store": "supeco",
    "name_ar": "كاتشب عادي أو حار 320 جم",
    "brand": "جاردنيا",
@@ -40421,7 +40435,7 @@
    "page": 3
   },
   {
-   "id": "su447018-17",
+   "id": "su447018-18",
    "store": "supeco",
    "name_ar": "مكرونة أنواع 400 جم",
    "brand": "الضحي",
@@ -40435,7 +40449,7 @@
    "page": 3
   },
   {
-   "id": "su447018-18",
+   "id": "su447018-19",
    "store": "supeco",
    "name_ar": "زيت خليط 650 مل",
    "brand": "سهر",
@@ -40449,7 +40463,7 @@
    "page": 3
   },
   {
-   "id": "su447018-19",
+   "id": "su447018-20",
    "store": "supeco",
    "name_ar": "طحينة 400 جم",
    "brand": "الرشيدي الميزان",
@@ -40463,7 +40477,7 @@
    "page": 3
   },
   {
-   "id": "su447018-20",
+   "id": "su447018-21",
    "store": "supeco",
    "name_ar": "مياه 1 لتر",
    "brand": "جاردنيا",
@@ -40477,7 +40491,7 @@
    "page": 3
   },
   {
-   "id": "su447018-21",
+   "id": "su447018-22",
    "store": "supeco",
    "name_ar": "تونة مفتتة بارد أو حار 200 جم",
    "brand": "دولفين",
@@ -40491,7 +40505,7 @@
    "page": 3
   },
   {
-   "id": "su447018-22",
+   "id": "su447018-23",
    "store": "supeco",
    "name_ar": "حلاوة 500 جم",
    "brand": "رشيدي الميزان",
@@ -40505,7 +40519,7 @@
    "page": 4
   },
   {
-   "id": "su447018-23",
+   "id": "su447018-24",
    "store": "supeco",
    "name_ar": "عسل نحل أنواع 450 جم",
    "brand": "",
@@ -40519,7 +40533,7 @@
    "page": 4
   },
   {
-   "id": "su447018-24",
+   "id": "su447018-25",
    "store": "supeco",
    "name_ar": "إكس سبرد شوكولاتة 800 جم",
    "brand": "",
@@ -40533,7 +40547,7 @@
    "page": 4
   },
   {
-   "id": "su447018-25",
+   "id": "su447018-26",
    "store": "supeco",
    "name_ar": "مربى فراولة أو تين 430 جم",
    "brand": "فيتراك",
@@ -40547,7 +40561,7 @@
    "page": 4
   },
   {
-   "id": "su447018-26",
+   "id": "su447018-27",
    "store": "supeco",
    "name_ar": "بن سادة 200 جم",
    "brand": "أبو عوف",
@@ -40561,7 +40575,7 @@
    "page": 4
   },
   {
-   "id": "su447018-27",
+   "id": "su447018-28",
    "store": "supeco",
    "name_ar": "شاي 100 فاتلة + مج هدية",
    "brand": "ليبتون",
@@ -40575,7 +40589,7 @@
    "page": 4
   },
   {
-   "id": "su447018-28",
+   "id": "su447018-29",
    "store": "supeco",
    "name_ar": "شوكولاتة أنواع 16 جم",
    "brand": "كورونا",
@@ -40589,7 +40603,7 @@
    "page": 5
   },
   {
-   "id": "su447018-29",
+   "id": "su447018-30",
    "store": "supeco",
    "name_ar": "شيبس أو تايجر إكسلانس أنواع 50 جم",
    "brand": "بيج",
@@ -40603,7 +40617,7 @@
    "page": 5
   },
   {
-   "id": "su447018-30",
+   "id": "su447018-31",
    "store": "supeco",
    "name_ar": "مارشيملو أنواع 6 جم",
    "brand": "بيسون",
@@ -40617,7 +40631,7 @@
    "page": 5
   },
   {
-   "id": "su447018-31",
+   "id": "su447018-32",
    "store": "supeco",
    "name_ar": "بيضة شوكولاتة ولد أو بنت 10 جم",
    "brand": "ماكس بوي",
@@ -40631,23 +40645,23 @@
    "page": 5
   },
   {
-   "id": "su447018-32",
+   "id": "su447018-33",
    "store": "supeco",
    "name_ar": "نوفا أنواع 6 قطع",
    "brand": "بلازو",
    "category": "grocery",
-   "price": 34.99,
-   "old_price": 39.99,
-   "discount_pct": 13,
+   "price": 37.99,
+   "old_price": null,
+   "discount_pct": null,
    "valid_from": "2026-12-16",
    "valid_to": "2026-12-31",
    "flyer_id": "supeco-447018",
    "page": 5
   },
   {
-   "id": "su447018-33",
+   "id": "su447018-34",
    "store": "supeco",
-   "name_ar": "شويبس 300 مل",
+   "name_ar": "شويبس 950 مل",
    "brand": "شويبس",
    "category": "drinks",
    "price": 32.0,
@@ -40659,28 +40673,14 @@
    "page": 5
   },
   {
-   "id": "su447018-34",
+   "id": "su447018-35",
    "store": "supeco",
    "name_ar": "عصير أنواع 1 لتر",
    "brand": "بشاير",
    "category": "drinks",
    "price": 22.99,
-   "old_price": 24.99,
-   "discount_pct": 8,
-   "valid_from": "2026-12-16",
-   "valid_to": "2026-12-31",
-   "flyer_id": "supeco-447018",
-   "page": 5
-  },
-  {
-   "id": "su447018-35",
-   "store": "supeco",
-   "name_ar": "كرتونة مياه 600 مل × 20 قطعة",
-   "brand": "إيلانو",
-   "category": "drinks",
-   "price": 14.0,
-   "old_price": 19.99,
-   "discount_pct": 30,
+   "old_price": 25.99,
+   "discount_pct": 12,
    "valid_from": "2026-12-16",
    "valid_to": "2026-12-31",
    "flyer_id": "supeco-447018",
@@ -40689,12 +40689,12 @@
   {
    "id": "su447018-36",
    "store": "supeco",
-   "name_ar": "مشروب طاقة 250 مل",
-   "brand": "ريد بُل",
+   "name_ar": "كرتونة مياه 600 مل × 20 قطعة",
+   "brand": "إيلانو",
    "category": "drinks",
-   "price": 40.99,
-   "old_price": 59.99,
-   "discount_pct": 32,
+   "price": 140.0,
+   "old_price": null,
+   "discount_pct": null,
    "valid_from": "2026-12-16",
    "valid_to": "2026-12-31",
    "flyer_id": "supeco-447018",
@@ -40702,6 +40702,20 @@
   },
   {
    "id": "su447018-37",
+   "store": "supeco",
+   "name_ar": "مشروب طاقة 250 مل",
+   "brand": "ريد بُل",
+   "category": "drinks",
+   "price": 30.99,
+   "old_price": 40.99,
+   "discount_pct": 24,
+   "valid_from": "2026-12-16",
+   "valid_to": "2026-12-31",
+   "flyer_id": "supeco-447018",
+   "page": 5
+  },
+  {
+   "id": "su447018-38",
    "store": "supeco",
    "name_ar": "مشروب 300 مل",
    "brand": "في 7 أب",
@@ -40715,21 +40729,35 @@
    "page": 5
   },
   {
-   "id": "su447018-38",
+   "id": "su447018-39",
+   "store": "supeco",
+   "name_ar": "ويفر فانبليا 12 قطعة",
+   "brand": "بيسكو مصر",
+   "category": "grocery",
+   "price": 101.99,
+   "old_price": 119.99,
+   "discount_pct": 15,
+   "valid_from": "2026-12-16",
+   "valid_to": "2026-12-31",
+   "flyer_id": "supeco-447018",
+   "page": 5
+  },
+  {
+   "id": "su447018-40",
    "store": "supeco",
    "name_ar": "جبنة مثلثات 16 قطعة",
    "brand": "",
    "category": "dairy",
-   "price": 93.99,
+   "price": 94.99,
    "old_price": 113.99,
-   "discount_pct": 18,
+   "discount_pct": 17,
    "valid_from": "2026-12-16",
    "valid_to": "2026-12-31",
    "flyer_id": "supeco-447018",
    "page": 6
   },
   {
-   "id": "su447018-39",
+   "id": "su447018-41",
    "store": "supeco",
    "name_ar": "لبن كامل أو نصف أو خالي الدسم 1 لتر",
    "brand": "المراعي",
@@ -40743,7 +40771,7 @@
    "page": 6
   },
   {
-   "id": "su447018-40",
+   "id": "su447018-42",
    "store": "supeco",
    "name_ar": "جبنة أنواع 500 جم",
    "brand": "عبور لاند",
@@ -40757,21 +40785,21 @@
    "page": 6
   },
   {
-   "id": "su447018-41",
+   "id": "su447018-43",
    "store": "supeco",
    "name_ar": "زبادي طبيعي 85 جم 12 قطعة",
    "brand": "دانون",
    "category": "dairy",
-   "price": 34.99,
-   "old_price": 39.99,
-   "discount_pct": 13,
+   "price": 43.99,
+   "old_price": 49.99,
+   "discount_pct": 12,
    "valid_from": "2026-12-16",
    "valid_to": "2026-12-31",
    "flyer_id": "supeco-447018",
    "page": 6
   },
   {
-   "id": "su447018-42",
+   "id": "su447018-44",
    "store": "supeco",
    "name_ar": "جبنة زبدة خليط 1 كجم",
    "brand": "جهينة",
@@ -40785,7 +40813,7 @@
    "page": 6
   },
   {
-   "id": "su447018-43",
+   "id": "su447018-45",
    "store": "supeco",
    "name_ar": "دجاجة كاملة 1000-1200 جم",
    "brand": "كوكي",
@@ -40799,21 +40827,21 @@
    "page": 6
   },
   {
-   "id": "su447018-44",
+   "id": "su447018-46",
    "store": "supeco",
    "name_ar": "ستربس دجاج عادي أو حار 1 كجم",
    "brand": "أطياب",
    "category": "frozen",
-   "price": 284.99,
-   "old_price": 349.99,
-   "discount_pct": 19,
+   "price": 384.99,
+   "old_price": 439.99,
+   "discount_pct": 13,
    "valid_from": "2026-12-16",
    "valid_to": "2026-12-31",
    "flyer_id": "supeco-447018",
    "page": 6
   },
   {
-   "id": "su447018-45",
+   "id": "su447018-47",
    "store": "supeco",
    "name_ar": "مناديل وجه 500×6",
    "brand": "بابيا",
@@ -40827,7 +40855,7 @@
    "page": 7
   },
   {
-   "id": "su447018-46",
+   "id": "su447018-48",
    "store": "supeco",
    "name_ar": "مناديل مطبخ كلاسيك 140",
    "brand": "فاميليا",
@@ -40841,7 +40869,7 @@
    "page": 7
   },
   {
-   "id": "su447018-47",
+   "id": "su447018-49",
    "store": "supeco",
    "name_ar": "مناديل سحب 480 منديل ×3",
    "brand": "فاين",
@@ -40855,7 +40883,7 @@
    "page": 7
   },
   {
-   "id": "su447018-48",
+   "id": "su447018-50",
    "store": "supeco",
    "name_ar": "مناديل مطبخ تاتش 140",
    "brand": "فاين",
@@ -40869,7 +40897,7 @@
    "page": 7
   },
   {
-   "id": "su447018-49",
+   "id": "su447018-51",
    "store": "supeco",
    "name_ar": "مناديل تواليت سمارت جامبو 12 رول",
    "brand": "فاين",
@@ -40883,7 +40911,7 @@
    "page": 7
   },
   {
-   "id": "su447018-50",
+   "id": "su447018-52",
    "store": "supeco",
    "name_ar": "مسحوق جل 3 لتر روائح مختلفة",
    "brand": "برسيل",
@@ -40897,7 +40925,7 @@
    "page": 8
   },
   {
-   "id": "su447018-51",
+   "id": "su447018-53",
    "store": "supeco",
    "name_ar": "باودر أوتوماتيك 8 كجم",
    "brand": "أريل",
@@ -40911,7 +40939,7 @@
    "page": 8
   },
   {
-   "id": "su447018-52",
+   "id": "su447018-54",
    "store": "supeco",
    "name_ar": "كلور إبس أنواع 950 مل",
    "brand": "كلوركس",
@@ -40925,21 +40953,21 @@
    "page": 8
   },
   {
-   "id": "su447018-53",
+   "id": "su447018-55",
    "store": "supeco",
    "name_ar": "سائل أطباق 1 لتر أنواع",
    "brand": "وايز",
    "category": "cleaning",
-   "price": 139.99,
-   "old_price": 151.99,
-   "discount_pct": 8,
+   "price": 129.99,
+   "old_price": 139.99,
+   "discount_pct": 7,
    "valid_from": "2026-12-16",
    "valid_to": "2026-12-31",
    "flyer_id": "supeco-447018",
    "page": 8
   },
   {
-   "id": "su447018-54",
+   "id": "su447018-56",
    "store": "supeco",
    "name_ar": "منظف متعدد الأغراض 1 لتر",
    "brand": "سيترس",
