@@ -1,6 +1,6 @@
 {
 "updated": "2026-12-16",
-"count": 135,
+"count": 143,
 "crops": {
 "pa445417-1": {
 "src": "assets/crops/pa445417-1.jpg",
@@ -1518,6 +1518,20 @@
 "src": "assets/offers/ka2596-22.jpg",
 "flyer": "kazyon-2596",
 "page": 2,
+"w": 198,
+"h": 247,
+"box": [
+117,
+765,
+315,
+1012
+],
+"price": 244.95
+},
+"ka2596-23": {
+"src": "assets/offers/ka2596-23.jpg",
+"flyer": "kazyon-2596",
+"page": 2,
 "w": 162,
 "h": 134,
 "box": [
@@ -1528,8 +1542,8 @@
 ],
 "price": 9.95
 },
-"ka2596-23": {
-"src": "assets/offers/ka2596-23.jpg",
+"ka2596-24": {
+"src": "assets/offers/ka2596-24.jpg",
 "flyer": "kazyon-2596",
 "page": 2,
 "w": 135,
@@ -1541,20 +1555,6 @@
 821
 ],
 "price": 12.75
-},
-"ka2596-24": {
-"src": "assets/offers/ka2596-24.jpg",
-"flyer": "kazyon-2596",
-"page": 3,
-"w": 198,
-"h": 247,
-"box": [
-117,
-765,
-315,
-1012
-],
-"price": 244.95
 },
 "ka2596-25": {
 "src": "assets/offers/ka2596-25.jpg",
@@ -1826,6 +1826,48 @@
 "src": "assets/offers/ka2596-46.jpg",
 "flyer": "kazyon-2596",
 "page": 21,
+"w": 198,
+"h": 180,
+"box": [
+612,
+264,
+810,
+444
+],
+"price": 69.95
+},
+"ka2596-47": {
+"src": "assets/offers/ka2596-47.jpg",
+"flyer": "kazyon-2596",
+"page": 21,
+"w": 306,
+"h": 276,
+"box": [
+522,
+672,
+828,
+948
+],
+"price": 79.95
+},
+"ka2596-48": {
+"src": "assets/offers/ka2596-48.jpg",
+"flyer": "kazyon-2596",
+"page": 22,
+"w": 288,
+"h": 336,
+"box": [
+504,
+312,
+792,
+648
+],
+"price": 38.75
+},
+"ka2596-45": {
+"src": "assets/offers/ka2596-45.jpg",
+"flyer": "kazyon-2596",
+"page": 21,
 "w": 396,
 "h": 348,
 "box": [
@@ -1836,61 +1878,131 @@
 ],
 "price": 59.95
 },
-"ka2596-47": {
-"src": "assets/offers/ka2596-47.jpg",
+"ka2596-37": {
+"src": "assets/offers/ka2596-37.jpg",
 "flyer": "kazyon-2596",
-"page": 21,
-"w": 180,
+"page": 4,
+"w": 144,
+"h": 226,
+"box": [
+162,
+472,
+306,
+698
+],
+"price": 79.95
+},
+"ka2596-49": {
+"src": "assets/offers/ka2596-49.jpg",
+"flyer": "kazyon-2596",
+"page": 22,
+"w": 270,
+"h": 348,
+"box": [
+135,
+756,
+405,
+1104
+],
+"price": 22.0
+},
+"ka2596-50": {
+"src": "assets/offers/ka2596-50.jpg",
+"flyer": "kazyon-2596",
+"page": 22,
+"w": 252,
+"h": 288,
+"box": [
+540,
+792,
+792,
+1080
+],
+"price": 51.95
+},
+"ka2596-51": {
+"src": "assets/offers/ka2596-51.jpg",
+"flyer": "kazyon-2596",
+"page": 24,
+"w": 369,
+"h": 360,
+"box": [
+63,
+300,
+432,
+660
+],
+"price": 99.95
+},
+"ka2596-52": {
+"src": "assets/offers/ka2596-52.jpg",
+"flyer": "kazyon-2596",
+"page": 24,
+"w": 369,
+"h": 360,
+"box": [
+459,
+300,
+828,
+660
+],
+"price": 49.95
+},
+"ka2596-53": {
+"src": "assets/offers/ka2596-53.jpg",
+"flyer": "kazyon-2596",
+"page": 24,
+"w": 369,
+"h": 324,
+"box": [
+63,
+756,
+432,
+1080
+],
+"price": 49.95
+},
+"ka2596-54": {
+"src": "assets/offers/ka2596-54.jpg",
+"flyer": "kazyon-2596",
+"page": 24,
+"w": 369,
+"h": 300,
+"box": [
+459,
+756,
+828,
+1056
+],
+"price": 49.95
+},
+"ka2596-2": {
+"src": "assets/offers/ka2596-2.jpg",
+"flyer": "kazyon-2596",
+"page": 1,
+"w": 135,
+"h": 203,
+"box": [
+180,
+382,
+315,
+585
+],
+"price": 180.95
+},
+"ka2596-6": {
+"src": "assets/offers/ka2596-6.jpg",
+"flyer": "kazyon-2596",
+"page": 1,
+"w": 162,
 "h": 180,
 "box": [
-630,
-264,
-810,
-444
-],
-"price": 69.95
-},
-"ka2596-48": {
-"src": "assets/offers/ka2596-48.jpg",
-"flyer": "kazyon-2596",
-"page": 21,
-"w": 306,
-"h": 252,
-"box": [
-522,
-672,
-828,
-924
-],
-"price": 79.95
-},
-"ka2596-45": {
-"src": "assets/offers/ka2596-45.jpg",
-"flyer": "kazyon-2596",
-"page": 15,
-"w": 450,
-"h": 456,
-"box": [
-270,
-336,
-720,
-792
+396,
+562,
+558,
+742
 ],
 "price": 27.95
-},
-"ka2596-57": {
-"src": "assets/offers/ka2596-57.jpg",
-"flyer": "kazyon-2596",
-"page": 29,
-"w": 297,
-"h": 216,
-"box": [
-108,
-480,
-405,
-696
-],
-"price": 79.95
 }
 }
 }
