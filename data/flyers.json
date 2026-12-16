@@ -460,34 +460,6 @@
    ]
   },
   {
-   "id": "zahran-2478",
-   "store": "zahran",
-   "title": "عروض بيج سيفينج من زهران ماركت من ٣ ديسمبر حتى ٢٠ ديسمبر ٢٠٢٦",
-   "valid_from": "2026-12-03",
-   "valid_to": "2026-12-20",
-   "pages": [
-    "/assets/flyers/zahran-2478/p1.webp",
-    "/assets/flyers/zahran-2478/p2.webp",
-    "/assets/flyers/zahran-2478/p3.webp",
-    "/assets/flyers/zahran-2478/p4.webp",
-    "/assets/flyers/zahran-2478/p5.webp",
-    "/assets/flyers/zahran-2478/p6.webp",
-    "/assets/flyers/zahran-2478/p7.webp",
-    "/assets/flyers/zahran-2478/p8.webp",
-    "/assets/flyers/zahran-2478/p9.webp",
-    "/assets/flyers/zahran-2478/p10.webp",
-    "/assets/flyers/zahran-2478/p11.webp",
-    "/assets/flyers/zahran-2478/p12.webp",
-    "/assets/flyers/zahran-2478/p13.webp",
-    "/assets/flyers/zahran-2478/p14.webp",
-    "/assets/flyers/zahran-2478/p15.webp",
-    "/assets/flyers/zahran-2478/p16.webp",
-    "/assets/flyers/zahran-2478/p17.webp",
-    "/assets/flyers/zahran-2478/p18.webp",
-    "/assets/flyers/zahran-2478/p19.webp"
-   ]
-  },
-  {
    "id": "hawary-2327",
    "store": "hawary",
    "title": "عروض الشتاء من الهواري من 18 نوفمبر حتى 11 ديسمبر 2026",
@@ -1251,6 +1223,34 @@
     "/assets/flyers/supeco-447018/p6.webp",
     "/assets/flyers/supeco-447018/p7.webp",
     "/assets/flyers/supeco-447018/p8.webp"
+   ]
+  },
+  {
+   "id": "zahran-2478",
+   "store": "zahran",
+   "title": "عروض بيج سيفينج من زهران ماركت من ٣ ديسمبر حتى ٢٠ ديسمبر ٢٠٢٦",
+   "valid_from": "2026-12-03",
+   "valid_to": "2026-12-20",
+   "pages": [
+    "/assets/flyers/zahran-2478/p1.webp",
+    "/assets/flyers/zahran-2478/p2.webp",
+    "/assets/flyers/zahran-2478/p3.webp",
+    "/assets/flyers/zahran-2478/p4.webp",
+    "/assets/flyers/zahran-2478/p5.webp",
+    "/assets/flyers/zahran-2478/p6.webp",
+    "/assets/flyers/zahran-2478/p7.webp",
+    "/assets/flyers/zahran-2478/p8.webp",
+    "/assets/flyers/zahran-2478/p9.webp",
+    "/assets/flyers/zahran-2478/p10.webp",
+    "/assets/flyers/zahran-2478/p11.webp",
+    "/assets/flyers/zahran-2478/p12.webp",
+    "/assets/flyers/zahran-2478/p13.webp",
+    "/assets/flyers/zahran-2478/p14.webp",
+    "/assets/flyers/zahran-2478/p15.webp",
+    "/assets/flyers/zahran-2478/p16.webp",
+    "/assets/flyers/zahran-2478/p17.webp",
+    "/assets/flyers/zahran-2478/p18.webp",
+    "/assets/flyers/zahran-2478/p19.webp"
    ]
   }
  ]
