@@ -1102,24 +1102,6 @@
    ]
   },
   {
-   "id": "donia-446764",
-   "store": "donia",
-   "title": "عروض الدنيا بخير الإسماعيلية من 13 حتى 24 ديسمبر 2026 عرض خاص",
-   "valid_from": "2026-12-13",
-   "valid_to": "2026-12-24",
-   "pages": [
-    "/assets/flyers/donia-446764/p1.webp",
-    "/assets/flyers/donia-446764/p2.webp",
-    "/assets/flyers/donia-446764/p3.webp",
-    "/assets/flyers/donia-446764/p4.webp",
-    "/assets/flyers/donia-446764/p5.webp",
-    "/assets/flyers/donia-446764/p6.webp",
-    "/assets/flyers/donia-446764/p7.webp",
-    "/assets/flyers/donia-446764/p8.webp",
-    "/assets/flyers/donia-446764/p9.webp"
-   ]
-  },
-  {
    "id": "kazyon-2596",
    "store": "kazyon",
    "title": "عروض مفاجأة أسعار من كازيون من 15 ديسمبر حتى 21 ديسمبر 2026",
@@ -1251,6 +1233,24 @@
     "/assets/flyers/hypernasr-445805/p18.webp",
     "/assets/flyers/hypernasr-445805/p19.webp",
     "/assets/flyers/hypernasr-445805/p20.webp"
+   ]
+  },
+  {
+   "id": "donia-446764",
+   "store": "donia",
+   "title": "عروض الدنيا بخير الإسماعيلية من 13 حتى 24 ديسمبر 2026 عرض خاص",
+   "valid_from": "2026-12-13",
+   "valid_to": "2026-12-24",
+   "pages": [
+    "/assets/flyers/donia-446764/p1.webp",
+    "/assets/flyers/donia-446764/p2.webp",
+    "/assets/flyers/donia-446764/p3.webp",
+    "/assets/flyers/donia-446764/p4.webp",
+    "/assets/flyers/donia-446764/p5.webp",
+    "/assets/flyers/donia-446764/p6.webp",
+    "/assets/flyers/donia-446764/p7.webp",
+    "/assets/flyers/donia-446764/p8.webp",
+    "/assets/flyers/donia-446764/p9.webp"
    ]
   }
  ]
