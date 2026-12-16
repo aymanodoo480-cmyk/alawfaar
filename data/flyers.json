@@ -1090,18 +1090,6 @@
    ]
   },
   {
-   "id": "abusaleh-446932",
-   "store": "abusaleh",
-   "title": "عروض ماركت ألبان أبو صالح حتى 19 ديسمبر 2026 عروض نهاية السنة",
-   "valid_from": "2026-12-15",
-   "valid_to": "2026-12-19",
-   "pages": [
-    "/assets/flyers/abusaleh-446932/p1.webp",
-    "/assets/flyers/abusaleh-446932/p2.webp",
-    "/assets/flyers/abusaleh-446932/p3.webp"
-   ]
-  },
-  {
    "id": "kazyon-2596",
    "store": "kazyon",
    "title": "عروض مفاجأة أسعار من كازيون من 15 ديسمبر حتى 21 ديسمبر 2026",
@@ -1251,6 +1239,18 @@
     "/assets/flyers/donia-446764/p7.webp",
     "/assets/flyers/donia-446764/p8.webp",
     "/assets/flyers/donia-446764/p9.webp"
+   ]
+  },
+  {
+   "id": "abusaleh-446932",
+   "store": "abusaleh",
+   "title": "عروض أبو صالح ماركت نهاية السنة 99 جنيه وليه تدفع أكثر من 15 حتى 19 ديسمبر 2026",
+   "valid_from": "2026-12-15",
+   "valid_to": "2026-12-19",
+   "pages": [
+    "/assets/flyers/abusaleh-446932/p1.webp",
+    "/assets/flyers/abusaleh-446932/p2.webp",
+    "/assets/flyers/abusaleh-446932/p3.webp"
    ]
   }
  ]
