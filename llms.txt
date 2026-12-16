@@ -14,6 +14,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [بيم](https://alawfaar.com/bim/)
 - [أولاد رجب](https://alawfaar.com/awlad-ragab/)
 - [الفرجاني](https://alawfaar.com/alfarjani/)
+- [بنده](https://alawfaar.com/panda/)
 - [أبو صالح](https://alawfaar.com/abusaleh/)
 - [سوبيكو](https://alawfaar.com/supeco/)
 - [الراية](https://alawfaar.com/rayah/)
