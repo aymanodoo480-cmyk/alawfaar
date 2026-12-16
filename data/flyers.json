@@ -1177,42 +1177,6 @@
    ]
   },
   {
-   "id": "bim-2588",
-   "store": "bim",
-   "title": "عروض احتياجات البيت من بيم من 14 ديسمبر حتى 20 ديسمبر 2026",
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-20",
-   "pages": [
-    "/assets/flyers/bim-2588/p1.webp",
-    "/assets/flyers/bim-2588/p2.webp",
-    "/assets/flyers/bim-2588/p3.webp",
-    "/assets/flyers/bim-2588/p4.webp",
-    "/assets/flyers/bim-2588/p5.webp",
-    "/assets/flyers/bim-2588/p6.webp",
-    "/assets/flyers/bim-2588/p7.webp",
-    "/assets/flyers/bim-2588/p8.webp",
-    "/assets/flyers/bim-2588/p9.webp",
-    "/assets/flyers/bim-2588/p10.webp"
-   ]
-  },
-  {
-   "id": "supeco-447018",
-   "store": "supeco",
-   "title": "عروض سوبيكو مصر من 16 حتى 31 ديسمبر 2026 توفير أخر السنة",
-   "valid_from": "2026-12-16",
-   "valid_to": "2026-12-31",
-   "pages": [
-    "/assets/flyers/supeco-447018/p1.webp",
-    "/assets/flyers/supeco-447018/p2.webp",
-    "/assets/flyers/supeco-447018/p3.webp",
-    "/assets/flyers/supeco-447018/p4.webp",
-    "/assets/flyers/supeco-447018/p5.webp",
-    "/assets/flyers/supeco-447018/p6.webp",
-    "/assets/flyers/supeco-447018/p7.webp",
-    "/assets/flyers/supeco-447018/p8.webp"
-   ]
-  },
-  {
    "id": "kazyon-2596",
    "store": "kazyon",
    "title": "عروض مفاجأة أسعار من كازيون من 15 ديسمبر حتى 21 ديسمبر 2026",
@@ -1251,6 +1215,42 @@
     "/assets/flyers/kazyon-2596/p30.webp",
     "/assets/flyers/kazyon-2596/p31.webp",
     "/assets/flyers/kazyon-2596/p32.webp"
+   ]
+  },
+  {
+   "id": "bim-2588",
+   "store": "bim",
+   "title": "عروض احتياجات البيت من بيم من 14 ديسمبر حتى 20 ديسمبر 2026",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-20",
+   "pages": [
+    "/assets/flyers/bim-2588/p1.webp",
+    "/assets/flyers/bim-2588/p2.webp",
+    "/assets/flyers/bim-2588/p3.webp",
+    "/assets/flyers/bim-2588/p4.webp",
+    "/assets/flyers/bim-2588/p5.webp",
+    "/assets/flyers/bim-2588/p6.webp",
+    "/assets/flyers/bim-2588/p7.webp",
+    "/assets/flyers/bim-2588/p8.webp",
+    "/assets/flyers/bim-2588/p9.webp",
+    "/assets/flyers/bim-2588/p10.webp"
+   ]
+  },
+  {
+   "id": "supeco-447018",
+   "store": "supeco",
+   "title": "عروض سوبيكو مصر من 16 حتى 31 ديسمبر 2026 توفير أخر السنة",
+   "valid_from": "2026-12-16",
+   "valid_to": "2026-12-31",
+   "pages": [
+    "/assets/flyers/supeco-447018/p1.webp",
+    "/assets/flyers/supeco-447018/p2.webp",
+    "/assets/flyers/supeco-447018/p3.webp",
+    "/assets/flyers/supeco-447018/p4.webp",
+    "/assets/flyers/supeco-447018/p5.webp",
+    "/assets/flyers/supeco-447018/p6.webp",
+    "/assets/flyers/supeco-447018/p7.webp",
+    "/assets/flyers/supeco-447018/p8.webp"
    ]
   }
  ]
