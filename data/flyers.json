@@ -976,23 +976,6 @@
    ]
   },
   {
-   "id": "supeco-447018",
-   "store": "supeco",
-   "title": "عروض سوبيكو مصر من 16 حتى 31 ديسمبر 2026 توفير أخر السنة",
-   "valid_from": "2026-12-16",
-   "valid_to": "2026-12-31",
-   "pages": [
-    "/assets/flyers/supeco-447018/p1.webp",
-    "/assets/flyers/supeco-447018/p2.webp",
-    "/assets/flyers/supeco-447018/p3.webp",
-    "/assets/flyers/supeco-447018/p4.webp",
-    "/assets/flyers/supeco-447018/p5.webp",
-    "/assets/flyers/supeco-447018/p6.webp",
-    "/assets/flyers/supeco-447018/p7.webp",
-    "/assets/flyers/supeco-447018/p8.webp"
-   ]
-  },
-  {
    "id": "hypernasr-445805",
    "store": "hypernasr",
    "title": "عروض هايبر النسر من 4 حتى 17 ديسمبر 2026 عروض الشتاء",
@@ -1115,6 +1098,23 @@
    ]
   },
   {
+   "id": "supeco-447018",
+   "store": "supeco",
+   "title": "عروض سوبيكو مصر من 16 حتى 31 ديسمبر 2026 توفير أخر السنة",
+   "valid_from": "2026-12-16",
+   "valid_to": "2026-12-31",
+   "pages": [
+    "/assets/flyers/supeco-447018/p1.webp",
+    "/assets/flyers/supeco-447018/p2.webp",
+    "/assets/flyers/supeco-447018/p3.webp",
+    "/assets/flyers/supeco-447018/p4.webp",
+    "/assets/flyers/supeco-447018/p5.webp",
+    "/assets/flyers/supeco-447018/p6.webp",
+    "/assets/flyers/supeco-447018/p7.webp",
+    "/assets/flyers/supeco-447018/p8.webp"
+   ]
+  },
+  {
    "id": "panda-447050",
    "store": "panda",
    "title": "عروض بنده مصر من ١٦ ديسمبر ٢٠٢٦ حتى ٥ يناير ٢٠٢٧",
@@ -1188,52 +1188,6 @@
    ]
   },
   {
-   "id": "panda-447127",
-   "store": "panda",
-   "title": "عروض بنده مصر من 17 حتى 19 ديسمبر 2026 نهاية الأسبوع",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-19",
-   "pages": [
-    "/assets/flyers/panda-447127/p1.webp",
-    "/assets/flyers/panda-447127/p2.webp",
-    "/assets/flyers/panda-447127/p3.webp",
-    "/assets/flyers/panda-447127/p4.webp",
-    "/assets/flyers/panda-447127/p5.webp",
-    "/assets/flyers/panda-447127/p6.webp",
-    "/assets/flyers/panda-447127/p7.webp",
-    "/assets/flyers/panda-447127/p8.webp",
-    "/assets/flyers/panda-447127/p9.webp",
-    "/assets/flyers/panda-447127/p10.webp",
-    "/assets/flyers/panda-447127/p11.webp",
-    "/assets/flyers/panda-447127/p12.webp",
-    "/assets/flyers/panda-447127/p13.webp",
-    "/assets/flyers/panda-447127/p14.webp",
-    "/assets/flyers/panda-447127/p15.webp",
-    "/assets/flyers/panda-447127/p16.webp",
-    "/assets/flyers/panda-447127/p17.webp"
-   ]
-  },
-  {
-   "id": "lulu-447213",
-   "store": "lulu",
-   "title": "عروض لولو هايبر مصر من 16 حتى 22 ديسمبر 2026 خصومات ميجا",
-   "valid_from": "2026-12-16",
-   "valid_to": "2026-12-22",
-   "pages": [
-    "/assets/flyers/lulu-447213/p1.webp",
-    "/assets/flyers/lulu-447213/p2.webp",
-    "/assets/flyers/lulu-447213/p3.webp",
-    "/assets/flyers/lulu-447213/p4.webp",
-    "/assets/flyers/lulu-447213/p5.webp",
-    "/assets/flyers/lulu-447213/p6.webp",
-    "/assets/flyers/lulu-447213/p7.webp",
-    "/assets/flyers/lulu-447213/p8.webp",
-    "/assets/flyers/lulu-447213/p9.webp",
-    "/assets/flyers/lulu-447213/p10.webp",
-    "/assets/flyers/lulu-447213/p11.webp"
-   ]
-  },
-  {
    "id": "fathalla-447005",
    "store": "fathalla",
    "title": "عروض فتح الله ماركت من 15 حتى 31 ديسمبر 2026 طلبات البيت",
@@ -1297,6 +1251,52 @@
     "/assets/flyers/fathalla-447005/p55.webp",
     "/assets/flyers/fathalla-447005/p56.webp",
     "/assets/flyers/fathalla-447005/p57.webp"
+   ]
+  },
+  {
+   "id": "lulu-447213",
+   "store": "lulu",
+   "title": "عروض لولو هايبر مصر من 16 حتى 22 ديسمبر 2026 خصومات ميجا",
+   "valid_from": "2026-12-16",
+   "valid_to": "2026-12-22",
+   "pages": [
+    "/assets/flyers/lulu-447213/p1.webp",
+    "/assets/flyers/lulu-447213/p2.webp",
+    "/assets/flyers/lulu-447213/p3.webp",
+    "/assets/flyers/lulu-447213/p4.webp",
+    "/assets/flyers/lulu-447213/p5.webp",
+    "/assets/flyers/lulu-447213/p6.webp",
+    "/assets/flyers/lulu-447213/p7.webp",
+    "/assets/flyers/lulu-447213/p8.webp",
+    "/assets/flyers/lulu-447213/p9.webp",
+    "/assets/flyers/lulu-447213/p10.webp",
+    "/assets/flyers/lulu-447213/p11.webp"
+   ]
+  },
+  {
+   "id": "panda-447127",
+   "store": "panda",
+   "title": "عروض بنده مصر من 17 حتى 19 ديسمبر 2026 نهاية الأسبوع",
+   "valid_from": "2026-12-17",
+   "valid_to": "2026-12-19",
+   "pages": [
+    "/assets/flyers/panda-447127/p1.webp",
+    "/assets/flyers/panda-447127/p2.webp",
+    "/assets/flyers/panda-447127/p3.webp",
+    "/assets/flyers/panda-447127/p4.webp",
+    "/assets/flyers/panda-447127/p5.webp",
+    "/assets/flyers/panda-447127/p6.webp",
+    "/assets/flyers/panda-447127/p7.webp",
+    "/assets/flyers/panda-447127/p8.webp",
+    "/assets/flyers/panda-447127/p9.webp",
+    "/assets/flyers/panda-447127/p10.webp",
+    "/assets/flyers/panda-447127/p11.webp",
+    "/assets/flyers/panda-447127/p12.webp",
+    "/assets/flyers/panda-447127/p13.webp",
+    "/assets/flyers/panda-447127/p14.webp",
+    "/assets/flyers/panda-447127/p15.webp",
+    "/assets/flyers/panda-447127/p16.webp",
+    "/assets/flyers/panda-447127/p17.webp"
    ]
   }
  ]
