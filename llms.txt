@@ -17,13 +17,11 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [بنده](https://alawfaar.com/panda/)
 - [أبو صالح](https://alawfaar.com/abusaleh/)
 - [سوبيكو](https://alawfaar.com/supeco/)
-- [الراية](https://alawfaar.com/rayah/)
 - [زهران ماركت](https://alawfaar.com/zahran/)
 - [لولو](https://alawfaar.com/lulu/)
 - [سبينيس](https://alawfaar.com/spinneys/)
 - [بيت الجملة](https://alawfaar.com/beitgomla/)
 - [رويال هاوس](https://alawfaar.com/royalhouse/)
-- [هايبر النسر](https://alawfaar.com/hypernasr/)
 - [الدنيا بخير](https://alawfaar.com/donia/)
 - [فتح الله](https://alawfaar.com/fathalla/)
 
