@@ -149,6 +149,11 @@
    "id": "fathalla",
    "name_ar": "فتح الله",
    "name_en": "Fathalla"
+  },
+  {
+   "id": "flamingo",
+   "name_ar": "فلامينجو",
+   "name_en": "Flamingo"
   }
  ],
  "categories": [
@@ -1297,6 +1302,22 @@
     "/assets/flyers/panda-447127/p15.webp",
     "/assets/flyers/panda-447127/p16.webp",
     "/assets/flyers/panda-447127/p17.webp"
+   ]
+  },
+  {
+   "id": "flamingo-447397",
+   "store": "flamingo",
+   "title": "عروض فلامينجو التجمع الخامس حتى 19 ديسمبر 2026 نهاية الأسبوع",
+   "valid_from": "2026-12-18",
+   "valid_to": "2026-12-19",
+   "pages": [
+    "/assets/flyers/flamingo-447397/p1.webp",
+    "/assets/flyers/flamingo-447397/p2.webp",
+    "/assets/flyers/flamingo-447397/p3.webp",
+    "/assets/flyers/flamingo-447397/p4.webp",
+    "/assets/flyers/flamingo-447397/p5.webp",
+    "/assets/flyers/flamingo-447397/p6.webp",
+    "/assets/flyers/flamingo-447397/p7.webp"
    ]
   }
  ]

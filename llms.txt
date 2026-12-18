@@ -24,6 +24,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [رويال هاوس](https://alawfaar.com/royalhouse/)
 - [الدنيا بخير](https://alawfaar.com/donia/)
 - [فتح الله](https://alawfaar.com/fathalla/)
+- [فلامينجو](https://alawfaar.com/flamingo/)
 
 ## Category pages
 - [عروض البقالة (أرز ومكرونة وسكر ودقيق)](https://alawfaar.com/grocery/)
