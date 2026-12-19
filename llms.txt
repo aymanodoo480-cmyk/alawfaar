@@ -23,6 +23,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [لولو](https://alawfaar.com/lulu/)
 - [سبينيس](https://alawfaar.com/spinneys/)
 - [بيت الجملة](https://alawfaar.com/beitgomla/)
+- [سعودي](https://alawfaar.com/seoudi/)
 - [رويال هاوس](https://alawfaar.com/royalhouse/)
 - [حلال ماركت](https://alawfaar.com/halalmarket/)
 - [الدنيا بخير](https://alawfaar.com/donia/)
@@ -30,6 +31,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [فلامينجو](https://alawfaar.com/flamingo/)
 - [نجمة هليوبوليس](https://alawfaar.com/negma/)
 - [الصردي جملة](https://alawfaar.com/sardy/)
+- [باسم ماركت](https://alawfaar.com/basem/)
 
 ## Category pages
 - [عروض البقالة (أرز ومكرونة وسكر ودقيق)](https://alawfaar.com/grocery/)
