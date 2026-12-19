@@ -23,6 +23,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [سبينيس](https://alawfaar.com/spinneys/)
 - [بيت الجملة](https://alawfaar.com/beitgomla/)
 - [رويال هاوس](https://alawfaar.com/royalhouse/)
+- [حلال ماركت](https://alawfaar.com/halalmarket/)
 - [الدنيا بخير](https://alawfaar.com/donia/)
 - [فتح الله](https://alawfaar.com/fathalla/)
 - [فلامينجو](https://alawfaar.com/flamingo/)

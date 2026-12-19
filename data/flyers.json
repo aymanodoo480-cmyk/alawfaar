@@ -1356,6 +1356,17 @@
     "/assets/flyers/fathalla-447005/p56.webp",
     "/assets/flyers/fathalla-447005/p57.webp"
    ]
+  },
+  {
+   "id": "halalmarket-447423",
+   "store": "halalmarket",
+   "title": "عروض حلال ماركت المرج والخانكة حتى 21 ديسمبر 2026 عرض الإسبوع",
+   "valid_from": "2026-12-19",
+   "valid_to": "2026-12-21",
+   "pages": [
+    "/assets/flyers/halalmarket-447423/p1.webp",
+    "/assets/flyers/halalmarket-447423/p2.webp"
+   ]
   }
  ]
 }
