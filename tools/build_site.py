@@ -518,14 +518,22 @@ def build_flyer_page(site, f):
             anchor = ("#p%d" % max(1, int(o.get("page") or 1))) if pages else store_path
             b.append(offer_card(site, o, link=anchor, img_link=anchor, show_store=False))
         b.append('</div>')
-    others = [x for x in site.flyers_by_store.get(store, []) if x["id"] != f["id"]]
-    others.sort(key=lambda x: (not site.live(x), x["valid_from"]), reverse=False)
+    # never send a reader from here to an expired flyer: live flyers of the same
+    # chain first, then live flyers of other chains (owner 2026-12-19)
+    others = [x for x in site.flyers_by_store.get(store, [])
+              if x["id"] != f["id"] and site.live(x)]
+    cross_chain = not others
+    if cross_chain:
+        others = [x for x in site.flyers if x["id"] != f["id"] and site.live(x)]
+    others.sort(key=lambda x: str(x.get("valid_from") or ""), reverse=True)
     if others:
-        b.append('<h2 class="h2s">مجلات تانية من %s</h2><div class="flyernav">' % esc(sname))
+        b.append('<h2 class="h2s">%s</h2><div class="flyernav">'
+                 % ('مجلات سارية من سلاسل تانية' if cross_chain else 'مجلات تانية من %s' % esc(sname)))
         for x in others[:12]:
-            b.append('<a class="chip%s" href="%s">%s — %s</a>'
-                     % ("" if site.live(x) else " exp", site.flyer_path(x),
-                        esc(fmt_date(x["valid_from"])), esc(fmt_date(x["valid_to"]))))
+            label = ('%s — %s' % (esc(site.store_name(x["store"])), esc(fmt_date(x["valid_to"])))
+                     if cross_chain else
+                     '%s — %s' % (esc(fmt_date(x["valid_from"])), esc(fmt_date(x["valid_to"]))))
+            b.append('<a class="chip" href="%s">%s</a>' % (site.flyer_path(x), label))
         b.append('</div>')
     b.append('<p><a class="btn" href="/%s/">كل عروض %s النهارده</a></p>'
              % (site.store_dir.get(store, store), esc(sname)))
