@@ -27,6 +27,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [فتح الله](https://alawfaar.com/fathalla/)
 - [فلامينجو](https://alawfaar.com/flamingo/)
 - [نجمة هليوبوليس](https://alawfaar.com/negma/)
+- [الصردي جملة](https://alawfaar.com/sardy/)
 
 ## Category pages
 - [عروض البقالة (أرز ومكرونة وسكر ودقيق)](https://alawfaar.com/grocery/)

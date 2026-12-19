@@ -159,6 +159,11 @@
    "id": "negma",
    "name_ar": "نجمة هليوبوليس",
    "name_en": "Negma Heliopolis"
+  },
+  {
+   "id": "sardy",
+   "name_ar": "الصردي جملة",
+   "name_en": "El Sardy Gomla"
   }
  ],
  "categories": [
@@ -1322,6 +1327,34 @@
     "/assets/flyers/royalhouse-447350/p17.webp",
     "/assets/flyers/royalhouse-447350/p18.webp",
     "/assets/flyers/royalhouse-447350/p19.webp"
+   ]
+  },
+  {
+   "id": "sardy-447352",
+   "store": "sardy",
+   "title": "عروض الصردى جملة ماركت من 17 حتى 20 ديسمبر 2026 نهاية الأسبوع",
+   "valid_from": "2026-12-17",
+   "valid_to": "2026-12-20",
+   "pages": [
+    "/assets/flyers/sardy-447352/p1.webp",
+    "/assets/flyers/sardy-447352/p2.webp",
+    "/assets/flyers/sardy-447352/p3.webp",
+    "/assets/flyers/sardy-447352/p4.webp",
+    "/assets/flyers/sardy-447352/p5.webp",
+    "/assets/flyers/sardy-447352/p6.webp",
+    "/assets/flyers/sardy-447352/p7.webp",
+    "/assets/flyers/sardy-447352/p8.webp",
+    "/assets/flyers/sardy-447352/p9.webp",
+    "/assets/flyers/sardy-447352/p10.webp",
+    "/assets/flyers/sardy-447352/p11.webp",
+    "/assets/flyers/sardy-447352/p12.webp",
+    "/assets/flyers/sardy-447352/p13.webp",
+    "/assets/flyers/sardy-447352/p14.webp",
+    "/assets/flyers/sardy-447352/p15.webp",
+    "/assets/flyers/sardy-447352/p16.webp",
+    "/assets/flyers/sardy-447352/p17.webp",
+    "/assets/flyers/sardy-447352/p18.webp",
+    "/assets/flyers/sardy-447352/p19.webp"
    ]
   }
  ]
