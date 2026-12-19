@@ -1367,6 +1367,26 @@
     "/assets/flyers/halalmarket-447423/p1.webp",
     "/assets/flyers/halalmarket-447423/p2.webp"
    ]
+  },
+  {
+   "id": "hyperone-2594",
+   "store": "hyperone",
+   "title": "عروض توفير الكريسماس على المشروبات من هايبر وان من 14 ديسمبر حتى 20 ديسمبر 2026",
+   "valid_from": "2026-12-14",
+   "valid_to": "2026-12-20",
+   "pages": [
+    "/assets/flyers/hyperone-2594/p1.webp",
+    "/assets/flyers/hyperone-2594/p2.webp",
+    "/assets/flyers/hyperone-2594/p3.webp",
+    "/assets/flyers/hyperone-2594/p4.webp",
+    "/assets/flyers/hyperone-2594/p5.webp",
+    "/assets/flyers/hyperone-2594/p6.webp",
+    "/assets/flyers/hyperone-2594/p7.webp",
+    "/assets/flyers/hyperone-2594/p8.webp",
+    "/assets/flyers/hyperone-2594/p9.webp",
+    "/assets/flyers/hyperone-2594/p10.webp",
+    "/assets/flyers/hyperone-2594/p11.webp"
+   ]
   }
  ]
 }
