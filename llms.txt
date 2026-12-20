@@ -17,6 +17,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [بنده](https://alawfaar.com/panda/)
 - [سوبيكو](https://alawfaar.com/supeco/)
 - [هايبر وان](https://alawfaar.com/hyperone/)
+- [الراية](https://alawfaar.com/rayah/)
 - [زهران ماركت](https://alawfaar.com/zahran/)
 - [لولو](https://alawfaar.com/lulu/)
 - [سبينيس](https://alawfaar.com/spinneys/)
