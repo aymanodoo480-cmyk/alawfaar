@@ -28196,7 +28196,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 7
+   "page": 7,
+   "hidden": true,
+   "hidden_reason": "duplicate of fa447005-9 tile on p7 (print has 14 tiles, we had 15 rows)"
   },
   {
    "id": "fa447005-11",
@@ -29163,6 +29165,21 @@
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
    "page": 16
+  },
+  {
+   "id": "fa447005-312",
+   "store": "fathalla",
+   "name_ar": "سليمان قهوة كلاسيك ١٠٠ جم",
+   "brand": "سليمان",
+   "category": "grocery",
+   "price": 119,
+   "old_price": null,
+   "discount_pct": null,
+   "valid_from": "2026-12-03",
+   "valid_to": "2026-12-31",
+   "flyer_id": "fathalla-447005",
+   "page": 16,
+   "added_from_print": "p16 tile سليمان ١٠٠ جم 119 EGP had no extracted row"
   },
   {
    "id": "fa447005-80",
@@ -31738,7 +31755,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 46
+   "page": 46,
+   "hidden": true,
+   "hidden_reason": "no JOY 450ml tile at 83/100 on p46; price belongs to the Daclin 450ml tile (fa447005-282)"
   },
   {
    "id": "fa447005-264",
@@ -31752,7 +31771,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 46
+   "page": 46,
+   "hidden": true,
+   "hidden_reason": "no JOY 200ml tile on p46; price belongs to the Daclin 200ml tile (fa447005-283)"
   },
   {
    "id": "fa447005-265",
@@ -31934,7 +31955,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 46
+   "page": 46,
+   "hidden": true,
+   "hidden_reason": "duplicate of fa447005-261 (same JOY 450ml tile)"
   },
   {
    "id": "fa447005-278",
@@ -31948,7 +31971,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 46
+   "page": 46,
+   "hidden": true,
+   "hidden_reason": "duplicate of fa447005-262 (same JOY 250ml tile)"
   },
   {
    "id": "fa447005-279",
@@ -36036,7 +36061,9 @@
    "valid_from": "2026-12-04",
    "valid_to": "2026-12-17",
    "flyer_id": "hypernasr-445805",
-   "page": 7
+   "page": 7,
+   "hidden": true,
+   "hidden_reason": "duplicate of hy445805-36 (same tuna 140g tile)"
   },
   {
    "id": "hy445805-37",
