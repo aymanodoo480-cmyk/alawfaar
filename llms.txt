@@ -30,6 +30,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [فتح الله](https://alawfaar.com/fathalla/)
 - [الصردي جملة](https://alawfaar.com/sardy/)
 - [باسم ماركت](https://alawfaar.com/basem/)
+- [المحلاوي](https://alawfaar.com/mahlawy/)
 
 ## Category pages
 - [عروض البقالة (أرز ومكرونة وسكر ودقيق)](https://alawfaar.com/grocery/)

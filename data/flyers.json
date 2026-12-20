@@ -169,6 +169,11 @@
    "id": "basem",
    "name_ar": "باسم ماركت",
    "name_en": "Basem Market"
+  },
+  {
+   "id": "mahlawy",
+   "name_ar": "المحلاوي",
+   "name_en": "El Mahlawy"
   }
  ],
  "categories": [
@@ -1366,6 +1371,45 @@
     "/assets/flyers/rayah-447588/p4.webp",
     "/assets/flyers/rayah-447588/p5.webp",
     "/assets/flyers/rayah-447588/p6.webp"
+   ]
+  },
+  {
+   "id": "mahlawy-2531",
+   "store": "mahlawy",
+   "title": "عروض الكريسماس من المحلاوي من ٨ ديسمبر حتى ٢٤ ديسمبر ٢٠٢٦",
+   "valid_from": "2026-12-08",
+   "valid_to": "2026-12-24",
+   "pages": [
+    "/assets/flyers/mahlawy-2531/p1.webp",
+    "/assets/flyers/mahlawy-2531/p2.webp",
+    "/assets/flyers/mahlawy-2531/p3.webp",
+    "/assets/flyers/mahlawy-2531/p4.webp",
+    "/assets/flyers/mahlawy-2531/p5.webp",
+    "/assets/flyers/mahlawy-2531/p6.webp",
+    "/assets/flyers/mahlawy-2531/p7.webp",
+    "/assets/flyers/mahlawy-2531/p8.webp",
+    "/assets/flyers/mahlawy-2531/p9.webp",
+    "/assets/flyers/mahlawy-2531/p10.webp",
+    "/assets/flyers/mahlawy-2531/p11.webp",
+    "/assets/flyers/mahlawy-2531/p12.webp",
+    "/assets/flyers/mahlawy-2531/p13.webp",
+    "/assets/flyers/mahlawy-2531/p14.webp",
+    "/assets/flyers/mahlawy-2531/p15.webp",
+    "/assets/flyers/mahlawy-2531/p16.webp",
+    "/assets/flyers/mahlawy-2531/p17.webp",
+    "/assets/flyers/mahlawy-2531/p18.webp",
+    "/assets/flyers/mahlawy-2531/p19.webp",
+    "/assets/flyers/mahlawy-2531/p20.webp",
+    "/assets/flyers/mahlawy-2531/p21.webp",
+    "/assets/flyers/mahlawy-2531/p22.webp",
+    "/assets/flyers/mahlawy-2531/p23.webp",
+    "/assets/flyers/mahlawy-2531/p24.webp",
+    "/assets/flyers/mahlawy-2531/p25.webp",
+    "/assets/flyers/mahlawy-2531/p26.webp",
+    "/assets/flyers/mahlawy-2531/p27.webp",
+    "/assets/flyers/mahlawy-2531/p28.webp",
+    "/assets/flyers/mahlawy-2531/p29.webp",
+    "/assets/flyers/mahlawy-2531/p30.webp"
    ]
   }
  ]
