@@ -28383,7 +28383,7 @@
   {
    "id": "fa447005-24",
    "store": "fathalla",
-   "name_ar": "سمن جاموسي ٩٠٠ جم",
+   "name_ar": "اكسلانس سمن جاموسي ٩٠٠ جم",
    "brand": "اكسلانس",
    "category": "oils",
    "price": 450,
@@ -28397,7 +28397,7 @@
   {
    "id": "fa447005-25",
    "store": "fathalla",
-   "name_ar": "سمن بقري ٩٠٠ جم",
+   "name_ar": "اكسلانس سمن بقري ٩٠٠ جم",
    "brand": "اكسلانس",
    "category": "oils",
    "price": 410,
@@ -28411,8 +28411,8 @@
   {
    "id": "fa447005-26",
    "store": "fathalla",
-   "name_ar": "جبنة ريفي ٨٥٠ مل",
-   "brand": "",
+   "name_ar": "ريفي حليب بقري مبستر كامل / خالي الدسم ٨٠٠ مل",
+   "brand": "ريفي",
    "category": "dairy",
    "price": 49,
    "old_price": 58,
@@ -28425,7 +28425,7 @@
   {
    "id": "fa447005-27",
    "store": "fathalla",
-   "name_ar": "زبادي لينيتا ١.٥ كجم",
+   "name_ar": "لينيتا زبادي عادي / فراولة ١.٥ كجم",
    "brand": "لينيتا",
    "category": "dairy",
    "price": 47,
@@ -28439,7 +28439,7 @@
   {
    "id": "fa447005-28",
    "store": "fathalla",
-   "name_ar": "زبادي المراعي يوناني",
+   "name_ar": "المراعي زبادي يوناني ١٧٠ جم سادة",
    "brand": "المراعي",
    "category": "dairy",
    "price": 35,
@@ -28495,7 +28495,7 @@
   {
    "id": "fa447005-32",
    "store": "fathalla",
-   "name_ar": "جبنة كيري ٥٠٠ جم",
+   "name_ar": "كيري لبنة تركي ٥٠٠ جم",
    "brand": "كيري",
    "category": "dairy",
    "price": 59,
@@ -28509,7 +28509,7 @@
   {
    "id": "fa447005-33",
    "store": "fathalla",
-   "name_ar": "قشطة باندا",
+   "name_ar": "باندا كاسات طبيعي ٤ انواع",
    "brand": "باندا",
    "category": "dairy",
    "price": 115,
@@ -33059,6 +33059,34 @@
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
    "page": 56
+  },
+  {
+   "id": "fa447005-358",
+   "store": "fathalla",
+   "name_ar": "مفازا لانشون دجاج جريل ٥٠٠ جم",
+   "brand": "مفازا",
+   "category": "frozen",
+   "price": 414.0,
+   "old_price": 454.0,
+   "discount_pct": 9,
+   "valid_from": "2026-12-15",
+   "valid_to": "2026-12-31",
+   "flyer_id": "fathalla-447005",
+   "page": 6
+  },
+  {
+   "id": "fa447005-359",
+   "store": "fathalla",
+   "name_ar": "المراعي زبادي يوناني ١٠٥ جم",
+   "brand": "المراعي",
+   "category": "dairy",
+   "price": 37.0,
+   "old_price": 44.0,
+   "discount_pct": 16,
+   "valid_from": "2026-12-15",
+   "valid_to": "2026-12-31",
+   "flyer_id": "fathalla-447005",
+   "page": 9
   },
   {
    "id": "fl447397-1",
