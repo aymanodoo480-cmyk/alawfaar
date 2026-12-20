@@ -28761,7 +28761,7 @@
   {
    "id": "fa447005-51",
    "store": "fathalla",
-   "name_ar": "كوكي ستربس",
+   "name_ar": "كوكي ستربس سوبر توفيل",
    "brand": "كوكي",
    "category": "frozen",
    "price": 295,
@@ -28789,7 +28789,7 @@
   {
    "id": "fa447005-53",
    "store": "fathalla",
-   "name_ar": "اوراك",
+   "name_ar": "اوراك دجاج ١ ك",
    "brand": "اوراك",
    "category": "frozen",
    "price": 85,
@@ -28831,7 +28831,7 @@
   {
    "id": "fa447005-56",
    "store": "fathalla",
-   "name_ar": "بوتيتو بامبس",
+   "name_ar": "بوتيتو بامبس بطاطس بوم فريت ٢.٥ ك",
    "brand": "بوتيتو",
    "category": "frozen",
    "price": 180,
@@ -28845,7 +28845,7 @@
   {
    "id": "fa447005-57",
    "store": "fathalla",
-   "name_ar": "جمبري",
+   "name_ar": "جمبري جامبو",
    "brand": "",
    "category": "frozen",
    "price": 199,
@@ -28929,7 +28929,7 @@
   {
    "id": "fa447005-63",
    "store": "fathalla",
-   "name_ar": "بيورلايف",
+   "name_ar": "نستله بيورلايف مياه ١.٥ لتر × ٦",
    "brand": "بيورلايف",
    "category": "drinks",
    "price": 100,
@@ -29447,8 +29447,8 @@
   {
    "id": "fa447005-100",
    "store": "fathalla",
-   "name_ar": "فول مدمس",
-   "brand": "",
+   "name_ar": "ريتش لاند فول مدمس سادة ٤٠٠ جم",
+   "brand": "ريتش لاند",
    "category": "grocery",
    "price": 15,
    "old_price": 23,
@@ -29489,7 +29489,7 @@
   {
    "id": "fa447005-103",
    "store": "fathalla",
-   "name_ar": "معجون طماطم الدرة",
+   "name_ar": "الدرة معجون طماطم صفيح ٨٠ جم",
    "brand": "الدرة",
    "category": "sauces",
    "price": 75,
@@ -33087,6 +33087,34 @@
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
    "page": 9
+  },
+  {
+   "id": "fa447005-360",
+   "store": "fathalla",
+   "name_ar": "نستله بيورلايف مياه جالون ١٨.٩ لتر",
+   "brand": "بيورلايف",
+   "category": "drinks",
+   "price": 94.0,
+   "old_price": 99.0,
+   "discount_pct": 5,
+   "valid_from": "2026-12-15",
+   "valid_to": "2026-12-31",
+   "flyer_id": "fathalla-447005",
+   "page": 15
+  },
+  {
+   "id": "fa447005-361",
+   "store": "fathalla",
+   "name_ar": "الرشيدي حلاوة سادة ٩٠٠ جم",
+   "brand": "الرشيدي",
+   "category": "grocery",
+   "price": 135.0,
+   "old_price": 159.0,
+   "discount_pct": 15,
+   "valid_from": "2026-12-15",
+   "valid_to": "2026-12-31",
+   "flyer_id": "fathalla-447005",
+   "page": 18
   },
   {
    "id": "fl447397-1",
