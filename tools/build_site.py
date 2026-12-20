@@ -181,6 +181,12 @@ class Site(object):
     def __init__(self):
         self.flyers_doc = load("flyers.json")
         self.offers_doc = load("offers.json")
+        # offers marked hidden in the data stay in offers.json but are never rendered:
+        # duplicates the extractor produced twice, and rows a printed page does not have
+        self.hidden_offers = [o for o in self.offers_doc["offers"] if o.get("hidden")]
+        if self.hidden_offers:
+            self.offers_doc["offers"] = [o for o in self.offers_doc["offers"] if not o.get("hidden")]
+            print("hidden offers skipped: %d" % len(self.hidden_offers))
         self.images = load("images.json") if os.path.exists(os.path.join(ROOT, "data", "images.json")) else {}
         self.crops = {}
         if os.path.exists(os.path.join(ROOT, "data", "crops.json")):
