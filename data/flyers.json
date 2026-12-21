@@ -653,25 +653,6 @@
    ]
   },
   {
-   "id": "bim-2588",
-   "store": "bim",
-   "title": "عروض احتياجات البيت من بيم من 14 ديسمبر حتى 20 ديسمبر 2026",
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-20",
-   "pages": [
-    "/assets/flyers/bim-2588/p1.webp",
-    "/assets/flyers/bim-2588/p2.webp",
-    "/assets/flyers/bim-2588/p3.webp",
-    "/assets/flyers/bim-2588/p4.webp",
-    "/assets/flyers/bim-2588/p5.webp",
-    "/assets/flyers/bim-2588/p6.webp",
-    "/assets/flyers/bim-2588/p7.webp",
-    "/assets/flyers/bim-2588/p8.webp",
-    "/assets/flyers/bim-2588/p9.webp",
-    "/assets/flyers/bim-2588/p10.webp"
-   ]
-  },
-  {
    "id": "zahran-2478",
    "store": "zahran",
    "title": "عروض بيج سيفينج من زهران ماركت من ٣ ديسمبر حتى ٢٠ ديسمبر ٢٠٢٦",
@@ -1495,6 +1476,25 @@
     "/assets/flyers/alfarjani-2612/p3.webp",
     "/assets/flyers/alfarjani-2612/p4.webp",
     "/assets/flyers/alfarjani-2612/p5.webp"
+   ]
+  },
+  {
+   "id": "bim-2610",
+   "store": "bim",
+   "title": "عروض احتياجات البيت من بيم من 21 ديسمبر حتى 27 ديسمبر 2026",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27",
+   "pages": [
+    "/assets/flyers/bim-2610/p1.webp",
+    "/assets/flyers/bim-2610/p2.webp",
+    "/assets/flyers/bim-2610/p3.webp",
+    "/assets/flyers/bim-2610/p4.webp",
+    "/assets/flyers/bim-2610/p5.webp",
+    "/assets/flyers/bim-2610/p6.webp",
+    "/assets/flyers/bim-2610/p7.webp",
+    "/assets/flyers/bim-2610/p8.webp",
+    "/assets/flyers/bim-2610/p9.webp",
+    "/assets/flyers/bim-2610/p10.webp"
    ]
   }
  ]

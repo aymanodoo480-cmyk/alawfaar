@@ -11,6 +11,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 ## Supermarket pages
 - [كازيون](https://alawfaar.com/kazyon/)
 - [كارفور](https://alawfaar.com/carrefour/)
+- [بيم](https://alawfaar.com/bim/)
 - [العثيم](https://alawfaar.com/othaim/)
 - [الفرجاني](https://alawfaar.com/alfarjani/)
 - [بنده](https://alawfaar.com/panda/)
