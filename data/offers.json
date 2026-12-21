@@ -29531,7 +29531,7 @@
   {
    "id": "fa447005-106",
    "store": "fathalla",
-   "name_ar": "مكرونة ايطاليانو",
+   "name_ar": "مكرونة ايطاليانو ١ ك",
    "brand": "ايطاليانو",
    "category": "grocery",
    "price": 55,
@@ -29545,7 +29545,7 @@
   {
    "id": "fa447005-107",
    "store": "fathalla",
-   "name_ar": "مكرونة ريجينا",
+   "name_ar": "مكرونة ريجينا ٤٠٠ جم",
    "brand": "ريجينا",
    "category": "grocery",
    "price": 24,
@@ -29559,7 +29559,7 @@
   {
    "id": "fa447005-108",
    "store": "fathalla",
-   "name_ar": "مكرونة ستار",
+   "name_ar": "مكرونة ستار ١ ك",
    "brand": "ستار",
    "category": "grocery",
    "price": 35,
@@ -29573,7 +29573,7 @@
   {
    "id": "fa447005-109",
    "store": "fathalla",
-   "name_ar": "مكرونة الملكة",
+   "name_ar": "مكرونة الملكة ١ ك",
    "brand": "الملكة",
    "category": "grocery",
    "price": 35.5,
@@ -29587,7 +29587,7 @@
   {
    "id": "fa447005-110",
    "store": "fathalla",
-   "name_ar": "مكرونة لمتا",
+   "name_ar": "مكرونة لمتا ١ ك",
    "brand": "لمتا",
    "category": "grocery",
    "price": 28.5,
@@ -29601,7 +29601,7 @@
   {
    "id": "fa447005-111",
    "store": "fathalla",
-   "name_ar": "مكرونة المطبخ",
+   "name_ar": "مكرونة المطبخ ٤٠٠ جم",
    "brand": "المطبخ",
    "category": "grocery",
    "price": 12.5,
@@ -29615,7 +29615,7 @@
   {
    "id": "fa447005-112",
    "store": "fathalla",
-   "name_ar": "مكرونة الضحى",
+   "name_ar": "مكرونة الضحى ٤٠٠ جم",
    "brand": "الضحى",
    "category": "grocery",
    "price": 22.5,
@@ -29629,7 +29629,7 @@
   {
    "id": "fa447005-113",
    "store": "fathalla",
-   "name_ar": "اندومي",
+   "name_ar": "اندومي نودلز ٨×٧١ جم",
    "brand": "اندومي",
    "category": "grocery",
    "price": 6,
@@ -29643,7 +29643,7 @@
   {
    "id": "fa447005-114",
    "store": "fathalla",
-   "name_ar": "مكرونة كيلوجز",
+   "name_ar": "كيلوجز نودلز ٥٦ جم",
    "brand": "كيلوجز",
    "category": "grocery",
    "price": 7.5,
@@ -29657,7 +29657,7 @@
   {
    "id": "fa447005-115",
    "store": "fathalla",
-   "name_ar": "زيت عافية ٨١٠ جم",
+   "name_ar": "عافية زيت ذرة ١.٦ لتر",
    "brand": "عافية",
    "category": "oils",
    "price": 226.5,
@@ -29671,7 +29671,7 @@
   {
    "id": "fa447005-116",
    "store": "fathalla",
-   "name_ar": "زيت عافية ٢.٢ لتر",
+   "name_ar": "عافية زيت ذرة ٢.٢ لتر",
    "brand": "عافية",
    "category": "oils",
    "price": 320.5,
@@ -29685,7 +29685,7 @@
   {
    "id": "fa447005-117",
    "store": "fathalla",
-   "name_ar": "زيت اكسلانس",
+   "name_ar": "اكسلانس زيت دوار الشمس ١ لتر",
    "brand": "اكسلانس",
    "category": "oils",
    "price": 89,
@@ -29699,7 +29699,7 @@
   {
    "id": "fa447005-118",
    "store": "fathalla",
-   "name_ar": "زيت اكسلانس",
+   "name_ar": "اكسلانس زيت دوار الشمس ٣ لتر",
    "brand": "اكسلانس",
    "category": "oils",
    "price": 265,
@@ -29713,7 +29713,7 @@
   {
    "id": "fa447005-119",
    "store": "fathalla",
-   "name_ar": "زيت زيتون وادي فود",
+   "name_ar": "وادي فود زيت زيتون بكر ممتاز ٥٠٠ مل",
    "brand": "وادي فود",
    "category": "oils",
    "price": 222,
@@ -29727,7 +29727,7 @@
   {
    "id": "fa447005-120",
    "store": "fathalla",
-   "name_ar": "زيت مغازا",
+   "name_ar": "مغازا زيت زيتون بكر ممتاز ٥٠٠ مل",
    "brand": "مغازا",
    "category": "oils",
    "price": 380,
@@ -29741,7 +29741,7 @@
   {
    "id": "fa447005-121",
    "store": "fathalla",
-   "name_ar": "سمن فيرن",
+   "name_ar": "فيرن سمن طبيعي ٨٠٠ جم",
    "brand": "فيرن",
    "category": "oils",
    "price": 800,
@@ -29755,7 +29755,7 @@
   {
    "id": "fa447005-122",
    "store": "fathalla",
-   "name_ar": "سمن فيرن",
+   "name_ar": "فيرن سمن طبيعي ٨٠٠ جم + صني زيت طبخ ١.٧٥ لتر",
    "brand": "فيرن",
    "category": "oils",
    "price": 1067,
@@ -29769,7 +29769,7 @@
   {
    "id": "fa447005-123",
    "store": "fathalla",
-   "name_ar": "دقيق ريحانة",
+   "name_ar": "ريحانة دقيق القمح الكامل ١ ك",
    "brand": "ريحانة",
    "category": "grocery",
    "price": 35,
@@ -29783,7 +29783,7 @@
   {
    "id": "fa447005-124",
    "store": "fathalla",
-   "name_ar": "دقيق ريحانة",
+   "name_ar": "ريحانة دقيق فاخر ١ ك",
    "brand": "ريحانة",
    "category": "grocery",
    "price": 33,
@@ -29797,7 +29797,7 @@
   {
    "id": "fa447005-125",
    "store": "fathalla",
-   "name_ar": "دقيق ريحانة",
+   "name_ar": "ريحانة بسقماط ناعم ٣٠ جم",
    "brand": "ريحانة",
    "category": "grocery",
    "price": 22,
@@ -29853,7 +29853,7 @@
   {
    "id": "fa447005-129",
    "store": "fathalla",
-   "name_ar": "دقيق جويبة",
+   "name_ar": "جويبة كسكس ١ ك",
    "brand": "جويبة",
    "category": "grocery",
    "price": 79,
@@ -29951,7 +29951,7 @@
   {
    "id": "fa447005-136",
    "store": "fathalla",
-   "name_ar": "أرز",
+   "name_ar": "الضحى أرز مغلي ذهبي ١ ك",
    "brand": "",
    "category": "grocery",
    "price": 106,
