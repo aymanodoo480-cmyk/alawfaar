@@ -251,56 +251,6 @@
    ]
   },
   {
-   "id": "othaim-2373",
-   "store": "othaim",
-   "title": "عروض الجمعة البيضاء (الموجة الثالثة) من العثيم",
-   "valid_from": "2026-11-23",
-   "valid_to": "2026-12-05",
-   "pages": [
-    "/assets/flyers/othaim-2373/p1.webp",
-    "/assets/flyers/othaim-2373/p2.webp",
-    "/assets/flyers/othaim-2373/p3.webp",
-    "/assets/flyers/othaim-2373/p4.webp",
-    "/assets/flyers/othaim-2373/p5.webp",
-    "/assets/flyers/othaim-2373/p6.webp",
-    "/assets/flyers/othaim-2373/p7.webp",
-    "/assets/flyers/othaim-2373/p8.webp",
-    "/assets/flyers/othaim-2373/p9.webp",
-    "/assets/flyers/othaim-2373/p10.webp",
-    "/assets/flyers/othaim-2373/p11.webp",
-    "/assets/flyers/othaim-2373/p12.webp",
-    "/assets/flyers/othaim-2373/p13.webp",
-    "/assets/flyers/othaim-2373/p14.webp",
-    "/assets/flyers/othaim-2373/p15.webp",
-    "/assets/flyers/othaim-2373/p16.webp",
-    "/assets/flyers/othaim-2373/p17.webp",
-    "/assets/flyers/othaim-2373/p18.webp",
-    "/assets/flyers/othaim-2373/p19.webp",
-    "/assets/flyers/othaim-2373/p20.webp",
-    "/assets/flyers/othaim-2373/p21.webp",
-    "/assets/flyers/othaim-2373/p22.webp",
-    "/assets/flyers/othaim-2373/p23.webp",
-    "/assets/flyers/othaim-2373/p24.webp",
-    "/assets/flyers/othaim-2373/p25.webp",
-    "/assets/flyers/othaim-2373/p26.webp",
-    "/assets/flyers/othaim-2373/p27.webp",
-    "/assets/flyers/othaim-2373/p28.webp",
-    "/assets/flyers/othaim-2373/p29.webp",
-    "/assets/flyers/othaim-2373/p30.webp",
-    "/assets/flyers/othaim-2373/p31.webp",
-    "/assets/flyers/othaim-2373/p32.webp",
-    "/assets/flyers/othaim-2373/p33.webp",
-    "/assets/flyers/othaim-2373/p34.webp",
-    "/assets/flyers/othaim-2373/p35.webp",
-    "/assets/flyers/othaim-2373/p36.webp",
-    "/assets/flyers/othaim-2373/p37.webp",
-    "/assets/flyers/othaim-2373/p38.webp",
-    "/assets/flyers/othaim-2373/p39.webp",
-    "/assets/flyers/othaim-2373/p40.webp",
-    "/assets/flyers/othaim-2373/p41.webp"
-   ]
-  },
-  {
    "id": "elfar-2433",
    "store": "elfar",
    "title": "عروض عيد الشكر من محمود الفار ماركت من 25 نوفمبر حتى 10 ديسمبر 2026",
@@ -1473,6 +1423,64 @@
     "/assets/flyers/mahlawy-447328/p52.webp",
     "/assets/flyers/mahlawy-447328/p53.webp",
     "/assets/flyers/mahlawy-447328/p54.webp"
+   ]
+  },
+  {
+   "id": "kazyon-2609",
+   "store": "kazyon",
+   "title": "عروض اليوم الواحد من كازيون يوم 21 ديسمبر 2026",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-21",
+   "pages": [
+    "/assets/flyers/kazyon-2609/p1.webp",
+    "/assets/flyers/kazyon-2609/p2.webp",
+    "/assets/flyers/kazyon-2609/p3.webp"
+   ]
+  },
+  {
+   "id": "lulu-447657",
+   "store": "lulu",
+   "title": "عروض لولو هايبر مصر يوم الإثنين 21 ديسمبر 2026",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-21",
+   "pages": [
+    "/assets/flyers/lulu-447657/p1.webp",
+    "/assets/flyers/lulu-447657/p2.webp",
+    "/assets/flyers/lulu-447657/p3.webp",
+    "/assets/flyers/lulu-447657/p4.webp"
+   ]
+  },
+  {
+   "id": "othaim-2608",
+   "store": "othaim",
+   "title": "عروض اليوم الواحد من العثيم يوم 21 ديسمبر 2026",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-21",
+   "pages": [
+    "/assets/flyers/othaim-2608/p1.webp",
+    "/assets/flyers/othaim-2608/p2.webp",
+    "/assets/flyers/othaim-2608/p3.webp",
+    "/assets/flyers/othaim-2608/p4.webp",
+    "/assets/flyers/othaim-2608/p5.webp",
+    "/assets/flyers/othaim-2608/p6.webp"
+   ]
+  },
+  {
+   "id": "panda-447684",
+   "store": "panda",
+   "title": "عروض يوم الاثنين من بنده 21 ديسمبر 2026",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-21",
+   "pages": [
+    "/assets/flyers/panda-447684/p1.webp",
+    "/assets/flyers/panda-447684/p2.webp",
+    "/assets/flyers/panda-447684/p3.webp",
+    "/assets/flyers/panda-447684/p4.webp",
+    "/assets/flyers/panda-447684/p5.webp",
+    "/assets/flyers/panda-447684/p6.webp",
+    "/assets/flyers/panda-447684/p7.webp",
+    "/assets/flyers/panda-447684/p8.webp",
+    "/assets/flyers/panda-447684/p9.webp"
    ]
   }
  ]

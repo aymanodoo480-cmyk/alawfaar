@@ -1104,8 +1104,8 @@
     "retail": 32.73
    }
   ],
-  "ok": true,
-  "note": ""
+  "ok": false,
+  "note": "الموقع في صيانة من المصدر (HTTP 500 Site Maintenance)"
  },
- "fetched_at": "21 ديسمبر 2026 - 04:40"
+ "fetched_at": "21 ديسمبر 2026 - 08:31"
 }
