@@ -1496,6 +1496,25 @@
     "/assets/flyers/bim-2610/p9.webp",
     "/assets/flyers/bim-2610/p10.webp"
    ]
+  },
+  {
+   "id": "rayah-2604",
+   "store": "rayah",
+   "title": "عروض عملاء تطبيق الراية من الراية ماركت من 20 ديسمبر حتى 26 ديسمبر 2026",
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "pages": [
+    "/assets/flyers/rayah-2604/p1.webp",
+    "/assets/flyers/rayah-2604/p2.webp",
+    "/assets/flyers/rayah-2604/p3.webp",
+    "/assets/flyers/rayah-2604/p4.webp",
+    "/assets/flyers/rayah-2604/p5.webp",
+    "/assets/flyers/rayah-2604/p6.webp",
+    "/assets/flyers/rayah-2604/p7.webp",
+    "/assets/flyers/rayah-2604/p8.webp",
+    "/assets/flyers/rayah-2604/p9.webp",
+    "/assets/flyers/rayah-2604/p10.webp"
+   ]
   }
  ]
 }
