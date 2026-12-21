@@ -1482,6 +1482,34 @@
     "/assets/flyers/panda-447684/p8.webp",
     "/assets/flyers/panda-447684/p9.webp"
    ]
+  },
+  {
+   "id": "alfarjani-2602",
+   "store": "alfarjani",
+   "title": "عروض الشتاء على المشروبات من الفرجاني من 10 ديسمبر حتى 21 ديسمبر 2026",
+   "valid_from": "2026-12-10",
+   "valid_to": "2026-12-21",
+   "pages": [
+    "/assets/flyers/alfarjani-2602/p1.webp",
+    "/assets/flyers/alfarjani-2602/p2.webp",
+    "/assets/flyers/alfarjani-2602/p3.webp",
+    "/assets/flyers/alfarjani-2602/p4.webp",
+    "/assets/flyers/alfarjani-2602/p5.webp"
+   ]
+  },
+  {
+   "id": "alfarjani-2612",
+   "store": "alfarjani",
+   "title": "عروض الشتاء على المكرونة والدقيق من الفرجاني من 10 ديسمبر حتى 21 ديسمبر 2026",
+   "valid_from": "2026-12-10",
+   "valid_to": "2026-12-21",
+   "pages": [
+    "/assets/flyers/alfarjani-2612/p1.webp",
+    "/assets/flyers/alfarjani-2612/p2.webp",
+    "/assets/flyers/alfarjani-2612/p3.webp",
+    "/assets/flyers/alfarjani-2612/p4.webp",
+    "/assets/flyers/alfarjani-2612/p5.webp"
+   ]
   }
  ]
 }
