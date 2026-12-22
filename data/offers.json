@@ -54801,6 +54801,34 @@
    "page": 9
   },
   {
+   "id": "kh447053-175",
+   "store": "kheirzaman",
+   "name_ar": "زيدة جاموس الأبانا ٩٠٠ جرام",
+   "brand": "الأبانا",
+   "category": "dairy",
+   "price": 89.99,
+   "old_price": 104.99,
+   "discount_pct": 14,
+   "valid_from": "2026-12-16",
+   "valid_to": "2026-12-31",
+   "flyer_id": "kheirzaman-447053",
+   "page": 3
+  },
+  {
+   "id": "kh447053-176",
+   "store": "kheirzaman",
+   "name_ar": "زيدة فين ١ كيلو",
+   "brand": "فين",
+   "category": "dairy",
+   "price": 109.9,
+   "old_price": null,
+   "discount_pct": null,
+   "valid_from": "2026-12-16",
+   "valid_to": "2026-12-31",
+   "flyer_id": "kheirzaman-447053",
+   "page": 3
+  },
+  {
    "id": "lu445456-1",
    "store": "lulu",
    "name_ar": "امتنان أرز بني 750 جم",
