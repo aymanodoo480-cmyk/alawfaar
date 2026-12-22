@@ -408,36 +408,6 @@
    ]
   },
   {
-   "id": "kheirzaman-2446",
-   "store": "kheirzaman",
-   "title": "عروض أقوى عروض نهاية السنة من خير زمان من 1 ديسمبر حتى 15 ديسمبر 2026",
-   "valid_from": "2026-12-01",
-   "valid_to": "2026-12-15",
-   "pages": [
-    "/assets/flyers/kheirzaman-2446/p1.webp",
-    "/assets/flyers/kheirzaman-2446/p2.webp",
-    "/assets/flyers/kheirzaman-2446/p3.webp",
-    "/assets/flyers/kheirzaman-2446/p4.webp",
-    "/assets/flyers/kheirzaman-2446/p5.webp",
-    "/assets/flyers/kheirzaman-2446/p6.webp",
-    "/assets/flyers/kheirzaman-2446/p7.webp",
-    "/assets/flyers/kheirzaman-2446/p8.webp",
-    "/assets/flyers/kheirzaman-2446/p9.webp",
-    "/assets/flyers/kheirzaman-2446/p10.webp",
-    "/assets/flyers/kheirzaman-2446/p11.webp",
-    "/assets/flyers/kheirzaman-2446/p12.webp",
-    "/assets/flyers/kheirzaman-2446/p13.webp",
-    "/assets/flyers/kheirzaman-2446/p14.webp",
-    "/assets/flyers/kheirzaman-2446/p15.webp",
-    "/assets/flyers/kheirzaman-2446/p16.webp",
-    "/assets/flyers/kheirzaman-2446/p17.webp",
-    "/assets/flyers/kheirzaman-2446/p18.webp",
-    "/assets/flyers/kheirzaman-2446/p19.webp",
-    "/assets/flyers/kheirzaman-2446/p20.webp",
-    "/assets/flyers/kheirzaman-2446/p21.webp"
-   ]
-  },
-  {
    "id": "zaher-444882",
    "store": "zaher",
    "title": "عروض زاهر ماركت من 26 نوفمبر حتى 10 ديسمبر 2026 اختيارات للبيت",
@@ -484,25 +454,6 @@
     "/assets/flyers/arafa-2519/p7.webp",
     "/assets/flyers/arafa-2519/p8.webp",
     "/assets/flyers/arafa-2519/p9.webp"
-   ]
-  },
-  {
-   "id": "kheirzaman-2510",
-   "store": "kheirzaman",
-   "title": "أقوى عروض نهاية السنة من خير زمان من ١ ديسمبر حتى ١٥ ديسمبر ٢٠٢٦",
-   "valid_from": "2026-12-01",
-   "valid_to": "2026-12-15",
-   "pages": [
-    "/assets/flyers/kheirzaman-2510/p1.webp",
-    "/assets/flyers/kheirzaman-2510/p2.webp",
-    "/assets/flyers/kheirzaman-2510/p3.webp",
-    "/assets/flyers/kheirzaman-2510/p4.webp",
-    "/assets/flyers/kheirzaman-2510/p5.webp",
-    "/assets/flyers/kheirzaman-2510/p6.webp",
-    "/assets/flyers/kheirzaman-2510/p7.webp",
-    "/assets/flyers/kheirzaman-2510/p8.webp",
-    "/assets/flyers/kheirzaman-2510/p9.webp",
-    "/assets/flyers/kheirzaman-2510/p10.webp"
    ]
   },
   {
@@ -1546,6 +1497,40 @@
     "/assets/flyers/rayah-2601/p4.webp",
     "/assets/flyers/rayah-2601/p5.webp",
     "/assets/flyers/rayah-2601/p6.webp"
+   ]
+  },
+  {
+   "id": "kheirzaman-447053",
+   "store": "kheirzaman",
+   "title": "عروض خير زمان من 16 حتى 31 ديسمبر 2026 سوبر توفير",
+   "valid_from": "2026-12-16",
+   "valid_to": "2026-12-31",
+   "pages": [
+    "/assets/flyers/kheirzaman-447053/p1.webp",
+    "/assets/flyers/kheirzaman-447053/p2.webp",
+    "/assets/flyers/kheirzaman-447053/p3.webp",
+    "/assets/flyers/kheirzaman-447053/p4.webp",
+    "/assets/flyers/kheirzaman-447053/p5.webp",
+    "/assets/flyers/kheirzaman-447053/p6.webp",
+    "/assets/flyers/kheirzaman-447053/p7.webp",
+    "/assets/flyers/kheirzaman-447053/p8.webp",
+    "/assets/flyers/kheirzaman-447053/p9.webp",
+    "/assets/flyers/kheirzaman-447053/p10.webp",
+    "/assets/flyers/kheirzaman-447053/p11.webp",
+    "/assets/flyers/kheirzaman-447053/p12.webp",
+    "/assets/flyers/kheirzaman-447053/p13.webp",
+    "/assets/flyers/kheirzaman-447053/p14.webp",
+    "/assets/flyers/kheirzaman-447053/p15.webp",
+    "/assets/flyers/kheirzaman-447053/p16.webp",
+    "/assets/flyers/kheirzaman-447053/p17.webp",
+    "/assets/flyers/kheirzaman-447053/p18.webp",
+    "/assets/flyers/kheirzaman-447053/p19.webp",
+    "/assets/flyers/kheirzaman-447053/p20.webp",
+    "/assets/flyers/kheirzaman-447053/p21.webp",
+    "/assets/flyers/kheirzaman-447053/p22.webp",
+    "/assets/flyers/kheirzaman-447053/p23.webp",
+    "/assets/flyers/kheirzaman-447053/p24.webp",
+    "/assets/flyers/kheirzaman-447053/p25.webp"
    ]
   }
  ]

@@ -13,6 +13,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [بيم](https://alawfaar.com/bim/)
 - [بنده](https://alawfaar.com/panda/)
 - [سوبيكو](https://alawfaar.com/supeco/)
+- [خير زمان](https://alawfaar.com/kheirzaman/)
 - [الراية](https://alawfaar.com/rayah/)
 - [لولو](https://alawfaar.com/lulu/)
 - [بيت الجملة](https://alawfaar.com/beitgomla/)
