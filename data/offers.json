@@ -50075,7 +50075,7 @@
    "brand": "المراعي",
    "category": "dairy",
    "price": 47.95,
-   "old_price": 55.55,
+   "old_price": 55.95,
    "discount_pct": 14,
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-21",
@@ -90055,7 +90055,7 @@
   {
    "id": "se447585-61",
    "store": "seoudi",
-   "name_ar": "كوكي بانيه اكجم عادي - حار",
+   "name_ar": "كوكي بانيه ١ كجم (عادي - حار)",
    "brand": "كوكي",
    "category": "frozen",
    "price": 219.95,
@@ -90069,7 +90069,7 @@
   {
    "id": "se447585-62",
    "store": "seoudi",
-   "name_ar": "كوكي ستربس اكجم بارد - حار",
+   "name_ar": "كوكي ستربس ١ كجم (بارد - حار)",
    "brand": "كوكي",
    "category": "frozen",
    "price": 314.95,
