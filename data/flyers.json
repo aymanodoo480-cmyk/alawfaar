@@ -1532,6 +1532,19 @@
     "/assets/flyers/kheirzaman-447053/p24.webp",
     "/assets/flyers/kheirzaman-447053/p25.webp"
    ]
+  },
+  {
+   "id": "bim-2639",
+   "store": "bim",
+   "title": "كل احتياجات البيت من الاثنين ٢١ حتى الأربعاء ٢٣ ديسمبر ٢٠٢٦",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-23",
+   "pages": [
+    "https://www.filloffer.com/storage/magazines/1/8/2639/filloffer/page-1.webp",
+    "https://www.filloffer.com/storage/magazines/1/8/2639/filloffer/page-2.webp",
+    "https://www.filloffer.com/storage/magazines/1/8/2639/filloffer/page-3.webp",
+    "https://www.filloffer.com/storage/magazines/1/8/2639/filloffer/page-4.webp"
+   ]
   }
  ]
 }
