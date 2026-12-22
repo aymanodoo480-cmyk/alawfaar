@@ -1536,14 +1536,13 @@
   {
    "id": "bim-2639",
    "store": "bim",
-   "title": "كل احتياجات البيت من الاثنين ٢١ حتى الأربعاء ٢٣ ديسمبر ٢٠٢٦",
+   "title": "عروض احتياجات البيت من بيم من ٢١ ديسمبر حتى ٢٣ ديسمبر ٢٠٢٦",
    "valid_from": "2026-12-21",
    "valid_to": "2026-12-23",
    "pages": [
-    "https://www.filloffer.com/storage/magazines/1/8/2639/filloffer/page-1.webp",
-    "https://www.filloffer.com/storage/magazines/1/8/2639/filloffer/page-2.webp",
-    "https://www.filloffer.com/storage/magazines/1/8/2639/filloffer/page-3.webp",
-    "https://www.filloffer.com/storage/magazines/1/8/2639/filloffer/page-4.webp"
+    "/assets/flyers/bim-2639/p1.webp",
+    "/assets/flyers/bim-2639/p2.webp",
+    "/assets/flyers/bim-2639/p3.webp"
    ]
   }
  ]
