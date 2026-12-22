@@ -1532,6 +1532,19 @@
     "/assets/flyers/basem-446505/p31.webp",
     "/assets/flyers/basem-446505/p32.webp"
    ]
+  },
+  {
+   "id": "rayah-2601",
+   "store": "rayah",
+   "title": "عروض الجملة من الريان ماركت — وفّر أكثر واشتري بالكرتونة حتى ٢٥ ديسمبر ٢٠٢٦",
+   "valid_from": "2026-12-19",
+   "valid_to": "2026-12-25",
+   "pages": [
+    "https://www.filloffer.com/storage/magazines/1/188/2601/g2601/page-1.webp",
+    "https://www.filloffer.com/storage/magazines/1/188/2601/g2601/page-2.webp",
+    "https://www.filloffer.com/storage/magazines/1/188/2601/g2601/page-3.webp",
+    "https://www.filloffer.com/storage/magazines/1/188/2601/g2601/page-4.webp"
+   ]
   }
  ]
 }
