@@ -1540,10 +1540,12 @@
    "valid_from": "2026-12-19",
    "valid_to": "2026-12-25",
    "pages": [
-    "https://www.filloffer.com/storage/magazines/1/188/2601/g2601/page-1.webp",
-    "https://www.filloffer.com/storage/magazines/1/188/2601/g2601/page-2.webp",
-    "https://www.filloffer.com/storage/magazines/1/188/2601/g2601/page-3.webp",
-    "https://www.filloffer.com/storage/magazines/1/188/2601/g2601/page-4.webp"
+    "/assets/flyers/rayah-2601/p1.webp",
+    "/assets/flyers/rayah-2601/p2.webp",
+    "/assets/flyers/rayah-2601/p3.webp",
+    "/assets/flyers/rayah-2601/p4.webp",
+    "/assets/flyers/rayah-2601/p5.webp",
+    "/assets/flyers/rayah-2601/p6.webp"
    ]
   }
  ]
