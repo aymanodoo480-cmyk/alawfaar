@@ -885,26 +885,6 @@
    ]
   },
   {
-   "id": "hyperone-2594",
-   "store": "hyperone",
-   "title": "عروض توفير الكريسماس على المشروبات من هايبر وان من 14 ديسمبر حتى 20 ديسمبر 2026",
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-20",
-   "pages": [
-    "/assets/flyers/hyperone-2594/p1.webp",
-    "/assets/flyers/hyperone-2594/p2.webp",
-    "/assets/flyers/hyperone-2594/p3.webp",
-    "/assets/flyers/hyperone-2594/p4.webp",
-    "/assets/flyers/hyperone-2594/p5.webp",
-    "/assets/flyers/hyperone-2594/p6.webp",
-    "/assets/flyers/hyperone-2594/p7.webp",
-    "/assets/flyers/hyperone-2594/p8.webp",
-    "/assets/flyers/hyperone-2594/p9.webp",
-    "/assets/flyers/hyperone-2594/p10.webp",
-    "/assets/flyers/hyperone-2594/p11.webp"
-   ]
-  },
-  {
    "id": "seoudi-447585",
    "store": "seoudi",
    "title": "عروض سعودى سوبر ماركت من 12 حتى 21 ديسمبر 2026 عروض السنة الجديدة",
@@ -1527,6 +1507,46 @@
     "/assets/flyers/kazyon-2636/p26.webp",
     "/assets/flyers/kazyon-2636/p27.webp",
     "/assets/flyers/kazyon-2636/p28.webp"
+   ]
+  },
+  {
+   "id": "hyperone-2611",
+   "store": "hyperone",
+   "title": "عروض مجلة توفير الشتاء من هايبر وان من 20 ديسمبر حتى 31 ديسمبر 2026",
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-31",
+   "pages": [
+    "/assets/flyers/hyperone-2611/p1.webp",
+    "/assets/flyers/hyperone-2611/p2.webp",
+    "/assets/flyers/hyperone-2611/p3.webp",
+    "/assets/flyers/hyperone-2611/p4.webp",
+    "/assets/flyers/hyperone-2611/p5.webp",
+    "/assets/flyers/hyperone-2611/p6.webp",
+    "/assets/flyers/hyperone-2611/p7.webp",
+    "/assets/flyers/hyperone-2611/p8.webp",
+    "/assets/flyers/hyperone-2611/p9.webp",
+    "/assets/flyers/hyperone-2611/p10.webp",
+    "/assets/flyers/hyperone-2611/p11.webp",
+    "/assets/flyers/hyperone-2611/p12.webp",
+    "/assets/flyers/hyperone-2611/p13.webp",
+    "/assets/flyers/hyperone-2611/p14.webp",
+    "/assets/flyers/hyperone-2611/p15.webp",
+    "/assets/flyers/hyperone-2611/p16.webp",
+    "/assets/flyers/hyperone-2611/p17.webp",
+    "/assets/flyers/hyperone-2611/p18.webp",
+    "/assets/flyers/hyperone-2611/p19.webp",
+    "/assets/flyers/hyperone-2611/p20.webp",
+    "/assets/flyers/hyperone-2611/p21.webp",
+    "/assets/flyers/hyperone-2611/p22.webp",
+    "/assets/flyers/hyperone-2611/p23.webp",
+    "/assets/flyers/hyperone-2611/p24.webp",
+    "/assets/flyers/hyperone-2611/p25.webp",
+    "/assets/flyers/hyperone-2611/p26.webp",
+    "/assets/flyers/hyperone-2611/p27.webp",
+    "/assets/flyers/hyperone-2611/p28.webp",
+    "/assets/flyers/hyperone-2611/p29.webp",
+    "/assets/flyers/hyperone-2611/p30.webp",
+    "/assets/flyers/hyperone-2611/p31.webp"
    ]
   }
  ]

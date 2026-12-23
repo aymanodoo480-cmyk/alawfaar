@@ -15,6 +15,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [بنده](https://alawfaar.com/panda/)
 - [سوبيكو](https://alawfaar.com/supeco/)
 - [خير زمان](https://alawfaar.com/kheirzaman/)
+- [هايبر وان](https://alawfaar.com/hyperone/)
 - [الراية](https://alawfaar.com/rayah/)
 - [بيت الجملة](https://alawfaar.com/beitgomla/)
 - [هايبر النسر](https://alawfaar.com/hypernasr/)
