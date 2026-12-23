@@ -563,47 +563,6 @@
    ]
   },
   {
-   "id": "kazyon-2596",
-   "store": "kazyon",
-   "title": "عروض مفاجأة أسعار من كازيون من 15 ديسمبر حتى 21 ديسمبر 2026",
-   "valid_from": "2026-12-15",
-   "valid_to": "2026-12-21",
-   "pages": [
-    "/assets/flyers/kazyon-2596/p1.webp",
-    "/assets/flyers/kazyon-2596/p2.webp",
-    "/assets/flyers/kazyon-2596/p3.webp",
-    "/assets/flyers/kazyon-2596/p4.webp",
-    "/assets/flyers/kazyon-2596/p5.webp",
-    "/assets/flyers/kazyon-2596/p6.webp",
-    "/assets/flyers/kazyon-2596/p7.webp",
-    "/assets/flyers/kazyon-2596/p8.webp",
-    "/assets/flyers/kazyon-2596/p9.webp",
-    "/assets/flyers/kazyon-2596/p10.webp",
-    "/assets/flyers/kazyon-2596/p11.webp",
-    "/assets/flyers/kazyon-2596/p12.webp",
-    "/assets/flyers/kazyon-2596/p13.webp",
-    "/assets/flyers/kazyon-2596/p14.webp",
-    "/assets/flyers/kazyon-2596/p15.webp",
-    "/assets/flyers/kazyon-2596/p16.webp",
-    "/assets/flyers/kazyon-2596/p17.webp",
-    "/assets/flyers/kazyon-2596/p18.webp",
-    "/assets/flyers/kazyon-2596/p19.webp",
-    "/assets/flyers/kazyon-2596/p20.webp",
-    "/assets/flyers/kazyon-2596/p21.webp",
-    "/assets/flyers/kazyon-2596/p22.webp",
-    "/assets/flyers/kazyon-2596/p23.webp",
-    "/assets/flyers/kazyon-2596/p24.webp",
-    "/assets/flyers/kazyon-2596/p25.webp",
-    "/assets/flyers/kazyon-2596/p26.webp",
-    "/assets/flyers/kazyon-2596/p27.webp",
-    "/assets/flyers/kazyon-2596/p28.webp",
-    "/assets/flyers/kazyon-2596/p29.webp",
-    "/assets/flyers/kazyon-2596/p30.webp",
-    "/assets/flyers/kazyon-2596/p31.webp",
-    "/assets/flyers/kazyon-2596/p32.webp"
-   ]
-  },
-  {
    "id": "zahran-2478",
    "store": "zahran",
    "title": "عروض بيج سيفينج من زهران ماركت من ٣ ديسمبر حتى ٢٠ ديسمبر ٢٠٢٦",
@@ -1289,18 +1248,6 @@
    ]
   },
   {
-   "id": "kazyon-2609",
-   "store": "kazyon",
-   "title": "عروض اليوم الواحد من كازيون يوم 21 ديسمبر 2026",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-21",
-   "pages": [
-    "/assets/flyers/kazyon-2609/p1.webp",
-    "/assets/flyers/kazyon-2609/p2.webp",
-    "/assets/flyers/kazyon-2609/p3.webp"
-   ]
-  },
-  {
    "id": "othaim-2608",
    "store": "othaim",
    "title": "عروض اليوم الواحد من العثيم يوم 21 ديسمبر 2026",
@@ -1543,6 +1490,43 @@
     "/assets/flyers/bim-2639/p1.webp",
     "/assets/flyers/bim-2639/p2.webp",
     "/assets/flyers/bim-2639/p3.webp"
+   ]
+  },
+  {
+   "id": "kazyon-2636",
+   "store": "kazyon",
+   "title": "عروض مفاجأة أسعار من كازيون من ٢٢ ديسمبر حتى ٢٨ ديسمبر ٢٠٢٦",
+   "valid_from": "2026-12-22",
+   "valid_to": "2026-12-28",
+   "pages": [
+    "/assets/flyers/kazyon-2636/p1.webp",
+    "/assets/flyers/kazyon-2636/p2.webp",
+    "/assets/flyers/kazyon-2636/p3.webp",
+    "/assets/flyers/kazyon-2636/p4.webp",
+    "/assets/flyers/kazyon-2636/p5.webp",
+    "/assets/flyers/kazyon-2636/p6.webp",
+    "/assets/flyers/kazyon-2636/p7.webp",
+    "/assets/flyers/kazyon-2636/p8.webp",
+    "/assets/flyers/kazyon-2636/p9.webp",
+    "/assets/flyers/kazyon-2636/p10.webp",
+    "/assets/flyers/kazyon-2636/p11.webp",
+    "/assets/flyers/kazyon-2636/p12.webp",
+    "/assets/flyers/kazyon-2636/p13.webp",
+    "/assets/flyers/kazyon-2636/p14.webp",
+    "/assets/flyers/kazyon-2636/p15.webp",
+    "/assets/flyers/kazyon-2636/p16.webp",
+    "/assets/flyers/kazyon-2636/p17.webp",
+    "/assets/flyers/kazyon-2636/p18.webp",
+    "/assets/flyers/kazyon-2636/p19.webp",
+    "/assets/flyers/kazyon-2636/p20.webp",
+    "/assets/flyers/kazyon-2636/p21.webp",
+    "/assets/flyers/kazyon-2636/p22.webp",
+    "/assets/flyers/kazyon-2636/p23.webp",
+    "/assets/flyers/kazyon-2636/p24.webp",
+    "/assets/flyers/kazyon-2636/p25.webp",
+    "/assets/flyers/kazyon-2636/p26.webp",
+    "/assets/flyers/kazyon-2636/p27.webp",
+    "/assets/flyers/kazyon-2636/p28.webp"
    ]
   }
  ]
