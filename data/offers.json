@@ -113327,6 +113327,48 @@
    "valid_to": "2026-12-20",
    "flyer_id": "zahran-2478",
    "page": 19
+  },
+  {
+   "id": "be2605-243",
+   "store": "beitgomla",
+   "name_ar": "كوين اكياس طعام ٦٠ ق * ٢٠ * ٣٢",
+   "brand": "كوين",
+   "category": "grocery",
+   "price": 41.95,
+   "old_price": 49.0,
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "flyer_id": "beitgomla-2605",
+   "page": 58,
+   "discount_pct": 14
+  },
+  {
+   "id": "be2605-244",
+   "store": "beitgomla",
+   "name_ar": "كوين استرتش تغليف ٢٠ م * ٣٠ سم",
+   "brand": "كوين",
+   "category": "cleaning",
+   "price": 79.95,
+   "old_price": 94.0,
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "flyer_id": "beitgomla-2605",
+   "page": 60,
+   "discount_pct": 15
+  },
+  {
+   "id": "be2605-245",
+   "store": "beitgomla",
+   "name_ar": "وايت فليكسى ميديم ٥٠٠ منديل * ٣ ق",
+   "brand": "وايت",
+   "category": "cleaning",
+   "price": 79.95,
+   "old_price": 107.0,
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "flyer_id": "beitgomla-2605",
+   "page": 63,
+   "discount_pct": 25
   }
  ]
 }
