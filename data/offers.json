@@ -106635,6 +106635,48 @@
    "valid_to": "2026-12-20",
    "flyer_id": "zahran-2478",
    "page": 19
+  },
+  {
+   "id": "kh447053-199",
+   "name_ar": "مافن شيكولاتة خير زمان ١ قطعة",
+   "price": 14.99,
+   "old_price": 17.5,
+   "discount_pct": 14,
+   "store": "kheirzaman",
+   "brand": "خير زمان",
+   "category": "grocery",
+   "valid_from": "2026-12-16",
+   "valid_to": "2026-12-31",
+   "flyer_id": "kheirzaman-447053",
+   "page": 5
+  },
+  {
+   "id": "kh447053-200",
+   "name_ar": "خبز برجر لارج خير زمان ٤ قطع",
+   "price": 13.5,
+   "old_price": 16.9,
+   "discount_pct": 20,
+   "store": "kheirzaman",
+   "brand": "خير زمان",
+   "category": "grocery",
+   "valid_from": "2026-12-16",
+   "valid_to": "2026-12-31",
+   "flyer_id": "kheirzaman-447053",
+   "page": 5
+  },
+  {
+   "id": "kh447053-201",
+   "name_ar": "خبز فينا خير زمان ٥ قطع",
+   "price": 14.99,
+   "old_price": 18.9,
+   "discount_pct": 21,
+   "store": "kheirzaman",
+   "brand": "خير زمان",
+   "category": "grocery",
+   "valid_from": "2026-12-16",
+   "valid_to": "2026-12-31",
+   "flyer_id": "kheirzaman-447053",
+   "page": 5
   }
  ]
 }
