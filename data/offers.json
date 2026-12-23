@@ -27637,7 +27637,7 @@
   {
    "id": "bi2610-10",
    "store": "bim",
-   "name_ar": "دومتي جبنة بلس انواع ١ كجم",
+   "name_ar": "دومتي بلس جبنة ابيض انواع ١ كجم",
    "brand": "دومتي",
    "category": "dairy",
    "price": 109.95,
@@ -27903,7 +27903,7 @@
   {
    "id": "bi2610-29",
    "store": "bim",
-   "name_ar": "مولفيكس حفاضات اطفال جينيور ٥٦ قطعة",
+   "name_ar": "مولفيكس بريميوم حفاضات اطفال جينيور ٥٦ قطعة",
    "brand": "مولفيكس",
    "category": "grocery",
    "price": 414.95,
@@ -27917,7 +27917,7 @@
   {
    "id": "bi2610-30",
    "store": "bim",
-   "name_ar": "مولفيكس حفاضات اطفال اكس لارج ماكس ٤٤ قطعة",
+   "name_ar": "مولفيكس بريميوم حفاضات اطفال اكس لارج ماكس ٤٤ قطعة",
    "brand": "مولفيكس",
    "category": "grocery",
    "price": 399.95,
@@ -113383,6 +113383,34 @@
    "valid_to": "2026-12-26",
    "flyer_id": "rayah-2604",
    "page": 10
+  },
+  {
+   "id": "bi2610-39",
+   "store": "bim",
+   "name_ar": "دانيت كريم كراميل ٧٠ جم",
+   "brand": "دانيت",
+   "category": "dairy",
+   "price": 11.5,
+   "old_price": 12.5,
+   "discount_pct": 8,
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27",
+   "flyer_id": "bim-2610",
+   "page": 3
+  },
+  {
+   "id": "bi2610-40",
+   "store": "bim",
+   "name_ar": "دانجو حليب محلى ١٩٠ مل",
+   "brand": "دانجو",
+   "category": "dairy",
+   "price": 12.5,
+   "old_price": 13.5,
+   "discount_pct": 7,
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27",
+   "flyer_id": "bim-2610",
+   "page": 3
   }
  ]
 }
