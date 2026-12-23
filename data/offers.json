@@ -113369,6 +113369,20 @@
    "flyer_id": "beitgomla-2605",
    "page": 63,
    "discount_pct": 25
+  },
+  {
+   "id": "ra2604-9",
+   "store": "rayah",
+   "name_ar": "ماستر وان كوب كرتون ٩ اونز × ٥٠ قطعة",
+   "brand": "ماستر وان",
+   "category": "grocery",
+   "price": 34.95,
+   "old_price": 63.0,
+   "discount_pct": 45,
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-26",
+   "flyer_id": "rayah-2604",
+   "page": 10
   }
  ]
 }
