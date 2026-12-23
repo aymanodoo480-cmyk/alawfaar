@@ -12,6 +12,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [كازيون](https://alawfaar.com/kazyon/)
 - [كارفور](https://alawfaar.com/carrefour/)
 - [بيم](https://alawfaar.com/bim/)
+- [العثيم](https://alawfaar.com/othaim/)
 - [بنده](https://alawfaar.com/panda/)
 - [سوبيكو](https://alawfaar.com/supeco/)
 - [خير زمان](https://alawfaar.com/kheirzaman/)

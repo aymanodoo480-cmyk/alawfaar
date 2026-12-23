@@ -1228,21 +1228,6 @@
    ]
   },
   {
-   "id": "othaim-2608",
-   "store": "othaim",
-   "title": "عروض اليوم الواحد من العثيم يوم 21 ديسمبر 2026",
-   "valid_from": "2026-12-21",
-   "valid_to": "2026-12-21",
-   "pages": [
-    "/assets/flyers/othaim-2608/p1.webp",
-    "/assets/flyers/othaim-2608/p2.webp",
-    "/assets/flyers/othaim-2608/p3.webp",
-    "/assets/flyers/othaim-2608/p4.webp",
-    "/assets/flyers/othaim-2608/p5.webp",
-    "/assets/flyers/othaim-2608/p6.webp"
-   ]
-  },
-  {
    "id": "alfarjani-2612",
    "store": "alfarjani",
    "title": "عروض الشتاء على المكرونة والدقيق من الفرجاني من 10 ديسمبر حتى 21 ديسمبر 2026",
@@ -1547,6 +1532,52 @@
     "/assets/flyers/hyperone-2611/p29.webp",
     "/assets/flyers/hyperone-2611/p30.webp",
     "/assets/flyers/hyperone-2611/p31.webp"
+   ]
+  },
+  {
+   "id": "othaim-2633",
+   "store": "othaim",
+   "title": "عروض كرتونة رمضان من العثيم من ٢١ ديسمبر ٢٠٢٦ حتى ٢ يناير ٢٠٢٧",
+   "valid_from": "2026-12-21",
+   "valid_to": "2027-01-02",
+   "pages": [
+    "/assets/flyers/othaim-2633/p1.webp",
+    "/assets/flyers/othaim-2633/p2.webp",
+    "/assets/flyers/othaim-2633/p3.webp",
+    "/assets/flyers/othaim-2633/p4.webp",
+    "/assets/flyers/othaim-2633/p5.webp",
+    "/assets/flyers/othaim-2633/p6.webp",
+    "/assets/flyers/othaim-2633/p7.webp",
+    "/assets/flyers/othaim-2633/p8.webp",
+    "/assets/flyers/othaim-2633/p9.webp",
+    "/assets/flyers/othaim-2633/p10.webp",
+    "/assets/flyers/othaim-2633/p11.webp",
+    "/assets/flyers/othaim-2633/p12.webp",
+    "/assets/flyers/othaim-2633/p13.webp",
+    "/assets/flyers/othaim-2633/p14.webp",
+    "/assets/flyers/othaim-2633/p15.webp",
+    "/assets/flyers/othaim-2633/p16.webp",
+    "/assets/flyers/othaim-2633/p17.webp",
+    "/assets/flyers/othaim-2633/p18.webp",
+    "/assets/flyers/othaim-2633/p19.webp",
+    "/assets/flyers/othaim-2633/p20.webp",
+    "/assets/flyers/othaim-2633/p21.webp",
+    "/assets/flyers/othaim-2633/p22.webp",
+    "/assets/flyers/othaim-2633/p23.webp",
+    "/assets/flyers/othaim-2633/p24.webp",
+    "/assets/flyers/othaim-2633/p25.webp",
+    "/assets/flyers/othaim-2633/p26.webp",
+    "/assets/flyers/othaim-2633/p27.webp",
+    "/assets/flyers/othaim-2633/p28.webp",
+    "/assets/flyers/othaim-2633/p29.webp",
+    "/assets/flyers/othaim-2633/p30.webp",
+    "/assets/flyers/othaim-2633/p31.webp",
+    "/assets/flyers/othaim-2633/p32.webp",
+    "/assets/flyers/othaim-2633/p33.webp",
+    "/assets/flyers/othaim-2633/p34.webp",
+    "/assets/flyers/othaim-2633/p35.webp",
+    "/assets/flyers/othaim-2633/p36.webp",
+    "/assets/flyers/othaim-2633/p37.webp"
    ]
   }
  ]
