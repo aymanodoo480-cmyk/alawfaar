@@ -415,6 +415,20 @@ def share_row(site, url, text):
             % (wa, url, site.channel or "/"))
 
 
+def discount_of(o):
+    """The discount badge is COMPUTED from the two prices, never read from the stored
+    discount_pct field: an audit that corrects price/old_price leaves that field behind,
+    and a stale badge is a false saving claim on the page (owner 2026-12-24)."""
+    try:
+        price = float(o["price"])
+        old = float(o.get("old_price") or 0)
+    except (KeyError, TypeError, ValueError):
+        return 0
+    if old <= price:
+        return 0
+    return int(round((old - price) / old * 100))
+
+
 def offer_card(site, o, link=None, img_link=None, show_store=True):
     crop = site.crops.get(str(o["id"])) or site.images.get(str(o["id"]))
     img = crop or site.offer_img(o)
@@ -422,6 +436,7 @@ def offer_card(site, o, link=None, img_link=None, show_store=True):
         img, crop = None, None
     dims = site.dims.get(str(o["id"])) if crop else None
     disc = float(o.get("old_price") or 0) > float(o["price"])
+    dpct = discount_of(o)
     ph = ""
     if img:
         inner = ('<img loading="lazy" decoding="async"%s src="%s" alt="%s - %s">'
@@ -439,8 +454,8 @@ def offer_card(site, o, link=None, img_link=None, show_store=True):
     if link:
         name = '<a href="%s">%s</a>' % (esc(link), name)
     parts = ['<div class="card hasimg">', ph]
-    if disc and o.get("discount_pct"):
-        parts.append('<span class="badge">-%d%%</span>' % int(o["discount_pct"]))
+    if disc and dpct > 0:
+        parts.append('<span class="badge">-%d%%</span>' % dpct)
     parts.append('<h3>%s</h3>' % name)
     pr = '%s ج' % ("%.2f" % float(o["price"]))
     if disc:
@@ -468,7 +483,7 @@ def build_flyer_page(site, f):
     url = site.flyer_url(f)
     live = site.live(f)
     offers = sorted(site.offers_by_flyer.get(f["id"], []),
-                    key=lambda o: (-(float(o.get("discount_pct") or 0)), float(o["price"])))
+                    key=lambda o: (-discount_of(o), float(o["price"])))
     pages = [p for p in (f.get("pages") or []) if site.asset_exists(p)]
     dates = "من %s إلى %s" % (fmt_date(f["valid_from"]), fmt_date(f["valid_to"]))
     title = "مجلة عروض %s %s | %d عرض وصفحات المجلة كاملة" % (sname, dates, len(offers))
