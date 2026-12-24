@@ -1488,6 +1488,18 @@
     "/assets/flyers/alfarjani-2640/p56.webp",
     "/assets/flyers/alfarjani-2640/p57.webp"
    ]
+  },
+  {
+   "id": "kazyon-2666",
+   "store": "kazyon",
+   "title": "عرض اليوم الواحد من كازيون ماركت يوم ٢٥ ديسمبر ٢٠٢٦",
+   "valid_from": "2026-12-25",
+   "valid_to": "2026-12-25",
+   "pages": [
+    "/assets/flyers/kazyon-2666/p1.webp",
+    "/assets/flyers/kazyon-2666/p2.webp",
+    "/assets/flyers/kazyon-2666/p3.webp"
+   ]
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "note": "عروض حقيقية من مجلات السوبر ماركت في مصر، تتحدث تلقائيًا مرتين يوميًا.",
  "offers": [
   {
@@ -57133,6 +57133,48 @@
    "valid_to": "2026-12-28",
    "flyer_id": "kazyon-2636",
    "page": 20
+  },
+  {
+   "id": "ka2666-1",
+   "store": "kazyon",
+   "name_ar": "كريستال زيت عباد الشمس ١ لتر",
+   "brand": "كريستال",
+   "category": "oils",
+   "price": 179.95,
+   "old_price": 194.95,
+   "discount_pct": 8,
+   "valid_from": "2026-12-25",
+   "valid_to": "2026-12-25",
+   "flyer_id": "kazyon-2666",
+   "page": 1
+  },
+  {
+   "id": "ka2666-2",
+   "store": "kazyon",
+   "name_ar": "لحم بقري مجمد مكعبات أو مفروم ٩٠٠ جم",
+   "brand": "",
+   "category": "frozen",
+   "price": 294.95,
+   "old_price": 319.95,
+   "discount_pct": 8,
+   "valid_from": "2026-12-25",
+   "valid_to": "2026-12-25",
+   "flyer_id": "kazyon-2666",
+   "page": 2
+  },
+  {
+   "id": "ka2666-3",
+   "store": "kazyon",
+   "name_ar": "مولفكس حفاضات أطفال مقاس ٤ ٨٠ ق أو جونيور مقاس ٥ ٧٠ ق",
+   "brand": "مولفكس",
+   "category": "grocery",
+   "price": 419.95,
+   "old_price": 569.95,
+   "discount_pct": 26,
+   "valid_from": "2026-12-25",
+   "valid_to": "2026-12-25",
+   "flyer_id": "kazyon-2666",
+   "page": 3
   },
   {
    "id": "kh2446-1",
