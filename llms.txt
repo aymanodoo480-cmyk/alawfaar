@@ -21,10 +21,8 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [الراية](https://alawfaar.com/rayah/)
 - [بيت الجملة](https://alawfaar.com/beitgomla/)
 - [هايبر النسر](https://alawfaar.com/hypernasr/)
-- [الدنيا بخير](https://alawfaar.com/donia/)
 - [فتح الله](https://alawfaar.com/fathalla/)
 - [باسم ماركت](https://alawfaar.com/basem/)
-- [المحلاوي](https://alawfaar.com/mahlawy/)
 
 ## Category pages
 - [عروض البقالة (أرز ومكرونة وسكر ودقيق)](https://alawfaar.com/grocery/)
