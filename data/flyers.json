@@ -977,21 +977,6 @@
    ]
   },
   {
-   "id": "rayah-447588",
-   "store": "rayah",
-   "title": "عروض الراية ماركت من 18 حتى 26 ديسمبر 2026 عروض الجملة",
-   "valid_from": "2026-12-19",
-   "valid_to": "2026-12-25",
-   "pages": [
-    "/assets/flyers/rayah-447588/p1.webp",
-    "/assets/flyers/rayah-447588/p2.webp",
-    "/assets/flyers/rayah-447588/p3.webp",
-    "/assets/flyers/rayah-447588/p4.webp",
-    "/assets/flyers/rayah-447588/p5.webp",
-    "/assets/flyers/rayah-447588/p6.webp"
-   ]
-  },
-  {
    "id": "mahlawy-2531",
    "store": "mahlawy",
    "title": "عروض الكريسماس من المحلاوي من ٨ ديسمبر حتى ٢٤ ديسمبر ٢٠٢٦",
@@ -1252,21 +1237,6 @@
    ]
   },
   {
-   "id": "rayah-2601",
-   "store": "rayah",
-   "title": "عروض الجملة بالكرتونة من الراية ماركت من 19 ديسمبر حتى 25 ديسمبر 2026",
-   "valid_from": "2026-12-19",
-   "valid_to": "2026-12-25",
-   "pages": [
-    "/assets/flyers/rayah-2601/p1.webp",
-    "/assets/flyers/rayah-2601/p2.webp",
-    "/assets/flyers/rayah-2601/p3.webp",
-    "/assets/flyers/rayah-2601/p4.webp",
-    "/assets/flyers/rayah-2601/p5.webp",
-    "/assets/flyers/rayah-2601/p6.webp"
-   ]
-  },
-  {
    "id": "kheirzaman-447053",
    "store": "kheirzaman",
    "title": "عروض خير زمان من 16 حتى 31 ديسمبر 2026 سوبر توفير",
@@ -1487,18 +1457,6 @@
     "/assets/flyers/alfarjani-2640/p55.webp",
     "/assets/flyers/alfarjani-2640/p56.webp",
     "/assets/flyers/alfarjani-2640/p57.webp"
-   ]
-  },
-  {
-   "id": "kazyon-2666",
-   "store": "kazyon",
-   "title": "عرض اليوم الواحد من كازيون ماركت يوم ٢٥ ديسمبر ٢٠٢٦",
-   "valid_from": "2026-12-25",
-   "valid_to": "2026-12-25",
-   "pages": [
-    "/assets/flyers/kazyon-2666/p1.webp",
-    "/assets/flyers/kazyon-2666/p2.webp",
-    "/assets/flyers/kazyon-2666/p3.webp"
    ]
   }
  ]
