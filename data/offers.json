@@ -40774,7 +40774,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 6
+   "page": 6,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-2",
@@ -40872,7 +40874,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 6
+   "page": 6,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-9",
@@ -40902,7 +40906,9 @@
    "flyer_id": "fathalla-447005",
    "page": 7,
    "hidden": true,
-   "hidden_reason": "duplicate: printed p7 has one tile for لانشون بقري سادة-زيتون-بهار ١ ك at 320"
+   "hidden_reason": "duplicate: printed p7 has one tile for لانشون بقري سادة-زيتون-بهار ١ ك at 320",
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-11",
@@ -40916,7 +40922,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 7
+   "page": 7,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-12",
@@ -40930,7 +40938,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 7
+   "page": 7,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-13",
@@ -40944,7 +40954,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 7
+   "page": 7,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-14",
@@ -40958,7 +40970,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 7
+   "page": 7,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-15",
@@ -40972,7 +40986,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 7
+   "page": 7,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-16",
@@ -40986,7 +41002,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 7
+   "page": 7,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-17",
@@ -41000,7 +41018,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 7
+   "page": 7,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-18",
@@ -41014,7 +41034,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 7
+   "page": 7,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-19",
@@ -41154,7 +41176,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 9
+   "page": 9,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-29",
@@ -41168,7 +41192,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 9
+   "page": 9,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-30",
@@ -41196,7 +41222,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 9
+   "page": 9,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-32",
@@ -41238,7 +41266,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 10
+   "page": 10,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-35",
@@ -41252,7 +41282,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 10
+   "page": 10,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-36",
@@ -41266,7 +41298,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 10
+   "page": 10,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-37",
@@ -41280,7 +41314,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 10
+   "page": 10,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-38",
@@ -41294,7 +41330,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 10
+   "page": 10,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-39",
@@ -41462,7 +41500,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 13
+   "page": 13,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-51",
@@ -41476,7 +41516,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 13
+   "page": 13,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-52",
@@ -41490,7 +41532,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 13
+   "page": 13,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-53",
@@ -41504,7 +41548,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 13
+   "page": 13,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-54",
@@ -41518,7 +41564,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 13
+   "page": 13,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-55",
@@ -41532,7 +41580,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 13
+   "page": 13,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-56",
@@ -41560,7 +41610,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 13
+   "page": 13,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-58",
@@ -41574,7 +41626,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 13
+   "page": 13,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-59",
@@ -41588,7 +41642,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 13
+   "page": 13,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-60",
@@ -41602,7 +41658,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 15
+   "page": 15,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-61",
@@ -41616,7 +41674,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 15
+   "page": 15,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-62",
@@ -41630,7 +41690,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 15
+   "page": 15,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-63",
@@ -41658,7 +41720,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 15
+   "page": 15,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-65",
@@ -41672,7 +41736,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 15
+   "page": 15,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-66",
@@ -41686,7 +41752,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 15
+   "page": 15,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-67",
@@ -41700,7 +41768,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 15
+   "page": 15,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-68",
@@ -41714,7 +41784,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 16
+   "page": 16,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-69",
@@ -41728,7 +41800,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 16
+   "page": 16,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-70",
@@ -41742,7 +41816,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 16
+   "page": 16,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-71",
@@ -41756,7 +41832,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 16
+   "page": 16,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-72",
@@ -41770,7 +41848,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 16
+   "page": 16,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-73",
@@ -41784,7 +41864,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 16
+   "page": 16,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-74",
@@ -41798,7 +41880,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 16
+   "page": 16,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-75",
@@ -41812,7 +41896,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 16
+   "page": 16,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-76",
@@ -41826,7 +41912,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 16
+   "page": 16,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-77",
@@ -41840,7 +41928,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 16
+   "page": 16,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-78",
@@ -41854,7 +41944,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 16
+   "page": 16,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-79",
@@ -41868,7 +41960,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 16
+   "page": 16,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-80",
@@ -41882,7 +41976,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 17
+   "page": 17,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-81",
@@ -41896,7 +41992,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 17
+   "page": 17,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-82",
@@ -41910,7 +42008,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 17
+   "page": 17,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-83",
@@ -41924,7 +42024,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 17
+   "page": 17,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-84",
@@ -41938,7 +42040,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 17
+   "page": 17,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-85",
@@ -41952,7 +42056,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 17
+   "page": 17,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-86",
@@ -41966,7 +42072,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 17
+   "page": 17,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-87",
@@ -41980,7 +42088,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 17
+   "page": 17,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-88",
@@ -41994,7 +42104,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 17
+   "page": 17,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-89",
@@ -42008,7 +42120,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 17
+   "page": 17,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-90",
@@ -42022,7 +42136,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 17
+   "page": 17,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-91",
@@ -42036,7 +42152,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 17
+   "page": 17,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-92",
@@ -42134,7 +42252,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 19
+   "page": 19,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-99",
@@ -42148,7 +42268,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 19
+   "page": 19,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-100",
@@ -42176,7 +42298,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 19
+   "page": 19,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-102",
@@ -42190,7 +42314,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 19
+   "page": 19,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-103",
@@ -42204,7 +42330,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 19
+   "page": 19,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-104",
@@ -42218,7 +42346,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 19
+   "page": 19,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-105",
@@ -42232,7 +42362,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 19
+   "page": 19,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-106",
@@ -42344,7 +42476,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 20
+   "page": 20,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-114",
@@ -42358,7 +42492,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 20
+   "page": 20,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-115",
@@ -42526,7 +42662,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 23
+   "page": 23,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-127",
@@ -42540,7 +42678,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 23
+   "page": 23,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-128",
@@ -42554,7 +42694,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 23
+   "page": 23,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-129",
@@ -42582,7 +42724,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 24
+   "page": 24,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-131",
@@ -42596,7 +42740,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 24
+   "page": 24,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-132",
@@ -42610,7 +42756,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 24
+   "page": 24,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-133",
@@ -42624,7 +42772,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 24
+   "page": 24,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-134",
@@ -42638,7 +42788,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 24
+   "page": 24,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-135",
@@ -42652,7 +42804,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 24
+   "page": 24,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-136",
@@ -42680,7 +42834,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 24
+   "page": 24,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-138",
@@ -42694,7 +42850,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 24
+   "page": 24,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-139",
@@ -42792,7 +42950,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 26
+   "page": 26,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-146",
@@ -42806,7 +42966,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 26
+   "page": 26,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-147",
@@ -42881,7 +43043,7 @@
   {
    "id": "fa447005-152",
    "store": "fathalla",
-   "name_ar": "تايجر",
+   "name_ar": "تايجر اكسلانس كاتيل أنواع ٨٠ جم",
    "brand": "تايجر",
    "category": "grocery",
    "price": 17,
@@ -42890,12 +43052,14 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 28
+   "page": 28,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-153",
    "store": "fathalla",
-   "name_ar": "جاجوار",
+   "name_ar": "جاجوار سناكس أنواع",
    "brand": "جاجوار",
    "category": "grocery",
    "price": 8.5,
@@ -42904,12 +43068,14 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 28
+   "page": 28,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-154",
    "store": "fathalla",
-   "name_ar": "بريدو",
+   "name_ar": "بريدو تورنيلا ٢٥٠ جم أنواع",
    "brand": "بريدو",
    "category": "grocery",
    "price": 40,
@@ -42918,12 +43084,14 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 28
+   "page": 28,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-155",
    "store": "fathalla",
-   "name_ar": "ريتش بيك",
+   "name_ar": "ريتش بيك توست فوكاشيا أو صغير",
    "brand": "ريتش بيك",
    "category": "grocery",
    "price": 35,
@@ -42932,12 +43100,14 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 28
+   "page": 28,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-156",
    "store": "fathalla",
-   "name_ar": "توفيكس",
+   "name_ar": "توفيكس توفي محشو ٨٠ جم إكليز أو بطعم الفاكهة",
    "brand": "توفيكس",
    "category": "grocery",
    "price": 30,
@@ -42946,12 +43116,14 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 28
+   "page": 28,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-157",
    "store": "fathalla",
-   "name_ar": "سولا",
+   "name_ar": "سولا بونيوني ٥٠ جم قهوة أو زبدة أو اكليل أو طوفي",
    "brand": "سولا",
    "category": "grocery",
    "price": 49,
@@ -42960,12 +43132,14 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 28
+   "page": 28,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-158",
    "store": "fathalla",
-   "name_ar": "برينجلز",
+   "name_ar": "برينجلز شيبسي ١٦٥ جم ملح أو كريمة وبصل أو باربيكيو",
    "brand": "برينجلز",
    "category": "grocery",
    "price": 135,
@@ -42974,12 +43148,14 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 28
+   "page": 28,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-159",
    "store": "fathalla",
-   "name_ar": "بوبو",
+   "name_ar": "بوبو بافس سناكس ٦٠ جم أنواع",
    "brand": "بوبو",
    "category": "grocery",
    "price": 9.75,
@@ -42988,12 +43164,14 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 28
+   "page": 28,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-160",
    "store": "fathalla",
-   "name_ar": "بالانس",
+   "name_ar": "بالانس بروتين ٧٨ جم بانفس أو كرانش",
    "brand": "بالانس",
    "category": "grocery",
    "price": 13.5,
@@ -43002,12 +43180,14 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 28
+   "page": 28,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-161",
    "store": "fathalla",
-   "name_ar": "جود هابيتس",
+   "name_ar": "جود هابيتس بسكويت شوفان ٤ أنواع",
    "brand": "جود هابيتس",
    "category": "grocery",
    "price": 50,
@@ -43016,13 +43196,15 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 29
+   "page": 29,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-162",
    "store": "fathalla",
-   "name_ar": "ماري",
-   "brand": "ماري",
+   "name_ar": "بيكيز بسكويت ماري ١٠٠ جم",
+   "brand": "بيكيز",
    "category": "grocery",
    "price": 50,
    "old_price": 60,
@@ -43030,13 +43212,15 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 29
+   "page": 29,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-163",
    "store": "fathalla",
-   "name_ar": "هالي",
-   "brand": "هالي",
+   "name_ar": "مكفيتيز هالي بالمارشميلو ٣ قطع",
+   "brand": "مكفيتيز",
    "category": "grocery",
    "price": 94.5,
    "old_price": 118,
@@ -43044,7 +43228,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 29
+   "page": 29,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-164",
@@ -43063,7 +43249,7 @@
   {
    "id": "fa447005-165",
    "store": "fathalla",
-   "name_ar": "مكفيتيز بسكويت جوي ٤٨ أنواع",
+   "name_ar": "مكفيتيز بسكويت جوي ٤ أنواع",
    "brand": "مكفيتيز",
    "category": "grocery",
    "price": 47.5,
@@ -43072,12 +43258,14 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 29
+   "page": 29,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-166",
    "store": "fathalla",
-   "name_ar": "بلازو",
+   "name_ar": "بلازو جولد بسكويت ويفر أنواع",
    "brand": "بلازو",
    "category": "grocery",
    "price": 50,
@@ -43086,12 +43274,14 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 29
+   "page": 29,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-167",
    "store": "fathalla",
-   "name_ar": "ايليت",
+   "name_ar": "ايليت بسكويت ويفر جيل ٧ قطع",
    "brand": "ايليت",
    "category": "grocery",
    "price": 79,
@@ -43100,12 +43290,14 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 29
+   "page": 29,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-168",
    "store": "fathalla",
-   "name_ar": "توداي",
+   "name_ar": "توداي كيك سوفليه ٤ أنواع",
    "brand": "توداي",
    "category": "grocery",
    "price": 70,
@@ -43114,7 +43306,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 29
+   "page": 29,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-169",
@@ -43147,7 +43341,7 @@
   {
    "id": "fa447005-171",
    "store": "fathalla",
-   "name_ar": "مانچولين ويفر",
+   "name_ar": "مانچولين ويفر ٣٣ جم",
    "brand": "مانچولين",
    "category": "grocery",
    "price": 95,
@@ -43156,12 +43350,14 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 32
+   "page": 32,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-172",
    "store": "fathalla",
-   "name_ar": "مانچولين بسكويت",
+   "name_ar": "مانچولين بسكويت مغطى بالكراميل والشوكولاتة ٤٥ جم",
    "brand": "مانچولين",
    "category": "grocery",
    "price": 130,
@@ -43170,12 +43366,14 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 32
+   "page": 32,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-173",
    "store": "fathalla",
-   "name_ar": "كادبوري شوكولاتة ميني",
+   "name_ar": "كادبوري شوكولاتة أكياس ميني ١٤٥ جم / ١٥٦ جم",
    "brand": "كادبوري",
    "category": "grocery",
    "price": 150,
@@ -43184,7 +43382,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 32
+   "page": 32,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-174",
@@ -43203,7 +43403,7 @@
   {
    "id": "fa447005-175",
    "store": "fathalla",
-   "name_ar": "كادبوري ويفر رول",
+   "name_ar": "كادبوري بسكويت ويفر رول بالكريمة ٢٢ جم",
    "brand": "كادبوري",
    "category": "grocery",
    "price": 95,
@@ -43212,7 +43412,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 32
+   "page": 32,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-176",
@@ -43245,7 +43447,7 @@
   {
    "id": "fa447005-178",
    "store": "fathalla",
-   "name_ar": "كادبوري فينجرز",
+   "name_ar": "كادبوري فينجرز بسكويت ١٢٤ جم كراميل وشوكولاتة",
    "brand": "كادبوري",
    "category": "grocery",
    "price": 80,
@@ -43254,7 +43456,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 32
+   "page": 32,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-179",
@@ -43660,7 +43864,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 37
+   "page": 37,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-208",
@@ -43702,7 +43908,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 37
+   "page": 37,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-211",
@@ -43819,7 +44027,7 @@
   {
    "id": "fa447005-219",
    "store": "fathalla",
-   "name_ar": "اريل باور جيل ٢ كجم",
+   "name_ar": "اريل باور جيل ٣ كجم",
    "brand": "اريل",
    "category": "cleaning",
    "price": 295,
@@ -43828,12 +44036,14 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 39
+   "page": 39,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-220",
    "store": "fathalla",
-   "name_ar": "تايد جيل ٢.٥ كجم",
+   "name_ar": "تايد جيل ٣ كجم",
    "brand": "تايد",
    "category": "cleaning",
    "price": 213,
@@ -43842,7 +44052,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 39
+   "page": 39,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-221",
@@ -44444,7 +44656,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 46
+   "page": 46,
+   "hidden": true,
+   "hidden_reason": "duplicate of fa447005-282 (دكلين سائل غسيل اليدين ٤٥٠ مل 83/100) misattributed to جوي; p46 printed Joy 450ml = 60/80 only"
   },
   {
    "id": "fa447005-264",
@@ -44458,7 +44672,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 46
+   "page": 46,
+   "hidden": true,
+   "hidden_reason": "duplicate of fa447005-283 (دكلين سائل غسيل اليدين ٢٠٠ مل 55); p46 printed Joy 250ml = 45 only"
   },
   {
    "id": "fa447005-265",
@@ -44798,7 +45014,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 5
+   "page": 5,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-289",
@@ -44882,7 +45100,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 5
+   "page": 5,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-295",
@@ -44896,7 +45116,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 5
+   "page": 5,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-296",
@@ -45050,7 +45272,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 22
+   "page": 22,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-307",
@@ -45092,7 +45316,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 22
+   "page": 22,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-310",
@@ -45106,7 +45332,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 22
+   "page": 22,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-311",
@@ -45120,7 +45348,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 22
+   "page": 22,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-312",
@@ -45134,7 +45364,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 16
+   "page": 16,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-313",
@@ -45559,7 +45791,7 @@
   {
    "id": "fa447005-343",
    "store": "fathalla",
-   "name_ar": "فاميليا ورق تواليت ١+٠ مجانا",
+   "name_ar": "فاميليا ورق تواليت ١+٥ مجانا",
    "brand": "فاميليا",
    "category": "cleaning",
    "price": 65.0,
@@ -45568,7 +45800,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 56
+   "page": 56,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-344",
@@ -45587,7 +45821,7 @@
   {
    "id": "fa447005-345",
    "store": "fathalla",
-   "name_ar": "فاميليا بلس فوط مطبخ ٤+٣ مجانا",
+   "name_ar": "فاميليا بلس فوط مطبخ ٩+٣ مجانا",
    "brand": "فاميليا",
    "category": "cleaning",
    "price": 140.0,
@@ -45596,7 +45830,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 56
+   "page": 56,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-346",
@@ -45741,7 +45977,7 @@
   {
    "id": "fa447005-356",
    "store": "fathalla",
-   "name_ar": "فاميليا مناديل وجه ٥×٥٠",
+   "name_ar": "فاميليا مناديل وجه ٣×٥٠",
    "brand": "فاميليا",
    "category": "cleaning",
    "price": 165.0,
@@ -45750,7 +45986,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 56
+   "page": 56,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-357",
@@ -45792,7 +46030,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 9
+   "page": 9,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-360",
@@ -45820,7 +46060,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 18
+   "page": 18,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-362",
@@ -46002,7 +46244,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 4
+   "page": 4,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-375",
@@ -46086,7 +46330,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 4
+   "page": 4,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-381",
@@ -46161,7 +46407,7 @@
   {
    "id": "fa447005-386",
    "store": "fathalla",
-   "name_ar": "تريزيم شامبو + بلسم ٤٠٠ مل",
+   "name_ar": "تريزيم شامبو + بلسم ٣٠٠ مل",
    "brand": "تريزيم",
    "category": "cleaning",
    "price": 252.0,
@@ -46170,12 +46416,14 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 36
+   "page": 36,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-387",
    "store": "fathalla",
-   "name_ar": "جليس شامبو + بلسم ٤٠٠ مل",
+   "name_ar": "جليس شامبو + بلسم ٣٠٠ مل",
    "brand": "جليس",
    "category": "cleaning",
    "price": 230.0,
@@ -46184,7 +46432,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 36
+   "page": 36,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-388",
@@ -46203,7 +46453,7 @@
   {
    "id": "fa447005-389",
    "store": "fathalla",
-   "name_ar": "فاتيكا شامبو ٤٠٠ مل",
+   "name_ar": "فاتيكا شامبو ٣٠٠ مل",
    "brand": "فاتيكا",
    "category": "cleaning",
    "price": 65.0,
@@ -46212,7 +46462,9 @@
    "valid_from": "2026-12-15",
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
-   "page": 36
+   "page": 36,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fa447005-390",
@@ -46507,6 +46759,36 @@
    "valid_to": "2026-12-31",
    "flyer_id": "fathalla-447005",
    "page": 55
+  },
+  {
+   "id": "fa447005-411",
+   "store": "fathalla",
+   "name_ar": "ريشولي بادي سبلاش ٢٦٠ مل أنواع",
+   "brand": "ريفولي",
+   "category": "cleaning",
+   "price": 180,
+   "valid_from": "2026-12-15",
+   "valid_to": "2026-12-31",
+   "flyer_id": "fathalla-447005",
+   "page": 40,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
+  },
+  {
+   "id": "fa447005-412",
+   "store": "fathalla",
+   "name_ar": "ريشولي صابون سائل للاستحمام ٢ لتر أنواع",
+   "brand": "ريفولي",
+   "category": "cleaning",
+   "price": 168,
+   "old_price": 200,
+   "discount_pct": 16,
+   "valid_from": "2026-12-15",
+   "valid_to": "2026-12-31",
+   "flyer_id": "fathalla-447005",
+   "page": 40,
+   "name_verified": true,
+   "name_source": "2026-12-27 printed caption audit"
   },
   {
    "id": "fl447397-1",
@@ -100041,6 +100323,188 @@
    "page": 63
   },
   {
+   "id": "pa447050-636",
+   "flyer_id": "panda-447050",
+   "store": "panda",
+   "name_ar": "فايدة بييف بيكون ٢٥٠ جم",
+   "brand": "فايدة",
+   "category": "grocery",
+   "price": 187.5,
+   "old_price": 198.75,
+   "discount_pct": 6,
+   "page": 14,
+   "valid_from": "2026-12-16",
+   "valid_to": "2027-01-05"
+  },
+  {
+   "id": "pa447050-637",
+   "flyer_id": "panda-447050",
+   "store": "panda",
+   "name_ar": "فايدة لحم بقري مدخن ٢٥٠ جم",
+   "brand": "فايدة",
+   "category": "grocery",
+   "price": 107.5,
+   "old_price": 109.95,
+   "discount_pct": 2,
+   "page": 14,
+   "valid_from": "2026-12-16",
+   "valid_to": "2027-01-05"
+  },
+  {
+   "id": "pa447050-638",
+   "flyer_id": "panda-447050",
+   "store": "panda",
+   "name_ar": "فايدة صدور رومي مدخنة أو صدور دجاج مدخنة ٢٥٠ جم",
+   "brand": "فايدة",
+   "category": "grocery",
+   "price": 99.95,
+   "old_price": 109.95,
+   "discount_pct": 9,
+   "page": 14,
+   "valid_from": "2026-12-16",
+   "valid_to": "2027-01-05"
+  },
+  {
+   "id": "pa447050-639",
+   "flyer_id": "panda-447050",
+   "store": "panda",
+   "name_ar": "فايدة لانشون بقري قطع لحم أو بسطرمة ٢٥٠ جم",
+   "brand": "فايدة",
+   "category": "grocery",
+   "price": 74.95,
+   "old_price": 84.75,
+   "discount_pct": 12,
+   "page": 14,
+   "valid_from": "2026-12-16",
+   "valid_to": "2027-01-05"
+  },
+  {
+   "id": "pa447050-640",
+   "flyer_id": "panda-447050",
+   "store": "panda",
+   "name_ar": "فايدة لانشون بقري أنواع أو لانشون دجاج أنواع ٢٥٠ جم",
+   "brand": "فايدة",
+   "category": "grocery",
+   "price": 64.95,
+   "old_price": 74.75,
+   "discount_pct": 13,
+   "page": 14,
+   "valid_from": "2026-12-16",
+   "valid_to": "2027-01-05"
+  },
+  {
+   "id": "pa447050-641",
+   "flyer_id": "panda-447050",
+   "store": "panda",
+   "name_ar": "فايدة بيف برجر ١ كيلو",
+   "brand": "فايدة",
+   "category": "frozen",
+   "price": 219.95,
+   "old_price": 289.95,
+   "discount_pct": 24,
+   "page": 14,
+   "valid_from": "2026-12-16",
+   "valid_to": "2027-01-05"
+  },
+  {
+   "id": "pa447050-642",
+   "flyer_id": "panda-447050",
+   "store": "panda",
+   "name_ar": "فايدة روست بيف متبل عرق تريبيانكو",
+   "brand": "فايدة",
+   "category": "grocery",
+   "price": 224.95,
+   "old_price": 273.95,
+   "discount_pct": 18,
+   "page": 14,
+   "valid_from": "2026-12-16",
+   "valid_to": "2027-01-05"
+  },
+  {
+   "id": "pa447050-643",
+   "flyer_id": "panda-447050",
+   "store": "panda",
+   "name_ar": "فايدة سلامي جاف",
+   "brand": "فايدة",
+   "category": "grocery",
+   "price": 99.95,
+   "old_price": 113.95,
+   "discount_pct": 12,
+   "page": 14,
+   "valid_from": "2026-12-16",
+   "valid_to": "2027-01-05"
+  },
+  {
+   "id": "pa447050-644",
+   "flyer_id": "panda-447050",
+   "store": "panda",
+   "name_ar": "فايدة كوردون بلو ٤٠٠ جم",
+   "brand": "فايدة",
+   "category": "frozen",
+   "price": 129.95,
+   "old_price": 159.95,
+   "discount_pct": 19,
+   "page": 14,
+   "valid_from": "2026-12-16",
+   "valid_to": "2027-01-05"
+  },
+  {
+   "id": "pa447050-645",
+   "flyer_id": "panda-447050",
+   "store": "panda",
+   "name_ar": "فايدة كفتة بقري ٤٠٠ جم",
+   "brand": "فايدة",
+   "category": "frozen",
+   "price": 129.95,
+   "old_price": 179.95,
+   "discount_pct": 28,
+   "page": 14,
+   "valid_from": "2026-12-16",
+   "valid_to": "2027-01-05"
+  },
+  {
+   "id": "pa447050-646",
+   "flyer_id": "panda-447050",
+   "store": "panda",
+   "name_ar": "فايدة سجق شرقي ٤٠٠ جم",
+   "brand": "فايدة",
+   "category": "frozen",
+   "price": 129.95,
+   "old_price": 169.95,
+   "discount_pct": 24,
+   "page": 14,
+   "valid_from": "2026-12-16",
+   "valid_to": "2027-01-05"
+  },
+  {
+   "id": "pa447050-647",
+   "flyer_id": "panda-447050",
+   "store": "panda",
+   "name_ar": "فايدة ممبار ارز ٤٠٠ جم",
+   "brand": "فايدة",
+   "category": "frozen",
+   "price": 109.95,
+   "old_price": 134.95,
+   "discount_pct": 19,
+   "page": 14,
+   "valid_from": "2026-12-16",
+   "valid_to": "2027-01-05"
+  },
+  {
+   "id": "pa447050-648",
+   "flyer_id": "panda-447050",
+   "store": "panda",
+   "name_ar": "فايدة ستريبس دجاج ١ كيلو بارد أو حار",
+   "brand": "فايدة",
+   "category": "frozen",
+   "price": 269.95,
+   "old_price": 379.95,
+   "discount_pct": 29,
+   "page": 14,
+   "valid_from": "2026-12-16",
+   "valid_to": "2027-01-05"
+  },
+  {
    "id": "pa447127-1",
    "store": "panda",
    "name_ar": "يوبوليس جريك زيرو ١٥٠ جم (سولتيد كاراميل أو خوخ)",
@@ -119079,188 +119543,6 @@
    "valid_to": "2026-12-20",
    "flyer_id": "zahran-2478",
    "page": 19
-  },
-  {
-   "id": "pa447050-636",
-   "flyer_id": "panda-447050",
-   "store": "panda",
-   "name_ar": "فايدة بييف بيكون ٢٥٠ جم",
-   "brand": "فايدة",
-   "category": "grocery",
-   "price": 187.5,
-   "old_price": 198.75,
-   "discount_pct": 6,
-   "page": 14,
-   "valid_from": "2026-12-16",
-   "valid_to": "2027-01-05"
-  },
-  {
-   "id": "pa447050-637",
-   "flyer_id": "panda-447050",
-   "store": "panda",
-   "name_ar": "فايدة لحم بقري مدخن ٢٥٠ جم",
-   "brand": "فايدة",
-   "category": "grocery",
-   "price": 107.5,
-   "old_price": 109.95,
-   "discount_pct": 2,
-   "page": 14,
-   "valid_from": "2026-12-16",
-   "valid_to": "2027-01-05"
-  },
-  {
-   "id": "pa447050-638",
-   "flyer_id": "panda-447050",
-   "store": "panda",
-   "name_ar": "فايدة صدور رومي مدخنة أو صدور دجاج مدخنة ٢٥٠ جم",
-   "brand": "فايدة",
-   "category": "grocery",
-   "price": 99.95,
-   "old_price": 109.95,
-   "discount_pct": 9,
-   "page": 14,
-   "valid_from": "2026-12-16",
-   "valid_to": "2027-01-05"
-  },
-  {
-   "id": "pa447050-639",
-   "flyer_id": "panda-447050",
-   "store": "panda",
-   "name_ar": "فايدة لانشون بقري قطع لحم أو بسطرمة ٢٥٠ جم",
-   "brand": "فايدة",
-   "category": "grocery",
-   "price": 74.95,
-   "old_price": 84.75,
-   "discount_pct": 12,
-   "page": 14,
-   "valid_from": "2026-12-16",
-   "valid_to": "2027-01-05"
-  },
-  {
-   "id": "pa447050-640",
-   "flyer_id": "panda-447050",
-   "store": "panda",
-   "name_ar": "فايدة لانشون بقري أنواع أو لانشون دجاج أنواع ٢٥٠ جم",
-   "brand": "فايدة",
-   "category": "grocery",
-   "price": 64.95,
-   "old_price": 74.75,
-   "discount_pct": 13,
-   "page": 14,
-   "valid_from": "2026-12-16",
-   "valid_to": "2027-01-05"
-  },
-  {
-   "id": "pa447050-641",
-   "flyer_id": "panda-447050",
-   "store": "panda",
-   "name_ar": "فايدة بيف برجر ١ كيلو",
-   "brand": "فايدة",
-   "category": "frozen",
-   "price": 219.95,
-   "old_price": 289.95,
-   "discount_pct": 24,
-   "page": 14,
-   "valid_from": "2026-12-16",
-   "valid_to": "2027-01-05"
-  },
-  {
-   "id": "pa447050-642",
-   "flyer_id": "panda-447050",
-   "store": "panda",
-   "name_ar": "فايدة روست بيف متبل عرق تريبيانكو",
-   "brand": "فايدة",
-   "category": "grocery",
-   "price": 224.95,
-   "old_price": 273.95,
-   "discount_pct": 18,
-   "page": 14,
-   "valid_from": "2026-12-16",
-   "valid_to": "2027-01-05"
-  },
-  {
-   "id": "pa447050-643",
-   "flyer_id": "panda-447050",
-   "store": "panda",
-   "name_ar": "فايدة سلامي جاف",
-   "brand": "فايدة",
-   "category": "grocery",
-   "price": 99.95,
-   "old_price": 113.95,
-   "discount_pct": 12,
-   "page": 14,
-   "valid_from": "2026-12-16",
-   "valid_to": "2027-01-05"
-  },
-  {
-   "id": "pa447050-644",
-   "flyer_id": "panda-447050",
-   "store": "panda",
-   "name_ar": "فايدة كوردون بلو ٤٠٠ جم",
-   "brand": "فايدة",
-   "category": "frozen",
-   "price": 129.95,
-   "old_price": 159.95,
-   "discount_pct": 19,
-   "page": 14,
-   "valid_from": "2026-12-16",
-   "valid_to": "2027-01-05"
-  },
-  {
-   "id": "pa447050-645",
-   "flyer_id": "panda-447050",
-   "store": "panda",
-   "name_ar": "فايدة كفتة بقري ٤٠٠ جم",
-   "brand": "فايدة",
-   "category": "frozen",
-   "price": 129.95,
-   "old_price": 179.95,
-   "discount_pct": 28,
-   "page": 14,
-   "valid_from": "2026-12-16",
-   "valid_to": "2027-01-05"
-  },
-  {
-   "id": "pa447050-646",
-   "flyer_id": "panda-447050",
-   "store": "panda",
-   "name_ar": "فايدة سجق شرقي ٤٠٠ جم",
-   "brand": "فايدة",
-   "category": "frozen",
-   "price": 129.95,
-   "old_price": 169.95,
-   "discount_pct": 24,
-   "page": 14,
-   "valid_from": "2026-12-16",
-   "valid_to": "2027-01-05"
-  },
-  {
-   "id": "pa447050-647",
-   "flyer_id": "panda-447050",
-   "store": "panda",
-   "name_ar": "فايدة ممبار ارز ٤٠٠ جم",
-   "brand": "فايدة",
-   "category": "frozen",
-   "price": 109.95,
-   "old_price": 134.95,
-   "discount_pct": 19,
-   "page": 14,
-   "valid_from": "2026-12-16",
-   "valid_to": "2027-01-05"
-  },
-  {
-   "id": "pa447050-648",
-   "flyer_id": "panda-447050",
-   "store": "panda",
-   "name_ar": "فايدة ستريبس دجاج ١ كيلو بارد أو حار",
-   "brand": "فايدة",
-   "category": "frozen",
-   "price": 269.95,
-   "old_price": 379.95,
-   "discount_pct": 29,
-   "page": 14,
-   "valid_from": "2026-12-16",
-   "valid_to": "2027-01-05"
   }
  ]
 }
