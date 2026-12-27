@@ -119963,6 +119963,34 @@
    "valid_to": "2026-12-31",
    "flyer_id": "hypernasr-447413",
    "page": 21
+  },
+  {
+   "id": "hy447413-181",
+   "store": "hypernasr",
+   "name_ar": "فيلبس حجارة ريموت/قلم",
+   "brand": "فيلبس",
+   "category": "household",
+   "price": 49.99,
+   "old_price": 55.0,
+   "discount_pct": 9,
+   "valid_from": "2026-12-18",
+   "valid_to": "2026-12-31",
+   "flyer_id": "hypernasr-447413",
+   "page": 19
+  },
+  {
+   "id": "hy447413-182",
+   "store": "hypernasr",
+   "name_ar": "فيلبس حجارة طرش",
+   "brand": "فيلبس",
+   "category": "household",
+   "price": 79.99,
+   "old_price": 85.0,
+   "discount_pct": 6,
+   "valid_from": "2026-12-18",
+   "valid_to": "2026-12-31",
+   "flyer_id": "hypernasr-447413",
+   "page": 19
   }
  ]
 }
