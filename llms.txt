@@ -32,6 +32,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [عروض المنظفات والعناية](https://alawfaar.com/cleaning/)
 - [عروض المعلبات والصلصة](https://alawfaar.com/canned-sauces/)
 - [عروض المجمدات](https://alawfaar.com/frozen/)
+- [عروض المنظفات والورقيات والحفاضات](https://alawfaar.com/household/)
 
 ## Notes
 Prices come from the stores' own printed flyers and are valid for a limited period. Check the store before buying.
