@@ -42125,8 +42125,8 @@
   {
    "id": "fa447005-98",
    "store": "fathalla",
-   "name_ar": "مشروم الطيبة",
-   "brand": "الطيبة",
+   "name_ar": "الحلبي مشروم شرائح طازجة ٤٠٠ جم",
+   "brand": "الحلبي",
    "category": "grocery",
    "price": 78,
    "old_price": 90,
@@ -42139,7 +42139,7 @@
   {
    "id": "fa447005-99",
    "store": "fathalla",
-   "name_ar": "ذرة ريتش لاند",
+   "name_ar": "ريتش لاند ذرة حلوة ٤٠٠ جم",
    "brand": "ريتش لاند",
    "category": "grocery",
    "price": 35,
@@ -42167,8 +42167,8 @@
   {
    "id": "fa447005-101",
    "store": "fathalla",
-   "name_ar": "فول ABE ME",
-   "brand": "ABE ME",
+   "name_ar": "اد مين صوص طابيخة ٣٠٠ جم",
+   "brand": "اد مين",
    "category": "grocery",
    "price": 38,
    "old_price": 44,
@@ -42181,7 +42181,7 @@
   {
    "id": "fa447005-102",
    "store": "fathalla",
-   "name_ar": "كاتشب الدرة",
+   "name_ar": "الدرة كاتشب بارد ٤٠٠ جم + ٤٠ جم حار عرض",
    "brand": "الدرة",
    "category": "sauces",
    "price": 80,
@@ -42195,7 +42195,7 @@
   {
    "id": "fa447005-103",
    "store": "fathalla",
-   "name_ar": "الدرة معجون طماطم صفيح ٨٠ جم",
+   "name_ar": "الدرة معجون طماطم صفية ٨٠ جم",
    "brand": "الدرة",
    "category": "sauces",
    "price": 75,
@@ -42209,8 +42209,8 @@
   {
    "id": "fa447005-104",
    "store": "fathalla",
-   "name_ar": "كاتشب ديكسي",
-   "brand": "ديكسي",
+   "name_ar": "ديكسي ميلز كاتشب ٨٠ جم",
+   "brand": "ديكسي ميلز",
    "category": "sauces",
    "price": 23,
    "old_price": 32,
@@ -42223,8 +42223,8 @@
   {
    "id": "fa447005-105",
    "store": "fathalla",
-   "name_ar": "ديكسي تكساس",
-   "brand": "ديكسي",
+   "name_ar": "ديكسي ميلز تكساس ٢٠٠ جم",
+   "brand": "ديكسي ميلز",
    "category": "sauces",
    "price": 44.5,
    "old_price": 65,
@@ -42335,7 +42335,7 @@
   {
    "id": "fa447005-113",
    "store": "fathalla",
-   "name_ar": "اندومي نودلز ٨×٧١ جم",
+   "name_ar": "اندومي نودلز ٧٥ جم",
    "brand": "اندومي",
    "category": "grocery",
    "price": 6,
@@ -42349,7 +42349,7 @@
   {
    "id": "fa447005-114",
    "store": "fathalla",
-   "name_ar": "كيلوجز نودلز ٥٦ جم",
+   "name_ar": "كيلوجز نودلز ٦٨ جم أنواع",
    "brand": "كيلوجز",
    "category": "grocery",
    "price": 7.5,
@@ -45041,7 +45041,7 @@
   {
    "id": "fa447005-306",
    "store": "fathalla",
-   "name_ar": "مشروب شيكولاتة محلاه بالوزن",
+   "name_ar": "مشروب شيكولاتة محلاه بالوزن (سعر الربع)",
    "brand": "",
    "category": "grocery",
    "price": 62.5,
@@ -45083,7 +45083,7 @@
   {
    "id": "fa447005-309",
    "store": "fathalla",
-   "name_ar": "ذرة اسياب محمصة انواع بالوزن",
+   "name_ar": "ذرة اسياب محمصة انواع بالوزن (سعر الربع)",
    "brand": "",
    "category": "grocery",
    "price": 47.5,
@@ -45097,7 +45097,7 @@
   {
    "id": "fa447005-310",
    "store": "fathalla",
-   "name_ar": "سوداني كرسبي مقرمش",
+   "name_ar": "سوداني كرسبي مقرمش بالوزن (سعر الربع)",
    "brand": "",
    "category": "grocery",
    "price": 43.75,
@@ -45111,7 +45111,7 @@
   {
    "id": "fa447005-311",
    "store": "fathalla",
-   "name_ar": "لب مغطى بالنكهات بالوزن",
+   "name_ar": "لب مغطى بالنكهات بالوزن (سعر الربع)",
    "brand": "",
    "category": "grocery",
    "price": 43.75,
@@ -45811,7 +45811,7 @@
   {
    "id": "fa447005-361",
    "store": "fathalla",
-   "name_ar": "الرشيدي حلاوة سادة ٩٠٠ جم",
+   "name_ar": "الرشيدي الميزان حلاوة سادة ٩٠٠ جم",
    "brand": "الرشيدي",
    "category": "grocery",
    "price": 135.0,
