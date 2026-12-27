@@ -74,7 +74,7 @@ FAVICONS = ('<link rel="icon" href="/favicon.ico" sizes="48x48">'
             '<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">')
 
 CATDIR = {"grocery": "grocery", "oils": "oils", "dairy": "dairy", "drinks": "drinks",
-          "cleaning": "cleaning", "sauces": "canned-sauces", "frozen": "frozen"}
+          "cleaning": "cleaning", "sauces": "canned-sauces", "frozen": "frozen", "household": "household"}
 
 STAPLES = [
     ("rice", "الأرز", ["ارز"], [], "grocery"),
@@ -767,7 +767,7 @@ SEARCH_JS = r"""
   }
   document.getElementById('more').onclick = render;
   fetch('/data/offers.json').then(function(r){return r.json();}).then(function(d){
-    var catPaths = {grocery:'grocery',oils:'oils',dairy:'dairy',drinks:'drinks',cleaning:'cleaning',sauces:'canned-sauces',frozen:'frozen'};
+    var catPaths = {grocery:'grocery',oils:'oils',dairy:'dairy',drinks:'drinks',cleaning:'cleaning',sauces:'canned-sauces',frozen:'frozen',household:'household'};
     return Promise.all([d, fetch('/data/flyers.json').then(function(r){return r.json();}), fetch('/data/images.json').then(function(r){return r.json();}).catch(function(){return {};})]);
   }).then(function(res){
     var d = res[0], fly = res[1], IM = res[2] || {};
@@ -776,7 +776,7 @@ SEARCH_JS = r"""
     fly.stores.forEach(function(s){ SN[s.id] = s.name_ar; });
     fly.categories.forEach(function(c){ CN[c.id] = c.name_ar; });
     var today = new Date().toLocaleDateString('en-CA', {timeZone:'Africa/Cairo'});
-    var catPaths = {grocery:'grocery',oils:'oils',dairy:'dairy',drinks:'drinks',cleaning:'cleaning',sauces:'canned-sauces',frozen:'frozen'};
+    var catPaths = {grocery:'grocery',oils:'oils',dairy:'dairy',drinks:'drinks',cleaning:'cleaning',sauces:'canned-sauces',frozen:'frozen',household:'household'};
     var nq = norm(q).trim().split(/\s+/).filter(Boolean);
     var list = [];
     d.offers.forEach(function(o){
