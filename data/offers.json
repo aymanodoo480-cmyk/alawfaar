@@ -119795,6 +119795,76 @@
    "valid_to": "2026-12-31",
    "flyer_id": "hypernasr-447413",
    "page": 8
+  },
+  {
+   "id": "hy447413-169",
+   "store": "hypernasr",
+   "name_ar": "لامي عسل اسود ٢٥٠ جم",
+   "brand": "لامي",
+   "category": "grocery",
+   "price": 37.5,
+   "old_price": 45.0,
+   "discount_pct": 17,
+   "valid_from": "2026-12-18",
+   "valid_to": "2026-12-31",
+   "flyer_id": "hypernasr-447413",
+   "page": 11
+  },
+  {
+   "id": "hy447413-170",
+   "store": "hypernasr",
+   "name_ar": "النحلاوي عسل ٢٥٠ جم",
+   "brand": "النحلاوي",
+   "category": "grocery",
+   "price": 32.99,
+   "old_price": 40.0,
+   "discount_pct": 18,
+   "valid_from": "2026-12-18",
+   "valid_to": "2026-12-31",
+   "flyer_id": "hypernasr-447413",
+   "page": 11
+  },
+  {
+   "id": "hy447413-171",
+   "store": "hypernasr",
+   "name_ar": "النحلاوي عسل ٤٥٠ جم",
+   "brand": "النحلاوي",
+   "category": "grocery",
+   "price": 44.99,
+   "old_price": 55.0,
+   "discount_pct": 18,
+   "valid_from": "2026-12-18",
+   "valid_to": "2026-12-31",
+   "flyer_id": "hypernasr-447413",
+   "page": 11
+  },
+  {
+   "id": "hy447413-172",
+   "store": "hypernasr",
+   "name_ar": "النحلاوي عسل بسبس ٤٠٠ جم",
+   "brand": "النحلاوي",
+   "category": "grocery",
+   "price": 74.99,
+   "old_price": 90.0,
+   "discount_pct": 17,
+   "valid_from": "2026-12-18",
+   "valid_to": "2026-12-31",
+   "flyer_id": "hypernasr-447413",
+   "page": 11
+  },
+  {
+   "id": "hy447413-173",
+   "store": "hypernasr",
+   "name_ar": "سانتيا هابي دريمز ٤٠ حفاضة مقاس ٤",
+   "brand": "سانتيا",
+   "category": "grocery",
+   "price": 169.99,
+   "old_price": 185.0,
+   "discount_pct": 8,
+   "valid_from": "2026-12-18",
+   "valid_to": "2026-12-31",
+   "flyer_id": "hypernasr-447413",
+   "page": 19
   }
  ]
 }
