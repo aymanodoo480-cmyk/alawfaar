@@ -1433,6 +1433,19 @@
     "/assets/flyers/bim-2803/p9.webp",
     "/assets/flyers/bim-2803/p10.webp"
    ]
+  },
+  {
+   "id": "kazyon-2778",
+   "store": "kazyon",
+   "title": "عروض اليوم الواحد من كازيون ماركت يوم ٢٨ ديسمبر ٢٠٢٦",
+   "valid_from": "2026-12-28",
+   "valid_to": "2026-12-28",
+   "pages": [
+    "/assets/flyers/kazyon-2778/p1.webp",
+    "/assets/flyers/kazyon-2778/p2.webp",
+    "/assets/flyers/kazyon-2778/p3.webp",
+    "/assets/flyers/kazyon-2778/p4.webp"
+   ]
   }
  ]
 }
