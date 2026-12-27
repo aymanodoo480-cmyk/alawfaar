@@ -536,20 +536,6 @@
    ]
   },
   {
-   "id": "awladragab-2598",
-   "store": "awladragab",
-   "title": "عروض وسط الأسبوع من أولاد رجب من 14 ديسمبر حتى 20 ديسمبر 2026",
-   "valid_from": "2026-12-14",
-   "valid_to": "2026-12-20",
-   "pages": [
-    "/assets/flyers/awladragab-2598/p1.webp",
-    "/assets/flyers/awladragab-2598/p2.webp",
-    "/assets/flyers/awladragab-2598/p3.webp",
-    "/assets/flyers/awladragab-2598/p4.webp",
-    "/assets/flyers/awladragab-2598/p5.webp"
-   ]
-  },
-  {
    "id": "zahran-2478",
    "store": "zahran",
    "title": "عروض بيج سيفينج من زهران ماركت من ٣ ديسمبر حتى ٢٠ ديسمبر ٢٠٢٦",
@@ -1381,6 +1367,48 @@
     "/assets/flyers/alfarjani-2640/p55.webp",
     "/assets/flyers/alfarjani-2640/p56.webp",
     "/assets/flyers/alfarjani-2640/p57.webp"
+   ]
+  },
+  {
+   "id": "awladragab-2671",
+   "store": "awladragab",
+   "title": "عروض رأس السنة من أولاد رجب من ٢٤ ديسمبر ٢٠٢٦ حتى ١٠ يناير ٢٠٢٧",
+   "valid_from": "2026-12-24",
+   "valid_to": "2027-01-10",
+   "pages": [
+    "/assets/flyers/awladragab-2671/p1.webp",
+    "/assets/flyers/awladragab-2671/p2.webp",
+    "/assets/flyers/awladragab-2671/p3.webp",
+    "/assets/flyers/awladragab-2671/p4.webp",
+    "/assets/flyers/awladragab-2671/p5.webp",
+    "/assets/flyers/awladragab-2671/p6.webp",
+    "/assets/flyers/awladragab-2671/p7.webp",
+    "/assets/flyers/awladragab-2671/p8.webp",
+    "/assets/flyers/awladragab-2671/p9.webp",
+    "/assets/flyers/awladragab-2671/p10.webp",
+    "/assets/flyers/awladragab-2671/p11.webp",
+    "/assets/flyers/awladragab-2671/p12.webp",
+    "/assets/flyers/awladragab-2671/p13.webp",
+    "/assets/flyers/awladragab-2671/p14.webp",
+    "/assets/flyers/awladragab-2671/p15.webp",
+    "/assets/flyers/awladragab-2671/p16.webp",
+    "/assets/flyers/awladragab-2671/p17.webp"
+   ]
+  },
+  {
+   "id": "beitgomla-2669",
+   "store": "beitgomla",
+   "title": "عروض مهرجان الشوكولاتة من بيت الجملة من ٢٥ ديسمبر ٢٠٢٦ حتى ٧ يناير ٢٠٢٧",
+   "valid_from": "2026-12-25",
+   "valid_to": "2027-01-07",
+   "pages": [
+    "/assets/flyers/beitgomla-2669/p1.webp",
+    "/assets/flyers/beitgomla-2669/p2.webp",
+    "/assets/flyers/beitgomla-2669/p3.webp",
+    "/assets/flyers/beitgomla-2669/p4.webp",
+    "/assets/flyers/beitgomla-2669/p5.webp",
+    "/assets/flyers/beitgomla-2669/p6.webp",
+    "/assets/flyers/beitgomla-2669/p7.webp"
    ]
   }
  ]
