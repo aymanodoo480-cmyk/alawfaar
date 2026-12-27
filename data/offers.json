@@ -51429,7 +51429,7 @@
   {
    "id": "hy445805-105",
    "store": "hypernasr",
-   "name_ar": "جوسي استربس ١٠٠ جم",
+   "name_ar": "سوجود جوسي استربس ١٠٠٠ جم",
    "brand": "سوجور",
    "category": "frozen",
    "price": 114.99,
@@ -119753,6 +119753,48 @@
    "valid_to": "2026-12-31",
    "flyer_id": "hypernasr-447413",
    "page": 6
+  },
+  {
+   "id": "hy447413-166",
+   "store": "hypernasr",
+   "name_ar": "لامدي جبنة ٢٥٠ جم",
+   "brand": "لامدي",
+   "category": "dairy",
+   "price": 14.99,
+   "old_price": 20.0,
+   "discount_pct": 25,
+   "valid_from": "2026-12-18",
+   "valid_to": "2026-12-31",
+   "flyer_id": "hypernasr-447413",
+   "page": 7
+  },
+  {
+   "id": "hy447413-167",
+   "store": "hypernasr",
+   "name_ar": "سهر زيت ٨١٠ مل",
+   "brand": "سهر",
+   "category": "grocery",
+   "price": 54.99,
+   "old_price": 65.0,
+   "discount_pct": 15,
+   "valid_from": "2026-12-18",
+   "valid_to": "2026-12-31",
+   "flyer_id": "hypernasr-447413",
+   "page": 8
+  },
+  {
+   "id": "hy447413-168",
+   "store": "hypernasr",
+   "name_ar": "سهر زيت ٣ لتر",
+   "brand": "سهر",
+   "category": "grocery",
+   "price": 164.99,
+   "old_price": 185.0,
+   "discount_pct": 11,
+   "valid_from": "2026-12-18",
+   "valid_to": "2026-12-31",
+   "flyer_id": "hypernasr-447413",
+   "page": 8
   }
  ]
 }
