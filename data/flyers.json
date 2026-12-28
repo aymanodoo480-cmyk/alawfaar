@@ -1446,6 +1446,22 @@
     "/assets/flyers/kazyon-2778/p3.webp",
     "/assets/flyers/kazyon-2778/p4.webp"
    ]
+  },
+  {
+   "id": "carrefour-2777",
+   "store": "carrefour",
+   "title": "عروض أكثر كل يوم من كارفور من ٢٨ ديسمبر حتى ٣١ ديسمبر ٢٠٢٦",
+   "valid_from": "2026-12-28",
+   "valid_to": "2026-12-31",
+   "pages": [
+    "/assets/flyers/carrefour-2777/p1.webp",
+    "/assets/flyers/carrefour-2777/p2.webp",
+    "/assets/flyers/carrefour-2777/p3.webp",
+    "/assets/flyers/carrefour-2777/p4.webp",
+    "/assets/flyers/carrefour-2777/p5.webp",
+    "/assets/flyers/carrefour-2777/p6.webp",
+    "/assets/flyers/carrefour-2777/p7.webp"
+   ]
   }
  ]
 }
