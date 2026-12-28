@@ -1476,6 +1476,17 @@
     "/assets/flyers/hyperone-2801/p4.webp",
     "/assets/flyers/hyperone-2801/p5.webp"
    ]
+  },
+  {
+   "id": "spinneys-2776",
+   "store": "spinneys",
+   "title": "عروض افتتاح الفرع من سبينيس من ٢٧ ديسمبر ٢٠٢٦ حتى ٤ يناير ٢٠٢٧",
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-04",
+   "pages": [
+    "/assets/flyers/spinneys-2776/p1.webp",
+    "/assets/flyers/spinneys-2776/p2.webp"
+   ]
   }
  ]
 }

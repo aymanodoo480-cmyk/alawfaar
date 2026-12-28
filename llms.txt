@@ -19,6 +19,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [سوبيكو](https://alawfaar.com/supeco/)
 - [خير زمان](https://alawfaar.com/kheirzaman/)
 - [هايبر وان](https://alawfaar.com/hyperone/)
+- [سبينيس](https://alawfaar.com/spinneys/)
 - [بيت الجملة](https://alawfaar.com/beitgomla/)
 - [هايبر النسر](https://alawfaar.com/hypernasr/)
 - [فتح الله](https://alawfaar.com/fathalla/)
