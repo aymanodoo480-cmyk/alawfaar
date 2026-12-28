@@ -1490,6 +1490,17 @@
     "/assets/flyers/hawary-2798/p5.webp",
     "/assets/flyers/hawary-2798/p6.webp"
    ]
+  },
+  {
+   "id": "mahlawy-2780",
+   "store": "mahlawy",
+   "title": "عروض سنة جديدة سعيدة من المحلاوي من ٢٧ ديسمبر ٢٠٢٦ حتى ١١ يناير ٢٠٢٧",
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-11",
+   "pages": [
+    "/assets/flyers/mahlawy-2780/p1.webp",
+    "/assets/flyers/mahlawy-2780/p2.webp"
+   ]
   }
  ]
 }
