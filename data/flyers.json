@@ -1454,6 +1454,17 @@
     "/assets/flyers/rayah-2779/p39.webp",
     "/assets/flyers/rayah-2779/p40.webp"
    ]
+  },
+  {
+   "id": "beitgomla-2792",
+   "store": "beitgomla",
+   "title": "عروض سنة جديدة من بيت الجملة من ٢٧ ديسمبر ٢٠٢٦ حتى ٩ يناير ٢٠٢٧",
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "pages": [
+    "/assets/flyers/beitgomla-2792/p1.webp",
+    "/assets/flyers/beitgomla-2792/p2.webp"
+   ]
   }
  ]
 }
