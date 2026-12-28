@@ -15,6 +15,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [العثيم](https://alawfaar.com/othaim/)
 - [أولاد رجب](https://alawfaar.com/awlad-ragab/)
 - [الفرجاني](https://alawfaar.com/alfarjani/)
+- [الهواري](https://alawfaar.com/hawary/)
 - [بنده](https://alawfaar.com/panda/)
 - [سوبيكو](https://alawfaar.com/supeco/)
 - [خير زمان](https://alawfaar.com/kheirzaman/)

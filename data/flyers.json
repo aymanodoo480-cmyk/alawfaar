@@ -1475,6 +1475,16 @@
     "/assets/flyers/beitgomla-2792/p11.webp",
     "/assets/flyers/beitgomla-2792/p12.webp"
    ]
+  },
+  {
+   "id": "hawary-2798",
+   "store": "hawary",
+   "title": "عروض ديسمبر وكرتونة رمضان من الهواري من ١٥ ديسمبر ٢٠٢٦ حتى ١٠ يناير ٢٠٢٧",
+   "valid_from": "2026-12-15",
+   "valid_to": "2027-01-10",
+   "pages": [
+    "/assets/flyers/hawary-2798/p1.webp"
+   ]
   }
  ]
 }
