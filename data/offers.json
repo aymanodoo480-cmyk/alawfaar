@@ -58553,6 +58553,20 @@
    "page": 26
   },
   {
+   "id": "hy2801-1",
+   "store": "hyperone",
+   "name_ar": "فيليه دجاج الهنا ٨٠٠ جم",
+   "brand": "الهنا",
+   "category": "frozen",
+   "price": 199.95,
+   "old_price": 229.95,
+   "discount_pct": 13,
+   "valid_from": "2026-12-27",
+   "valid_to": "2026-12-31",
+   "flyer_id": "hyperone-2801",
+   "page": 4
+  },
+  {
    "id": "ka1",
    "store": "kazyon",
    "name_ar": "سمن طبيعي 400 جم",

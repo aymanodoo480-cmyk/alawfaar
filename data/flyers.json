@@ -1462,6 +1462,20 @@
     "/assets/flyers/carrefour-2777/p6.webp",
     "/assets/flyers/carrefour-2777/p7.webp"
    ]
+  },
+  {
+   "id": "hyperone-2801",
+   "store": "hyperone",
+   "title": "عروض توفير الشتاء للدواجن من هايبر وان من ٢٧ ديسمبر حتى ٣١ ديسمبر ٢٠٢٦",
+   "valid_from": "2026-12-27",
+   "valid_to": "2026-12-31",
+   "pages": [
+    "/assets/flyers/hyperone-2801/p1.webp",
+    "/assets/flyers/hyperone-2801/p2.webp",
+    "/assets/flyers/hyperone-2801/p3.webp",
+    "/assets/flyers/hyperone-2801/p4.webp",
+    "/assets/flyers/hyperone-2801/p5.webp"
+   ]
   }
  ]
 }
