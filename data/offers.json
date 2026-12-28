@@ -116787,6 +116787,48 @@
    "page": 2
   },
   {
+   "id": "sp2776-20",
+   "store": "spinneys",
+   "name_ar": "لحم سن بقري ١ كجم",
+   "brand": null,
+   "category": "grocery",
+   "price": 439.95,
+   "old_price": 519.95,
+   "discount_pct": 15,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-04",
+   "flyer_id": "spinneys-2776",
+   "page": 1
+  },
+  {
+   "id": "sp2776-18",
+   "store": "spinneys",
+   "name_ar": "سجق بلدي بقري ١ كجم",
+   "brand": null,
+   "category": "grocery",
+   "price": 379.95,
+   "old_price": 449.95,
+   "discount_pct": 16,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-04",
+   "flyer_id": "spinneys-2776",
+   "page": 1
+  },
+  {
+   "id": "sp2776-19",
+   "store": "spinneys",
+   "name_ar": "أوراك دجاج بالعظم متبلة ١ كجم",
+   "brand": null,
+   "category": "grocery",
+   "price": 104.95,
+   "old_price": 139.95,
+   "discount_pct": 25,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-04",
+   "flyer_id": "spinneys-2776",
+   "page": 1
+  },
+  {
    "id": "su445285-1",
    "store": "supeco",
    "name_ar": "ناجتس دجاج 1 كجم",
