@@ -214,34 +214,6 @@
  "fb_url": "https://www.facebook.com/profile.php?id=61575357581041",
  "flyers": [
   {
-   "id": "hawary-2379",
-   "store": "hawary",
-   "title": "عروض الشتاء على الأجبان والألبان من الهواري من ٢٢ نوفمبر حتى ١١ ديسمبر ٢٠٢٦",
-   "valid_from": "2026-11-22",
-   "valid_to": "2026-12-11",
-   "pages": [
-    "/assets/flyers/hawary-2379/p1.webp",
-    "/assets/flyers/hawary-2379/p2.webp",
-    "/assets/flyers/hawary-2379/p3.webp",
-    "/assets/flyers/hawary-2379/p4.webp",
-    "/assets/flyers/hawary-2379/p5.webp"
-   ]
-  },
-  {
-   "id": "hawary-2430",
-   "store": "hawary",
-   "title": "عروض الشتاء من الهواري من 26 نوفمبر حتى 11 ديسمبر 2026",
-   "valid_from": "2026-11-26",
-   "valid_to": "2026-12-11",
-   "pages": [
-    "/assets/flyers/hawary-2430/p1.webp",
-    "/assets/flyers/hawary-2430/p2.webp",
-    "/assets/flyers/hawary-2430/p3.webp",
-    "/assets/flyers/hawary-2430/p4.webp",
-    "/assets/flyers/hawary-2430/p5.webp"
-   ]
-  },
-  {
    "id": "carrefour-2450",
    "store": "carrefour",
    "title": "عروض أسعار شير من كارفور",
@@ -312,34 +284,6 @@
     "/assets/flyers/elfar-2433/p49.webp",
     "/assets/flyers/elfar-2433/p50.webp",
     "/assets/flyers/elfar-2433/p51.webp"
-   ]
-  },
-  {
-   "id": "hawary-2327",
-   "store": "hawary",
-   "title": "عروض الشتاء من الهواري من 18 نوفمبر حتى 11 ديسمبر 2026",
-   "valid_from": "2026-11-18",
-   "valid_to": "2026-12-11",
-   "pages": [
-    "/assets/flyers/hawary-2327/p1.webp",
-    "/assets/flyers/hawary-2327/p2.webp",
-    "/assets/flyers/hawary-2327/p3.webp",
-    "/assets/flyers/hawary-2327/p4.webp",
-    "/assets/flyers/hawary-2327/p5.webp"
-   ]
-  },
-  {
-   "id": "hawary-2328",
-   "store": "hawary",
-   "title": "عروض الشتاء على الأجبان من الهواري من 18 نوفمبر حتى 11 ديسمبر 2026",
-   "valid_from": "2026-11-18",
-   "valid_to": "2026-12-11",
-   "pages": [
-    "/assets/flyers/hawary-2328/p1.webp",
-    "/assets/flyers/hawary-2328/p2.webp",
-    "/assets/flyers/hawary-2328/p3.webp",
-    "/assets/flyers/hawary-2328/p4.webp",
-    "/assets/flyers/hawary-2328/p5.webp"
    ]
   },
   {
@@ -828,64 +772,6 @@
     "/assets/flyers/hypernasr-447413/p19.webp",
     "/assets/flyers/hypernasr-447413/p20.webp",
     "/assets/flyers/hypernasr-447413/p21.webp"
-   ]
-  },
-  {
-   "id": "mahlawy-2531",
-   "store": "mahlawy",
-   "title": "عروض الكريسماس من المحلاوي من ٨ ديسمبر حتى ٢٤ ديسمبر ٢٠٢٦",
-   "valid_from": "2026-12-08",
-   "valid_to": "2026-12-24",
-   "pages": [
-    "/assets/flyers/mahlawy-2531/p1.webp",
-    "/assets/flyers/mahlawy-2531/p2.webp",
-    "/assets/flyers/mahlawy-2531/p3.webp",
-    "/assets/flyers/mahlawy-2531/p4.webp",
-    "/assets/flyers/mahlawy-2531/p5.webp",
-    "/assets/flyers/mahlawy-2531/p6.webp",
-    "/assets/flyers/mahlawy-2531/p7.webp",
-    "/assets/flyers/mahlawy-2531/p8.webp",
-    "/assets/flyers/mahlawy-2531/p9.webp",
-    "/assets/flyers/mahlawy-2531/p10.webp",
-    "/assets/flyers/mahlawy-2531/p11.webp",
-    "/assets/flyers/mahlawy-2531/p12.webp",
-    "/assets/flyers/mahlawy-2531/p13.webp",
-    "/assets/flyers/mahlawy-2531/p14.webp",
-    "/assets/flyers/mahlawy-2531/p15.webp",
-    "/assets/flyers/mahlawy-2531/p16.webp",
-    "/assets/flyers/mahlawy-2531/p17.webp",
-    "/assets/flyers/mahlawy-2531/p18.webp",
-    "/assets/flyers/mahlawy-2531/p19.webp",
-    "/assets/flyers/mahlawy-2531/p20.webp",
-    "/assets/flyers/mahlawy-2531/p21.webp",
-    "/assets/flyers/mahlawy-2531/p22.webp",
-    "/assets/flyers/mahlawy-2531/p23.webp",
-    "/assets/flyers/mahlawy-2531/p24.webp",
-    "/assets/flyers/mahlawy-2531/p25.webp",
-    "/assets/flyers/mahlawy-2531/p26.webp",
-    "/assets/flyers/mahlawy-2531/p27.webp",
-    "/assets/flyers/mahlawy-2531/p28.webp",
-    "/assets/flyers/mahlawy-2531/p29.webp",
-    "/assets/flyers/mahlawy-2531/p30.webp"
-   ]
-  },
-  {
-   "id": "rayah-2604",
-   "store": "rayah",
-   "title": "عروض عملاء تطبيق الراية من الراية ماركت من 20 ديسمبر حتى 26 ديسمبر 2026",
-   "valid_from": "2026-12-20",
-   "valid_to": "2026-12-26",
-   "pages": [
-    "/assets/flyers/rayah-2604/p1.webp",
-    "/assets/flyers/rayah-2604/p2.webp",
-    "/assets/flyers/rayah-2604/p3.webp",
-    "/assets/flyers/rayah-2604/p4.webp",
-    "/assets/flyers/rayah-2604/p5.webp",
-    "/assets/flyers/rayah-2604/p6.webp",
-    "/assets/flyers/rayah-2604/p7.webp",
-    "/assets/flyers/rayah-2604/p8.webp",
-    "/assets/flyers/rayah-2604/p9.webp",
-    "/assets/flyers/rayah-2604/p10.webp"
    ]
   },
   {
