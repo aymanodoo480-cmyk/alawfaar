@@ -31621,7 +31621,7 @@
    "page": 16
   },
   {
-   "id": "be2792-73",
+   "id": "be2792-74",
    "store": "beitgomla",
    "name_ar": "كوكي دجاج مجمد",
    "brand": "كوكي",
@@ -31635,7 +31635,7 @@
    "page": 17
   },
   {
-   "id": "be2792-74",
+   "id": "be2792-73",
    "store": "beitgomla",
    "name_ar": "كوكي دجاج مجمد",
    "brand": "كوكي",
@@ -31957,7 +31957,7 @@
    "page": 21
   },
   {
-   "id": "be2792-97",
+   "id": "be2792-98",
    "store": "beitgomla",
    "name_ar": "سى كيوب سالامون مدخن - القاهرة وشبين فقط",
    "brand": "سى كيوب",
@@ -31971,7 +31971,7 @@
    "page": 21
   },
   {
-   "id": "be2792-98",
+   "id": "be2792-97",
    "store": "beitgomla",
    "name_ar": "سى كيوب سالامون مدخن - القاهرة وشبين فقط",
    "brand": "سى كيوب",
@@ -31997,6 +31997,76 @@
    "valid_to": "2027-01-09",
    "flyer_id": "beitgomla-2792",
    "page": 21
+  },
+  {
+   "id": "be2792-100",
+   "store": "beitgomla",
+   "name_ar": "نور سالامون نرويجي مدخن مجمد",
+   "brand": "نور",
+   "category": "frozen",
+   "price": 280.0,
+   "old_price": 325.0,
+   "discount_pct": 14,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 22
+  },
+  {
+   "id": "be2792-101",
+   "store": "beitgomla",
+   "name_ar": "نور سالامون نرويجي مدخن مجمد",
+   "brand": "نور",
+   "category": "frozen",
+   "price": 550.0,
+   "old_price": 625.0,
+   "discount_pct": 12,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 22
+  },
+  {
+   "id": "be2792-102",
+   "store": "beitgomla",
+   "name_ar": "سولى سالامون هاف فيليه بالجلد - ميراج والمعبور فقط",
+   "brand": "سولى",
+   "category": "frozen",
+   "price": 700.0,
+   "old_price": 749.95,
+   "discount_pct": 7,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 22
+  },
+  {
+   "id": "be2792-103",
+   "store": "beitgomla",
+   "name_ar": "نور سالامون فيليه نرويجي مجمد",
+   "brand": "نور",
+   "category": "frozen",
+   "price": 570.0,
+   "old_price": 620.95,
+   "discount_pct": 8,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 22
+  },
+  {
+   "id": "be2792-104",
+   "store": "beitgomla",
+   "name_ar": "سالامون فيليه جنب كامل - هايبر ميراج فقط",
+   "brand": "",
+   "category": "frozen",
+   "price": 1130.0,
+   "old_price": null,
+   "discount_pct": null,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 22
   },
   {
    "id": "bi2442-1",
