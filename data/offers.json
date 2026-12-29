@@ -31621,7 +31621,7 @@
    "page": 16
   },
   {
-   "id": "be2792-73",
+   "id": "be2792-74",
    "store": "beitgomla",
    "name_ar": "كوكي دجاج مجمد",
    "brand": "كوكي",
@@ -31635,7 +31635,7 @@
    "page": 17
   },
   {
-   "id": "be2792-74",
+   "id": "be2792-73",
    "store": "beitgomla",
    "name_ar": "كوكي دجاج مجمد",
    "brand": "كوكي",
@@ -31703,6 +31703,76 @@
    "valid_to": "2027-01-09",
    "flyer_id": "beitgomla-2792",
    "page": 17
+  },
+  {
+   "id": "be2792-79",
+   "store": "beitgomla",
+   "name_ar": "العابد بط مجمد",
+   "brand": "العابد",
+   "category": "frozen",
+   "price": 125.0,
+   "old_price": 135.0,
+   "discount_pct": 7,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 18
+  },
+  {
+   "id": "be2792-80",
+   "store": "beitgomla",
+   "name_ar": "العابد بط مدور بالعضم مجمد",
+   "brand": "العابد",
+   "category": "frozen",
+   "price": 125.0,
+   "old_price": 134.0,
+   "discount_pct": 7,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 18
+  },
+  {
+   "id": "be2792-81",
+   "store": "beitgomla",
+   "name_ar": "عبد ربه ديك رومي مجمد",
+   "brand": "عبد ربه",
+   "category": "frozen",
+   "price": 265.0,
+   "old_price": 305.0,
+   "discount_pct": 13,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 18
+  },
+  {
+   "id": "be2792-82",
+   "store": "beitgomla",
+   "name_ar": "ابو مسلم بط مجمد",
+   "brand": "ابو مسلم",
+   "category": "frozen",
+   "price": 119.95,
+   "old_price": 129.0,
+   "discount_pct": 7,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 18
+  },
+  {
+   "id": "be2792-83",
+   "store": "beitgomla",
+   "name_ar": "شهر زاد ملوخيه",
+   "brand": "شهر زاد",
+   "category": "frozen",
+   "price": 12.5,
+   "old_price": 19.5,
+   "discount_pct": 36,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 18
   },
   {
    "id": "bi2442-1",
