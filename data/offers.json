@@ -31621,7 +31621,7 @@
    "page": 16
   },
   {
-   "id": "be2792-74",
+   "id": "be2792-73",
    "store": "beitgomla",
    "name_ar": "كوكي دجاج مجمد",
    "brand": "كوكي",
@@ -31635,7 +31635,7 @@
    "page": 17
   },
   {
-   "id": "be2792-73",
+   "id": "be2792-74",
    "store": "beitgomla",
    "name_ar": "كوكي دجاج مجمد",
    "brand": "كوكي",
@@ -31957,7 +31957,7 @@
    "page": 21
   },
   {
-   "id": "be2792-98",
+   "id": "be2792-97",
    "store": "beitgomla",
    "name_ar": "سى كيوب سالامون مدخن - القاهرة وشبين فقط",
    "brand": "سى كيوب",
@@ -31971,7 +31971,7 @@
    "page": 21
   },
   {
-   "id": "be2792-97",
+   "id": "be2792-98",
    "store": "beitgomla",
    "name_ar": "سى كيوب سالامون مدخن - القاهرة وشبين فقط",
    "brand": "سى كيوب",
@@ -31999,7 +31999,7 @@
    "page": 21
   },
   {
-   "id": "be2792-100",
+   "id": "be2792-101",
    "store": "beitgomla",
    "name_ar": "نور سالامون نرويجي مدخن مجمد",
    "brand": "نور",
@@ -32013,7 +32013,7 @@
    "page": 22
   },
   {
-   "id": "be2792-101",
+   "id": "be2792-100",
    "store": "beitgomla",
    "name_ar": "نور سالامون نرويجي مدخن مجمد",
    "brand": "نور",
@@ -32139,7 +32139,7 @@
    "page": 23
   },
   {
-   "id": "be2792-110",
+   "id": "be2792-111",
    "store": "beitgomla",
    "name_ar": "فيرن سمن طبيعي",
    "brand": "فيرن",
@@ -32153,7 +32153,7 @@
    "page": 24
   },
   {
-   "id": "be2792-111",
+   "id": "be2792-110",
    "store": "beitgomla",
    "name_ar": "فيرن سمن طبيعي",
    "brand": "فيرن",
@@ -32195,7 +32195,7 @@
    "page": 24
   },
   {
-   "id": "be2792-114",
+   "id": "be2792-115",
    "store": "beitgomla",
    "name_ar": "جولدن ميكس سمن خليط",
    "brand": "جولدن ميكس",
@@ -32209,7 +32209,7 @@
    "page": 24
   },
   {
-   "id": "be2792-115",
+   "id": "be2792-114",
    "store": "beitgomla",
    "name_ar": "جولدن ميكس سمن خليط",
    "brand": "جولدن ميكس",
@@ -32251,7 +32251,7 @@
    "page": 24
   },
   {
-   "id": "be2792-134",
+   "id": "be2792-144",
    "store": "beitgomla",
    "name_ar": "ريجينا مكرونه أنواع",
    "brand": "ريجينا",
@@ -32265,7 +32265,7 @@
    "page": 25
   },
   {
-   "id": "be2792-144",
+   "id": "be2792-151",
    "store": "beitgomla",
    "name_ar": "ريجينا مكرونه أنواع",
    "brand": "ريجينا",
@@ -32279,7 +32279,7 @@
    "page": 25
   },
   {
-   "id": "be2792-135",
+   "id": "be2792-145",
    "store": "beitgomla",
    "name_ar": "الملكه مكرونه أنواع",
    "brand": "الملكه",
@@ -32293,7 +32293,7 @@
    "page": 25
   },
   {
-   "id": "be2792-145",
+   "id": "be2792-152",
    "store": "beitgomla",
    "name_ar": "الملكه مكرونه أنواع",
    "brand": "الملكه",
@@ -32627,6 +32627,76 @@
    "valid_to": "2027-01-09",
    "flyer_id": "beitgomla-2792",
    "page": 28
+  },
+  {
+   "id": "be2792-153",
+   "store": "beitgomla",
+   "name_ar": "ليبتون شاى",
+   "brand": "ليبتون",
+   "category": "grocery",
+   "price": 115.0,
+   "old_price": 129.0,
+   "discount_pct": 11,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 29
+  },
+  {
+   "id": "be2792-154",
+   "store": "beitgomla",
+   "name_ar": "دامور هوت شوكليت علبه",
+   "brand": "دامور",
+   "category": "grocery",
+   "price": 75.0,
+   "old_price": 85.0,
+   "discount_pct": 12,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 29
+  },
+  {
+   "id": "be2792-155",
+   "store": "beitgomla",
+   "name_ar": "دامور كابوتشينو علبه أنواع",
+   "brand": "دامور",
+   "category": "grocery",
+   "price": 60.0,
+   "old_price": 72.0,
+   "discount_pct": 17,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 29
+  },
+  {
+   "id": "be2792-156",
+   "store": "beitgomla",
+   "name_ar": "ايزيس اعشاب أنواع",
+   "brand": "ايزيس",
+   "category": "grocery",
+   "price": 25.0,
+   "old_price": 31.0,
+   "discount_pct": 19,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 29
+  },
+  {
+   "id": "be2792-157",
+   "store": "beitgomla",
+   "name_ar": "شاى كرك أنواع",
+   "brand": "",
+   "category": "grocery",
+   "price": 117.0,
+   "old_price": 190.0,
+   "discount_pct": 38,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 29
   },
   {
    "id": "bi2442-1",
