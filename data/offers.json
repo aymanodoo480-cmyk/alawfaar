@@ -31621,7 +31621,7 @@
    "page": 16
   },
   {
-   "id": "be2792-74",
+   "id": "be2792-73",
    "store": "beitgomla",
    "name_ar": "كوكي دجاج مجمد",
    "brand": "كوكي",
@@ -31635,7 +31635,7 @@
    "page": 17
   },
   {
-   "id": "be2792-73",
+   "id": "be2792-74",
    "store": "beitgomla",
    "name_ar": "كوكي دجاج مجمد",
    "brand": "كوكي",
@@ -31913,6 +31913,90 @@
    "valid_to": "2027-01-09",
    "flyer_id": "beitgomla-2792",
    "page": 20
+  },
+  {
+   "id": "be2792-94",
+   "store": "beitgomla",
+   "name_ar": "عشره على عشره جمبرى سكاى كير",
+   "brand": "عشره على عشره",
+   "category": "frozen",
+   "price": 320.0,
+   "old_price": 420.0,
+   "discount_pct": 24,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 21
+  },
+  {
+   "id": "be2792-95",
+   "store": "beitgomla",
+   "name_ar": "سى كيوب سالامون فيليه - القاهرة وشبين فقط",
+   "brand": "سى كيوب",
+   "category": "frozen",
+   "price": 565.0,
+   "old_price": 670.0,
+   "discount_pct": 16,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 21
+  },
+  {
+   "id": "be2792-96",
+   "store": "beitgomla",
+   "name_ar": "سى كيوب سلمون فيلية بورشن - القاهرة وشبين فقط",
+   "brand": "سى كيوب",
+   "category": "frozen",
+   "price": 295.0,
+   "old_price": 315.0,
+   "discount_pct": 6,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 21
+  },
+  {
+   "id": "be2792-97",
+   "store": "beitgomla",
+   "name_ar": "سى كيوب سالامون مدخن - القاهرة وشبين فقط",
+   "brand": "سى كيوب",
+   "category": "frozen",
+   "price": 385.0,
+   "old_price": 520.0,
+   "discount_pct": 26,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 21
+  },
+  {
+   "id": "be2792-98",
+   "store": "beitgomla",
+   "name_ar": "سى كيوب سالامون مدخن - القاهرة وشبين فقط",
+   "brand": "سى كيوب",
+   "category": "frozen",
+   "price": 215.0,
+   "old_price": 270.0,
+   "discount_pct": 20,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 21
+  },
+  {
+   "id": "be2792-99",
+   "store": "beitgomla",
+   "name_ar": "عشره على عشره بريهات سالامون - القاهرة وشبين فقط",
+   "brand": "عشره على عشره",
+   "category": "frozen",
+   "price": 240.0,
+   "old_price": 265.0,
+   "discount_pct": 9,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 21
   },
   {
    "id": "bi2442-1",
