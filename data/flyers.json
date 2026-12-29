@@ -1468,6 +1468,16 @@
     "/assets/flyers/mahlawy-2780/p34.webp",
     "/assets/flyers/mahlawy-2780/p35.webp"
    ]
+  },
+  {
+   "id": "kazyon-2844",
+   "store": "kazyon",
+   "title": "عروض مفاجأة أسعار من كازيون من ٢٩ ديسمبر ٢٠٢٦ حتى ٤ يناير ٢٠٢٧",
+   "valid_from": "2026-12-29",
+   "valid_to": "2027-01-04",
+   "pages": [
+    "/assets/flyers/kazyon-2844/p1.webp"
+   ]
   }
  ]
 }
