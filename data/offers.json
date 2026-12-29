@@ -31621,7 +31621,7 @@
    "page": 16
   },
   {
-   "id": "be2792-74",
+   "id": "be2792-73",
    "store": "beitgomla",
    "name_ar": "كوكي دجاج مجمد",
    "brand": "كوكي",
@@ -31635,7 +31635,7 @@
    "page": 17
   },
   {
-   "id": "be2792-73",
+   "id": "be2792-74",
    "store": "beitgomla",
    "name_ar": "كوكي دجاج مجمد",
    "brand": "كوكي",
@@ -31957,7 +31957,7 @@
    "page": 21
   },
   {
-   "id": "be2792-98",
+   "id": "be2792-97",
    "store": "beitgomla",
    "name_ar": "سى كيوب سالامون مدخن - القاهرة وشبين فقط",
    "brand": "سى كيوب",
@@ -31971,7 +31971,7 @@
    "page": 21
   },
   {
-   "id": "be2792-97",
+   "id": "be2792-98",
    "store": "beitgomla",
    "name_ar": "سى كيوب سالامون مدخن - القاهرة وشبين فقط",
    "brand": "سى كيوب",
@@ -31999,7 +31999,7 @@
    "page": 21
   },
   {
-   "id": "be2792-100",
+   "id": "be2792-101",
    "store": "beitgomla",
    "name_ar": "نور سالامون نرويجي مدخن مجمد",
    "brand": "نور",
@@ -32013,7 +32013,7 @@
    "page": 22
   },
   {
-   "id": "be2792-101",
+   "id": "be2792-100",
    "store": "beitgomla",
    "name_ar": "نور سالامون نرويجي مدخن مجمد",
    "brand": "نور",
@@ -32139,7 +32139,7 @@
    "page": 23
   },
   {
-   "id": "be2792-110",
+   "id": "be2792-111",
    "store": "beitgomla",
    "name_ar": "فيرن سمن طبيعي",
    "brand": "فيرن",
@@ -32153,7 +32153,7 @@
    "page": 24
   },
   {
-   "id": "be2792-111",
+   "id": "be2792-110",
    "store": "beitgomla",
    "name_ar": "فيرن سمن طبيعي",
    "brand": "فيرن",
@@ -32195,7 +32195,7 @@
    "page": 24
   },
   {
-   "id": "be2792-114",
+   "id": "be2792-115",
    "store": "beitgomla",
    "name_ar": "جولدن ميكس سمن خليط",
    "brand": "جولدن ميكس",
@@ -32209,7 +32209,7 @@
    "page": 24
   },
   {
-   "id": "be2792-115",
+   "id": "be2792-114",
    "store": "beitgomla",
    "name_ar": "جولدن ميكس سمن خليط",
    "brand": "جولدن ميكس",
@@ -32249,6 +32249,118 @@
    "valid_to": "2027-01-09",
    "flyer_id": "beitgomla-2792",
    "page": 24
+  },
+  {
+   "id": "be2792-118",
+   "store": "beitgomla",
+   "name_ar": "ريجينا مكرونه أنواع",
+   "brand": "ريجينا",
+   "category": "grocery",
+   "price": 55.0,
+   "old_price": 66.0,
+   "discount_pct": 17,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 25
+  },
+  {
+   "id": "be2792-119",
+   "store": "beitgomla",
+   "name_ar": "ريجينا مكرونه أنواع",
+   "brand": "ريجينا",
+   "category": "grocery",
+   "price": 26.0,
+   "old_price": 31.0,
+   "discount_pct": 16,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 25
+  },
+  {
+   "id": "be2792-120",
+   "store": "beitgomla",
+   "name_ar": "الملكه مكرونه أنواع",
+   "brand": "الملكه",
+   "category": "grocery",
+   "price": 35.5,
+   "old_price": 40.0,
+   "discount_pct": 11,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 25
+  },
+  {
+   "id": "be2792-121",
+   "store": "beitgomla",
+   "name_ar": "الملكه مكرونه أنواع",
+   "brand": "الملكه",
+   "category": "grocery",
+   "price": 15.5,
+   "old_price": 17.0,
+   "discount_pct": 9,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 25
+  },
+  {
+   "id": "be2792-122",
+   "store": "beitgomla",
+   "name_ar": "قليه زيت خليط",
+   "brand": "قليه",
+   "category": "grocery",
+   "price": 385.0,
+   "old_price": 425.0,
+   "discount_pct": 9,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 25
+  },
+  {
+   "id": "be2792-123",
+   "store": "beitgomla",
+   "name_ar": "الملكه مكرونه لزانيا",
+   "brand": "الملكه",
+   "category": "grocery",
+   "price": 27.0,
+   "old_price": 30.0,
+   "discount_pct": 10,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 25
+  },
+  {
+   "id": "be2792-124",
+   "store": "beitgomla",
+   "name_ar": "روميتو صلصه زجاج",
+   "brand": "روميتو",
+   "category": "grocery",
+   "price": 21.0,
+   "old_price": 23.0,
+   "discount_pct": 9,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 25
+  },
+  {
+   "id": "be2792-125",
+   "store": "beitgomla",
+   "name_ar": "هارفست صلصه",
+   "brand": "هارفست",
+   "category": "grocery",
+   "price": 53.0,
+   "old_price": 56.0,
+   "discount_pct": 5,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 25
   },
   {
    "id": "bi2442-1",
