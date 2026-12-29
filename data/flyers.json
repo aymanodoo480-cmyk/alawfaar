@@ -1471,6 +1471,29 @@
    ]
   },
   {
+   "id": "beitgomla-2792",
+   "store": "beitgomla",
+   "title": "عروض سنة جديدة من بيت الجملة من ٢٧ ديسمبر ٢٠٢٦ حتى ٩ يناير ٢٠٢٧",
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "pages": [
+    "/assets/flyers/beitgomla-2792/p1.webp",
+    "/assets/flyers/beitgomla-2792/p2.webp",
+    "/assets/flyers/beitgomla-2792/p3.webp",
+    "/assets/flyers/beitgomla-2792/p4.webp",
+    "/assets/flyers/beitgomla-2792/p5.webp",
+    "/assets/flyers/beitgomla-2792/p6.webp",
+    "/assets/flyers/beitgomla-2792/p7.webp",
+    "/assets/flyers/beitgomla-2792/p8.webp",
+    "/assets/flyers/beitgomla-2792/p9.webp",
+    "/assets/flyers/beitgomla-2792/p10.webp",
+    "/assets/flyers/beitgomla-2792/p11.webp",
+    "/assets/flyers/beitgomla-2792/p12.webp",
+    "/assets/flyers/beitgomla-2792/p13.webp",
+    "/assets/flyers/beitgomla-2792/p14.webp"
+   ]
+  },
+  {
    "id": "mahlawy-2780",
    "store": "mahlawy",
    "title": "عروض سنة جديدة سعيدة من المحلاوي من ٢٧ ديسمبر ٢٠٢٦ حتى ١١ يناير ٢٠٢٧",
@@ -1506,30 +1529,8 @@
     "/assets/flyers/mahlawy-2780/p27.webp",
     "/assets/flyers/mahlawy-2780/p28.webp",
     "/assets/flyers/mahlawy-2780/p29.webp",
-    "/assets/flyers/mahlawy-2780/p30.webp"
-   ]
-  },
-  {
-   "id": "beitgomla-2792",
-   "store": "beitgomla",
-   "title": "عروض سنة جديدة من بيت الجملة من ٢٧ ديسمبر ٢٠٢٦ حتى ٩ يناير ٢٠٢٧",
-   "valid_from": "2026-12-27",
-   "valid_to": "2027-01-09",
-   "pages": [
-    "/assets/flyers/beitgomla-2792/p1.webp",
-    "/assets/flyers/beitgomla-2792/p2.webp",
-    "/assets/flyers/beitgomla-2792/p3.webp",
-    "/assets/flyers/beitgomla-2792/p4.webp",
-    "/assets/flyers/beitgomla-2792/p5.webp",
-    "/assets/flyers/beitgomla-2792/p6.webp",
-    "/assets/flyers/beitgomla-2792/p7.webp",
-    "/assets/flyers/beitgomla-2792/p8.webp",
-    "/assets/flyers/beitgomla-2792/p9.webp",
-    "/assets/flyers/beitgomla-2792/p10.webp",
-    "/assets/flyers/beitgomla-2792/p11.webp",
-    "/assets/flyers/beitgomla-2792/p12.webp",
-    "/assets/flyers/beitgomla-2792/p13.webp",
-    "/assets/flyers/beitgomla-2792/p14.webp"
+    "/assets/flyers/mahlawy-2780/p30.webp",
+    "/assets/flyers/mahlawy-2780/p31.webp"
    ]
   }
  ]
