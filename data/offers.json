@@ -31621,7 +31621,7 @@
    "page": 16
   },
   {
-   "id": "be2792-74",
+   "id": "be2792-73",
    "store": "beitgomla",
    "name_ar": "كوكي دجاج مجمد",
    "brand": "كوكي",
@@ -31635,7 +31635,7 @@
    "page": 17
   },
   {
-   "id": "be2792-73",
+   "id": "be2792-74",
    "store": "beitgomla",
    "name_ar": "كوكي دجاج مجمد",
    "brand": "كوكي",
@@ -31957,7 +31957,7 @@
    "page": 21
   },
   {
-   "id": "be2792-98",
+   "id": "be2792-97",
    "store": "beitgomla",
    "name_ar": "سى كيوب سالامون مدخن - القاهرة وشبين فقط",
    "brand": "سى كيوب",
@@ -31971,7 +31971,7 @@
    "page": 21
   },
   {
-   "id": "be2792-97",
+   "id": "be2792-98",
    "store": "beitgomla",
    "name_ar": "سى كيوب سالامون مدخن - القاهرة وشبين فقط",
    "brand": "سى كيوب",
@@ -31999,7 +31999,7 @@
    "page": 21
   },
   {
-   "id": "be2792-100",
+   "id": "be2792-101",
    "store": "beitgomla",
    "name_ar": "نور سالامون نرويجي مدخن مجمد",
    "brand": "نور",
@@ -32013,7 +32013,7 @@
    "page": 22
   },
   {
-   "id": "be2792-101",
+   "id": "be2792-100",
    "store": "beitgomla",
    "name_ar": "نور سالامون نرويجي مدخن مجمد",
    "brand": "نور",
@@ -32067,6 +32067,76 @@
    "valid_to": "2027-01-09",
    "flyer_id": "beitgomla-2792",
    "page": 22
+  },
+  {
+   "id": "be2792-105",
+   "store": "beitgomla",
+   "name_ar": "أجنحة دجاج (حار - بارد)",
+   "brand": "بركة",
+   "category": "frozen",
+   "price": 107.0,
+   "old_price": 162.0,
+   "discount_pct": 34,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 23
+  },
+  {
+   "id": "be2792-106",
+   "store": "beitgomla",
+   "name_ar": "تشيكن ستريبس (حار - بارد)",
+   "brand": "بركة",
+   "category": "frozen",
+   "price": 250.0,
+   "old_price": 385.0,
+   "discount_pct": 35,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 23
+  },
+  {
+   "id": "be2792-107",
+   "store": "beitgomla",
+   "name_ar": "تشيكن بانيه (حار - بارد)",
+   "brand": "بركة",
+   "category": "frozen",
+   "price": 130.0,
+   "old_price": 269.0,
+   "discount_pct": 52,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 23
+  },
+  {
+   "id": "be2792-108",
+   "store": "beitgomla",
+   "name_ar": "تشيكن برجر (حار - بارد)",
+   "brand": "بركة",
+   "category": "frozen",
+   "price": 130.0,
+   "old_price": 269.0,
+   "discount_pct": 52,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 23
+  },
+  {
+   "id": "be2792-109",
+   "store": "beitgomla",
+   "name_ar": "تشيكن ناجتس",
+   "brand": "بركة",
+   "category": "frozen",
+   "price": 130.0,
+   "old_price": 269.0,
+   "discount_pct": 52,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 23
   },
   {
    "id": "bi2442-1",
