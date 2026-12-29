@@ -31621,7 +31621,7 @@
    "page": 16
   },
   {
-   "id": "be2792-73",
+   "id": "be2792-74",
    "store": "beitgomla",
    "name_ar": "كوكي دجاج مجمد",
    "brand": "كوكي",
@@ -31635,7 +31635,7 @@
    "page": 17
   },
   {
-   "id": "be2792-74",
+   "id": "be2792-73",
    "store": "beitgomla",
    "name_ar": "كوكي دجاج مجمد",
    "brand": "كوكي",
@@ -31957,7 +31957,7 @@
    "page": 21
   },
   {
-   "id": "be2792-97",
+   "id": "be2792-98",
    "store": "beitgomla",
    "name_ar": "سى كيوب سالامون مدخن - القاهرة وشبين فقط",
    "brand": "سى كيوب",
@@ -31971,7 +31971,7 @@
    "page": 21
   },
   {
-   "id": "be2792-98",
+   "id": "be2792-97",
    "store": "beitgomla",
    "name_ar": "سى كيوب سالامون مدخن - القاهرة وشبين فقط",
    "brand": "سى كيوب",
@@ -31999,7 +31999,7 @@
    "page": 21
   },
   {
-   "id": "be2792-101",
+   "id": "be2792-100",
    "store": "beitgomla",
    "name_ar": "نور سالامون نرويجي مدخن مجمد",
    "brand": "نور",
@@ -32013,7 +32013,7 @@
    "page": 22
   },
   {
-   "id": "be2792-100",
+   "id": "be2792-101",
    "store": "beitgomla",
    "name_ar": "نور سالامون نرويجي مدخن مجمد",
    "brand": "نور",
@@ -32139,7 +32139,7 @@
    "page": 23
   },
   {
-   "id": "be2792-111",
+   "id": "be2792-110",
    "store": "beitgomla",
    "name_ar": "فيرن سمن طبيعي",
    "brand": "فيرن",
@@ -32153,7 +32153,7 @@
    "page": 24
   },
   {
-   "id": "be2792-110",
+   "id": "be2792-111",
    "store": "beitgomla",
    "name_ar": "فيرن سمن طبيعي",
    "brand": "فيرن",
@@ -32195,7 +32195,7 @@
    "page": 24
   },
   {
-   "id": "be2792-115",
+   "id": "be2792-114",
    "store": "beitgomla",
    "name_ar": "جولدن ميكس سمن خليط",
    "brand": "جولدن ميكس",
@@ -32209,7 +32209,7 @@
    "page": 24
   },
   {
-   "id": "be2792-114",
+   "id": "be2792-115",
    "store": "beitgomla",
    "name_ar": "جولدن ميكس سمن خليط",
    "brand": "جولدن ميكس",
@@ -32251,7 +32251,7 @@
    "page": 24
   },
   {
-   "id": "be2792-158",
+   "id": "be2792-167",
    "store": "beitgomla",
    "name_ar": "ريجينا مكرونه أنواع",
    "brand": "ريجينا",
@@ -32265,7 +32265,7 @@
    "page": 25
   },
   {
-   "id": "be2792-167",
+   "id": "be2792-175",
    "store": "beitgomla",
    "name_ar": "ريجينا مكرونه أنواع",
    "brand": "ريجينا",
@@ -32279,7 +32279,7 @@
    "page": 25
   },
   {
-   "id": "be2792-159",
+   "id": "be2792-168",
    "store": "beitgomla",
    "name_ar": "الملكه مكرونه أنواع",
    "brand": "الملكه",
@@ -32293,7 +32293,7 @@
    "page": 25
   },
   {
-   "id": "be2792-168",
+   "id": "be2792-176",
    "store": "beitgomla",
    "name_ar": "الملكه مكرونه أنواع",
    "brand": "الملكه",
@@ -32713,7 +32713,7 @@
    "page": 30
   },
   {
-   "id": "be2792-162",
+   "id": "be2792-161",
    "store": "beitgomla",
    "name_ar": "نور سالمون نرويجى مدخن فريش",
    "brand": "نور",
@@ -32727,7 +32727,7 @@
    "page": 30
   },
   {
-   "id": "be2792-161",
+   "id": "be2792-162",
    "store": "beitgomla",
    "name_ar": "نور سالمون نرويجى مدخن فريش",
    "brand": "نور",
@@ -32879,6 +32879,132 @@
    "valid_to": "2027-01-09",
    "flyer_id": "beitgomla-2792",
    "page": 31
+  },
+  {
+   "id": "be2792-177",
+   "store": "beitgomla",
+   "name_ar": "باند جورميه مثلثات دبل طبيعى",
+   "brand": "باند",
+   "category": "dairy",
+   "price": 79.0,
+   "old_price": 91.0,
+   "discount_pct": 13,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 32
+  },
+  {
+   "id": "be2792-178",
+   "store": "beitgomla",
+   "name_ar": "باند جورميه مثلثات دبل طبيعى",
+   "brand": "باند",
+   "category": "dairy",
+   "price": 40.95,
+   "old_price": 46.0,
+   "discount_pct": 11,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 32
+  },
+  {
+   "id": "be2792-179",
+   "store": "beitgomla",
+   "name_ar": "لبنتا زيادى طبيعى فراولة (٥+١)",
+   "brand": "لبنتا",
+   "category": "dairy",
+   "price": 42.95,
+   "old_price": 60.0,
+   "discount_pct": 28,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 32
+  },
+  {
+   "id": "be2792-180",
+   "store": "beitgomla",
+   "name_ar": "لبنتا جبنه مثلثات",
+   "brand": "لبنتا",
+   "category": "dairy",
+   "price": 139.95,
+   "old_price": 160.0,
+   "discount_pct": 13,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 32
+  },
+  {
+   "id": "be2792-181",
+   "store": "beitgomla",
+   "name_ar": "اسكندريه سمنه بقرى طبيعى",
+   "brand": "اسكندريه",
+   "category": "grocery",
+   "price": 440.0,
+   "old_price": 465.0,
+   "discount_pct": 5,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 32
+  },
+  {
+   "id": "be2792-182",
+   "store": "beitgomla",
+   "name_ar": "اسكندريه سمنه بقرى طبيعى",
+   "brand": "اسكندريه",
+   "category": "grocery",
+   "price": 285.0,
+   "old_price": 315.0,
+   "discount_pct": 10,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 32
+  },
+  {
+   "id": "be2792-183",
+   "store": "beitgomla",
+   "name_ar": "عبور لاند جبنه جولد",
+   "brand": "عبور لاند",
+   "category": "dairy",
+   "price": 79.95,
+   "old_price": 94.0,
+   "discount_pct": 15,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 32
+  },
+  {
+   "id": "be2792-184",
+   "store": "beitgomla",
+   "name_ar": "عبور لاند جبنه جولد",
+   "brand": "عبور لاند",
+   "category": "dairy",
+   "price": 42.95,
+   "old_price": 48.0,
+   "discount_pct": 11,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 32
+  },
+  {
+   "id": "be2792-185",
+   "store": "beitgomla",
+   "name_ar": "كريستال زبده خليط",
+   "brand": "كريستال",
+   "category": "dairy",
+   "price": 139.0,
+   "old_price": 155.0,
+   "discount_pct": 10,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 32
   },
   {
    "id": "bi2442-1",
