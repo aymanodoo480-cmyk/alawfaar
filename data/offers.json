@@ -31621,7 +31621,7 @@
    "page": 16
   },
   {
-   "id": "be2792-74",
+   "id": "be2792-73",
    "store": "beitgomla",
    "name_ar": "كوكي دجاج مجمد",
    "brand": "كوكي",
@@ -31635,7 +31635,7 @@
    "page": 17
   },
   {
-   "id": "be2792-73",
+   "id": "be2792-74",
    "store": "beitgomla",
    "name_ar": "كوكي دجاج مجمد",
    "brand": "كوكي",
@@ -31773,6 +31773,76 @@
    "valid_to": "2027-01-09",
    "flyer_id": "beitgomla-2792",
    "page": 18
+  },
+  {
+   "id": "be2792-84",
+   "store": "beitgomla",
+   "name_ar": "شهر زاد باميه ممتازه",
+   "brand": "شهر زاد",
+   "category": "frozen",
+   "price": 22.0,
+   "old_price": 22.5,
+   "discount_pct": 2,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 19
+  },
+  {
+   "id": "be2792-85",
+   "store": "beitgomla",
+   "name_ar": "الشهد محشي كرنب - القاهرة وشبين فقط",
+   "brand": "الشهد",
+   "category": "frozen",
+   "price": 97.95,
+   "old_price": 105.0,
+   "discount_pct": 7,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 19
+  },
+  {
+   "id": "be2792-86",
+   "store": "beitgomla",
+   "name_ar": "التوالبل الشرقيه برجر بقرى",
+   "brand": "",
+   "category": "frozen",
+   "price": 129.95,
+   "old_price": 199.0,
+   "discount_pct": 35,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 19
+  },
+  {
+   "id": "be2792-87",
+   "store": "beitgomla",
+   "name_ar": "الشهد محشي ورق عنب - القاهرة وشبين فقط",
+   "brand": "الشهد",
+   "category": "frozen",
+   "price": 102.95,
+   "old_price": 110.0,
+   "discount_pct": 6,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 19
+  },
+  {
+   "id": "be2792-88",
+   "store": "beitgomla",
+   "name_ar": "نوري فرحه برجر لحمه",
+   "brand": "نوري فرحه",
+   "category": "frozen",
+   "price": 110.0,
+   "old_price": 140.0,
+   "discount_pct": 21,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 19
   },
   {
    "id": "bi2442-1",
