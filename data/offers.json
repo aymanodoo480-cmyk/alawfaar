@@ -31621,7 +31621,7 @@
    "page": 16
   },
   {
-   "id": "be2792-73",
+   "id": "be2792-74",
    "store": "beitgomla",
    "name_ar": "كوكي دجاج مجمد",
    "brand": "كوكي",
@@ -31635,7 +31635,7 @@
    "page": 17
   },
   {
-   "id": "be2792-74",
+   "id": "be2792-73",
    "store": "beitgomla",
    "name_ar": "كوكي دجاج مجمد",
    "brand": "كوكي",
@@ -31957,7 +31957,7 @@
    "page": 21
   },
   {
-   "id": "be2792-97",
+   "id": "be2792-98",
    "store": "beitgomla",
    "name_ar": "سى كيوب سالامون مدخن - القاهرة وشبين فقط",
    "brand": "سى كيوب",
@@ -31971,7 +31971,7 @@
    "page": 21
   },
   {
-   "id": "be2792-98",
+   "id": "be2792-97",
    "store": "beitgomla",
    "name_ar": "سى كيوب سالامون مدخن - القاهرة وشبين فقط",
    "brand": "سى كيوب",
@@ -31999,7 +31999,7 @@
    "page": 21
   },
   {
-   "id": "be2792-101",
+   "id": "be2792-100",
    "store": "beitgomla",
    "name_ar": "نور سالامون نرويجي مدخن مجمد",
    "brand": "نور",
@@ -32013,7 +32013,7 @@
    "page": 22
   },
   {
-   "id": "be2792-100",
+   "id": "be2792-101",
    "store": "beitgomla",
    "name_ar": "نور سالامون نرويجي مدخن مجمد",
    "brand": "نور",
@@ -32139,7 +32139,7 @@
    "page": 23
   },
   {
-   "id": "be2792-111",
+   "id": "be2792-110",
    "store": "beitgomla",
    "name_ar": "فيرن سمن طبيعي",
    "brand": "فيرن",
@@ -32153,7 +32153,7 @@
    "page": 24
   },
   {
-   "id": "be2792-110",
+   "id": "be2792-111",
    "store": "beitgomla",
    "name_ar": "فيرن سمن طبيعي",
    "brand": "فيرن",
@@ -32195,7 +32195,7 @@
    "page": 24
   },
   {
-   "id": "be2792-115",
+   "id": "be2792-114",
    "store": "beitgomla",
    "name_ar": "جولدن ميكس سمن خليط",
    "brand": "جولدن ميكس",
@@ -32209,7 +32209,7 @@
    "page": 24
   },
   {
-   "id": "be2792-114",
+   "id": "be2792-115",
    "store": "beitgomla",
    "name_ar": "جولدن ميكس سمن خليط",
    "brand": "جولدن ميكس",
@@ -32251,7 +32251,7 @@
    "page": 24
   },
   {
-   "id": "be2792-118",
+   "id": "be2792-119",
    "store": "beitgomla",
    "name_ar": "ريجينا مكرونه أنواع",
    "brand": "ريجينا",
@@ -32265,7 +32265,7 @@
    "page": 25
   },
   {
-   "id": "be2792-119",
+   "id": "be2792-126",
    "store": "beitgomla",
    "name_ar": "ريجينا مكرونه أنواع",
    "brand": "ريجينا",
@@ -32279,7 +32279,7 @@
    "page": 25
   },
   {
-   "id": "be2792-120",
+   "id": "be2792-121",
    "store": "beitgomla",
    "name_ar": "الملكه مكرونه أنواع",
    "brand": "الملكه",
@@ -32293,7 +32293,7 @@
    "page": 25
   },
   {
-   "id": "be2792-121",
+   "id": "be2792-127",
    "store": "beitgomla",
    "name_ar": "الملكه مكرونه أنواع",
    "brand": "الملكه",
@@ -32361,6 +32361,90 @@
    "valid_to": "2027-01-09",
    "flyer_id": "beitgomla-2792",
    "page": 25
+  },
+  {
+   "id": "be2792-128",
+   "store": "beitgomla",
+   "name_ar": "كنور مرقة دجاج - لحمة - خضروات ٨ مكعب شركة ٢ ق",
+   "brand": "كنور",
+   "category": "grocery",
+   "price": 20.5,
+   "old_price": 22.0,
+   "discount_pct": 7,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 26
+  },
+  {
+   "id": "be2792-129",
+   "store": "beitgomla",
+   "name_ar": "هارفست فول مظفى ساده ٤٠٠ جم * ٢ ق",
+   "brand": "هارفست",
+   "category": "grocery",
+   "price": 44.5,
+   "old_price": 47.5,
+   "discount_pct": 6,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 26
+  },
+  {
+   "id": "be2792-130",
+   "store": "beitgomla",
+   "name_ar": "جاردينو كاتشب عبوة بلاستيك بارد - حار",
+   "brand": "جاردينو",
+   "category": "grocery",
+   "price": 44.0,
+   "old_price": 55.0,
+   "discount_pct": 20,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 26
+  },
+  {
+   "id": "be2792-131",
+   "store": "beitgomla",
+   "name_ar": "هارفست خل",
+   "brand": "هارفست",
+   "category": "grocery",
+   "price": 14.75,
+   "old_price": 18.0,
+   "discount_pct": 18,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 26
+  },
+  {
+   "id": "be2792-132",
+   "store": "beitgomla",
+   "name_ar": "جاردينو مايونيز عبوة بلاستيك",
+   "brand": "جاردينو",
+   "category": "grocery",
+   "price": 54.0,
+   "old_price": 60.0,
+   "discount_pct": 10,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 26
+  },
+  {
+   "id": "be2792-133",
+   "store": "beitgomla",
+   "name_ar": "جاردينو صوص الباربكيو عبوة بلاستيك",
+   "brand": "جاردينو",
+   "category": "grocery",
+   "price": 45.0,
+   "old_price": 58.0,
+   "discount_pct": 22,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 26
   },
   {
    "id": "bi2442-1",
