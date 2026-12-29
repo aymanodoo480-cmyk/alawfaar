@@ -31621,7 +31621,7 @@
    "page": 16
   },
   {
-   "id": "be2792-74",
+   "id": "be2792-73",
    "store": "beitgomla",
    "name_ar": "كوكي دجاج مجمد",
    "brand": "كوكي",
@@ -31635,7 +31635,7 @@
    "page": 17
   },
   {
-   "id": "be2792-73",
+   "id": "be2792-74",
    "store": "beitgomla",
    "name_ar": "كوكي دجاج مجمد",
    "brand": "كوكي",
@@ -31957,7 +31957,7 @@
    "page": 21
   },
   {
-   "id": "be2792-98",
+   "id": "be2792-97",
    "store": "beitgomla",
    "name_ar": "سى كيوب سالامون مدخن - القاهرة وشبين فقط",
    "brand": "سى كيوب",
@@ -31971,7 +31971,7 @@
    "page": 21
   },
   {
-   "id": "be2792-97",
+   "id": "be2792-98",
    "store": "beitgomla",
    "name_ar": "سى كيوب سالامون مدخن - القاهرة وشبين فقط",
    "brand": "سى كيوب",
@@ -31999,7 +31999,7 @@
    "page": 21
   },
   {
-   "id": "be2792-100",
+   "id": "be2792-101",
    "store": "beitgomla",
    "name_ar": "نور سالامون نرويجي مدخن مجمد",
    "brand": "نور",
@@ -32013,7 +32013,7 @@
    "page": 22
   },
   {
-   "id": "be2792-101",
+   "id": "be2792-100",
    "store": "beitgomla",
    "name_ar": "نور سالامون نرويجي مدخن مجمد",
    "brand": "نور",
@@ -32139,7 +32139,7 @@
    "page": 23
   },
   {
-   "id": "be2792-110",
+   "id": "be2792-111",
    "store": "beitgomla",
    "name_ar": "فيرن سمن طبيعي",
    "brand": "فيرن",
@@ -32153,7 +32153,7 @@
    "page": 24
   },
   {
-   "id": "be2792-111",
+   "id": "be2792-110",
    "store": "beitgomla",
    "name_ar": "فيرن سمن طبيعي",
    "brand": "فيرن",
@@ -32195,7 +32195,7 @@
    "page": 24
   },
   {
-   "id": "be2792-114",
+   "id": "be2792-115",
    "store": "beitgomla",
    "name_ar": "جولدن ميكس سمن خليط",
    "brand": "جولدن ميكس",
@@ -32209,7 +32209,7 @@
    "page": 24
   },
   {
-   "id": "be2792-115",
+   "id": "be2792-114",
    "store": "beitgomla",
    "name_ar": "جولدن ميكس سمن خليط",
    "brand": "جولدن ميكس",
@@ -32251,7 +32251,7 @@
    "page": 24
   },
   {
-   "id": "be2792-119",
+   "id": "be2792-126",
    "store": "beitgomla",
    "name_ar": "ريجينا مكرونه أنواع",
    "brand": "ريجينا",
@@ -32265,7 +32265,7 @@
    "page": 25
   },
   {
-   "id": "be2792-126",
+   "id": "be2792-134",
    "store": "beitgomla",
    "name_ar": "ريجينا مكرونه أنواع",
    "brand": "ريجينا",
@@ -32279,7 +32279,7 @@
    "page": 25
   },
   {
-   "id": "be2792-121",
+   "id": "be2792-127",
    "store": "beitgomla",
    "name_ar": "الملكه مكرونه أنواع",
    "brand": "الملكه",
@@ -32293,7 +32293,7 @@
    "page": 25
   },
   {
-   "id": "be2792-127",
+   "id": "be2792-135",
    "store": "beitgomla",
    "name_ar": "الملكه مكرونه أنواع",
    "brand": "الملكه",
@@ -32445,6 +32445,118 @@
    "valid_to": "2027-01-09",
    "flyer_id": "beitgomla-2792",
    "page": 26
+  },
+  {
+   "id": "be2792-136",
+   "store": "beitgomla",
+   "name_ar": "جاميز مربى فراولة - جزر - تين - توت - جزر وبرتقال",
+   "brand": "جاميز",
+   "category": "grocery",
+   "price": 49.0,
+   "old_price": 69.5,
+   "discount_pct": 29,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 27
+  },
+  {
+   "id": "be2792-137",
+   "store": "beitgomla",
+   "name_ar": "البوادي مربى فراوله - تين",
+   "brand": "البوادي",
+   "category": "grocery",
+   "price": 42.0,
+   "old_price": 50.0,
+   "discount_pct": 16,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 27
+  },
+  {
+   "id": "be2792-138",
+   "store": "beitgomla",
+   "name_ar": "البوادي مربى مشمش",
+   "brand": "البوادي",
+   "category": "grocery",
+   "price": 45.5,
+   "old_price": 55.0,
+   "discount_pct": 17,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 27
+  },
+  {
+   "id": "be2792-139",
+   "store": "beitgomla",
+   "name_ar": "فايف مينتس بسوسه كيس",
+   "brand": "فايف مينتس",
+   "category": "grocery",
+   "price": 16.0,
+   "old_price": 31.0,
+   "discount_pct": 48,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 27
+  },
+  {
+   "id": "be2792-140",
+   "store": "beitgomla",
+   "name_ar": "البوادي حلاوه طحينيه",
+   "brand": "البوادي",
+   "category": "grocery",
+   "price": 135.0,
+   "old_price": 150.0,
+   "discount_pct": 10,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 27
+  },
+  {
+   "id": "be2792-141",
+   "store": "beitgomla",
+   "name_ar": "فايف مينتس سحلب",
+   "brand": "فايف مينتس",
+   "category": "grocery",
+   "price": 15.0,
+   "old_price": 28.0,
+   "discount_pct": 46,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 27
+  },
+  {
+   "id": "be2792-142",
+   "store": "beitgomla",
+   "name_ar": "فايف مينتس كيك فانيليا - فراوله - برتقال",
+   "brand": "فايف مينتس",
+   "category": "grocery",
+   "price": 36.0,
+   "old_price": 50.0,
+   "discount_pct": 28,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 27
+  },
+  {
+   "id": "be2792-143",
+   "store": "beitgomla",
+   "name_ar": "فايف مينتس كيك شيكولاته",
+   "brand": "فايف مينتس",
+   "category": "grocery",
+   "price": 46.5,
+   "old_price": 62.0,
+   "discount_pct": 25,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 27
   },
   {
    "id": "bi2442-1",
