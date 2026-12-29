@@ -31621,7 +31621,7 @@
    "page": 16
   },
   {
-   "id": "be2792-73",
+   "id": "be2792-74",
    "store": "beitgomla",
    "name_ar": "كوكي دجاج مجمد",
    "brand": "كوكي",
@@ -31635,7 +31635,7 @@
    "page": 17
   },
   {
-   "id": "be2792-74",
+   "id": "be2792-73",
    "store": "beitgomla",
    "name_ar": "كوكي دجاج مجمد",
    "brand": "كوكي",
@@ -31843,6 +31843,76 @@
    "valid_to": "2027-01-09",
    "flyer_id": "beitgomla-2792",
    "page": 19
+  },
+  {
+   "id": "be2792-89",
+   "store": "beitgomla",
+   "name_ar": "المراعي برجر ٢٥ ق ٤٠٠ جم (١ ك)",
+   "brand": "المراعي",
+   "category": "frozen",
+   "price": 130.0,
+   "old_price": 160.0,
+   "discount_pct": 19,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 20
+  },
+  {
+   "id": "be2792-90",
+   "store": "beitgomla",
+   "name_ar": "السلام جلاش كيس",
+   "brand": "السلام",
+   "category": "frozen",
+   "price": 14.95,
+   "old_price": 16.5,
+   "discount_pct": 9,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 20
+  },
+  {
+   "id": "be2792-91",
+   "store": "beitgomla",
+   "name_ar": "عشره على عشره سيبيط - كاليماري",
+   "brand": "عشره على عشره",
+   "category": "frozen",
+   "price": 115.0,
+   "old_price": 156.0,
+   "discount_pct": 26,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 20
+  },
+  {
+   "id": "be2792-92",
+   "store": "beitgomla",
+   "name_ar": "الجزيره سمك فيليه باسا اييش",
+   "brand": "الجزيره",
+   "category": "frozen",
+   "price": 174.95,
+   "old_price": 210.0,
+   "discount_pct": 17,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 20
+  },
+  {
+   "id": "be2792-93",
+   "store": "beitgomla",
+   "name_ar": "عشره على عشره جمبرى مميز",
+   "brand": "عشره على عشره",
+   "category": "frozen",
+   "price": 275.0,
+   "old_price": 445.0,
+   "discount_pct": 38,
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-09",
+   "flyer_id": "beitgomla-2792",
+   "page": 20
   },
   {
    "id": "bi2442-1",
