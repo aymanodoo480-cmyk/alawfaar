@@ -1468,6 +1468,19 @@
     "/assets/flyers/hyperone-2641/p3.webp",
     "/assets/flyers/hyperone-2641/p4.webp"
    ]
+  },
+  {
+   "id": "kazyon-2802",
+   "store": "kazyon",
+   "title": "عروض أحلى سهرة بأوفر سعر من كازيون من ٢٧ ديسمبر ٢٠٢٦ حتى ٣ يناير ٢٠٢٧",
+   "valid_from": "2026-12-27",
+   "valid_to": "2027-01-03",
+   "pages": [
+    "/assets/flyers/kazyon-2802/p1.webp",
+    "/assets/flyers/kazyon-2802/p2.webp",
+    "/assets/flyers/kazyon-2802/p3.webp",
+    "/assets/flyers/kazyon-2802/p4.webp"
+   ]
   }
  ]
 }
