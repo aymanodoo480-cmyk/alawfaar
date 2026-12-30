@@ -1481,6 +1481,20 @@
     "/assets/flyers/kazyon-2802/p3.webp",
     "/assets/flyers/kazyon-2802/p4.webp"
    ]
+  },
+  {
+   "id": "alfarjani-2837",
+   "store": "alfarjani",
+   "title": "عروض نهاية العام على الشوكولاتة من الفرجاني من ٢٤ ديسمبر ٢٠٢٦ حتى ١٠ يناير ٢٠٢٧",
+   "valid_from": "2026-12-24",
+   "valid_to": "2027-01-10",
+   "pages": [
+    "/assets/flyers/alfarjani-2837/p1.webp",
+    "/assets/flyers/alfarjani-2837/p2.webp",
+    "/assets/flyers/alfarjani-2837/p3.webp",
+    "/assets/flyers/alfarjani-2837/p4.webp",
+    "/assets/flyers/alfarjani-2837/p5.webp"
+   ]
   }
  ]
 }
