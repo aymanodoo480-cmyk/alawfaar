@@ -817,43 +817,6 @@
    ]
   },
   {
-   "id": "kazyon-2636",
-   "store": "kazyon",
-   "title": "عروض مفاجأة أسعار من كازيون من ٢٢ ديسمبر حتى ٢٨ ديسمبر ٢٠٢٦",
-   "valid_from": "2026-12-22",
-   "valid_to": "2026-12-28",
-   "pages": [
-    "/assets/flyers/kazyon-2636/p1.webp",
-    "/assets/flyers/kazyon-2636/p2.webp",
-    "/assets/flyers/kazyon-2636/p3.webp",
-    "/assets/flyers/kazyon-2636/p4.webp",
-    "/assets/flyers/kazyon-2636/p5.webp",
-    "/assets/flyers/kazyon-2636/p6.webp",
-    "/assets/flyers/kazyon-2636/p7.webp",
-    "/assets/flyers/kazyon-2636/p8.webp",
-    "/assets/flyers/kazyon-2636/p9.webp",
-    "/assets/flyers/kazyon-2636/p10.webp",
-    "/assets/flyers/kazyon-2636/p11.webp",
-    "/assets/flyers/kazyon-2636/p12.webp",
-    "/assets/flyers/kazyon-2636/p13.webp",
-    "/assets/flyers/kazyon-2636/p14.webp",
-    "/assets/flyers/kazyon-2636/p15.webp",
-    "/assets/flyers/kazyon-2636/p16.webp",
-    "/assets/flyers/kazyon-2636/p17.webp",
-    "/assets/flyers/kazyon-2636/p18.webp",
-    "/assets/flyers/kazyon-2636/p19.webp",
-    "/assets/flyers/kazyon-2636/p20.webp",
-    "/assets/flyers/kazyon-2636/p21.webp",
-    "/assets/flyers/kazyon-2636/p22.webp",
-    "/assets/flyers/kazyon-2636/p23.webp",
-    "/assets/flyers/kazyon-2636/p24.webp",
-    "/assets/flyers/kazyon-2636/p25.webp",
-    "/assets/flyers/kazyon-2636/p26.webp",
-    "/assets/flyers/kazyon-2636/p27.webp",
-    "/assets/flyers/kazyon-2636/p28.webp"
-   ]
-  },
-  {
    "id": "hyperone-2611",
    "store": "hyperone",
    "title": "عروض مجلة توفير الشتاء من هايبر وان من 20 ديسمبر حتى 31 ديسمبر 2026",
@@ -1091,19 +1054,6 @@
     "/assets/flyers/bim-2803/p8.webp",
     "/assets/flyers/bim-2803/p9.webp",
     "/assets/flyers/bim-2803/p10.webp"
-   ]
-  },
-  {
-   "id": "kazyon-2778",
-   "store": "kazyon",
-   "title": "عروض اليوم الواحد من كازيون ماركت يوم ٢٨ ديسمبر ٢٠٢٦",
-   "valid_from": "2026-12-28",
-   "valid_to": "2026-12-28",
-   "pages": [
-    "/assets/flyers/kazyon-2778/p1.webp",
-    "/assets/flyers/kazyon-2778/p2.webp",
-    "/assets/flyers/kazyon-2778/p3.webp",
-    "/assets/flyers/kazyon-2778/p4.webp"
    ]
   },
   {
@@ -1504,6 +1454,19 @@
     "/assets/flyers/beitgomla-2533/p22.webp",
     "/assets/flyers/beitgomla-2533/p23.webp",
     "/assets/flyers/beitgomla-2533/p24.webp"
+   ]
+  },
+  {
+   "id": "hyperone-2641",
+   "store": "hyperone",
+   "title": "عروض الشتاء من هايبر وان من 20 ديسمبر حتى 31 ديسمبر 2026",
+   "valid_from": "2026-12-20",
+   "valid_to": "2026-12-31",
+   "pages": [
+    "/assets/flyers/hyperone-2641/p1.webp",
+    "/assets/flyers/hyperone-2641/p2.webp",
+    "/assets/flyers/hyperone-2641/p3.webp",
+    "/assets/flyers/hyperone-2641/p4.webp"
    ]
   }
  ]
