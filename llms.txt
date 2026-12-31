@@ -23,6 +23,7 @@ Sitemap: https://alawfaar.com/sitemap.xml
 - [الراية](https://alawfaar.com/rayah/)
 - [سبينيس](https://alawfaar.com/spinneys/)
 - [بيت الجملة](https://alawfaar.com/beitgomla/)
+- [سعودي](https://alawfaar.com/seoudi/)
 - [هايبر النسر](https://alawfaar.com/hypernasr/)
 - [فتح الله](https://alawfaar.com/fathalla/)
 - [المحلاوي](https://alawfaar.com/mahlawy/)
