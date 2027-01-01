@@ -1349,39 +1349,6 @@
    ]
   },
   {
-   "id": "beitgomla-2533",
-   "store": "beitgomla",
-   "title": "عروض تصفيات نهاية العام لفروع الإسكندرية فقط من بيت الجملة من ٨ ديسمبر حتى ٣١ ديسمبر ٢٠٢٦",
-   "valid_from": "2026-12-08",
-   "valid_to": "2026-12-31",
-   "pages": [
-    "/assets/flyers/beitgomla-2533/p1.webp",
-    "/assets/flyers/beitgomla-2533/p2.webp",
-    "/assets/flyers/beitgomla-2533/p3.webp",
-    "/assets/flyers/beitgomla-2533/p4.webp",
-    "/assets/flyers/beitgomla-2533/p5.webp",
-    "/assets/flyers/beitgomla-2533/p6.webp",
-    "/assets/flyers/beitgomla-2533/p7.webp",
-    "/assets/flyers/beitgomla-2533/p8.webp",
-    "/assets/flyers/beitgomla-2533/p9.webp",
-    "/assets/flyers/beitgomla-2533/p10.webp",
-    "/assets/flyers/beitgomla-2533/p11.webp",
-    "/assets/flyers/beitgomla-2533/p12.webp",
-    "/assets/flyers/beitgomla-2533/p13.webp",
-    "/assets/flyers/beitgomla-2533/p14.webp",
-    "/assets/flyers/beitgomla-2533/p15.webp",
-    "/assets/flyers/beitgomla-2533/p16.webp",
-    "/assets/flyers/beitgomla-2533/p17.webp",
-    "/assets/flyers/beitgomla-2533/p18.webp",
-    "/assets/flyers/beitgomla-2533/p19.webp",
-    "/assets/flyers/beitgomla-2533/p20.webp",
-    "/assets/flyers/beitgomla-2533/p21.webp",
-    "/assets/flyers/beitgomla-2533/p22.webp",
-    "/assets/flyers/beitgomla-2533/p23.webp",
-    "/assets/flyers/beitgomla-2533/p24.webp"
-   ]
-  },
-  {
    "id": "hyperone-2641",
    "store": "hyperone",
    "title": "عروض الشتاء من هايبر وان من 20 ديسمبر حتى 31 ديسمبر 2026",
@@ -1472,7 +1439,9 @@
     "/assets/flyers/seoudi-2874/p17.webp",
     "/assets/flyers/seoudi-2874/p18.webp",
     "/assets/flyers/seoudi-2874/p19.webp",
-    "/assets/flyers/seoudi-2874/p20.webp"
+    "/assets/flyers/seoudi-2874/p20.webp",
+    "/assets/flyers/seoudi-2874/p21.webp",
+    "/assets/flyers/seoudi-2874/p22.webp"
    ]
   }
  ]

@@ -10,22 +10,16 @@ Sitemap: https://alawfaar.com/sitemap.xml
 
 ## Supermarket pages
 - [كازيون](https://alawfaar.com/kazyon/)
-- [كارفور](https://alawfaar.com/carrefour/)
 - [بيم](https://alawfaar.com/bim/)
 - [العثيم](https://alawfaar.com/othaim/)
 - [أولاد رجب](https://alawfaar.com/awlad-ragab/)
 - [الفرجاني](https://alawfaar.com/alfarjani/)
 - [الهواري](https://alawfaar.com/hawary/)
 - [بنده](https://alawfaar.com/panda/)
-- [سوبيكو](https://alawfaar.com/supeco/)
-- [خير زمان](https://alawfaar.com/kheirzaman/)
-- [هايبر وان](https://alawfaar.com/hyperone/)
 - [الراية](https://alawfaar.com/rayah/)
 - [سبينيس](https://alawfaar.com/spinneys/)
 - [بيت الجملة](https://alawfaar.com/beitgomla/)
 - [سعودي](https://alawfaar.com/seoudi/)
-- [هايبر النسر](https://alawfaar.com/hypernasr/)
-- [فتح الله](https://alawfaar.com/fathalla/)
 - [المحلاوي](https://alawfaar.com/mahlawy/)
 
 ## Category pages
