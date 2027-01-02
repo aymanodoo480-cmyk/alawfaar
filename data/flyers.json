@@ -1447,6 +1447,39 @@
     "/assets/flyers/seoudi-2874/p25.webp",
     "/assets/flyers/seoudi-2874/p26.webp"
    ]
+  },
+  {
+   "id": "bim-2961",
+   "store": "bim",
+   "title": "عروض نهاية الأسبوع من بيم من ٣١ ديسمبر ٢٠٢٦ حتى ٢ يناير ٢٠٢٧",
+   "valid_from": "2026-12-31",
+   "valid_to": "2027-01-02",
+   "pages": [
+    "/assets/flyers/bim-2961/p1.webp",
+    "/assets/flyers/bim-2961/p2.webp"
+   ]
+  },
+  {
+   "id": "kazyon-2957",
+   "store": "kazyon",
+   "title": "عروض فريش كازيون من كازيون ماركت من ٣١ ديسمبر ٢٠٢٦ حتى ٢ يناير ٢٠٢٧",
+   "valid_from": "2026-12-31",
+   "valid_to": "2027-01-02",
+   "pages": [
+    "/assets/flyers/kazyon-2957/p1.webp",
+    "/assets/flyers/kazyon-2957/p2.webp"
+   ]
+  },
+  {
+   "id": "bim-2960",
+   "store": "bim",
+   "title": "عروض نهاية الأسبوع من بيم من ١ يناير حتى ٣ يناير ٢٠٢٧",
+   "valid_from": "2027-01-01",
+   "valid_to": "2027-01-03",
+   "pages": [
+    "/assets/flyers/bim-2960/p1.webp",
+    "/assets/flyers/bim-2960/p2.webp"
+   ]
   }
  ]
 }
