@@ -214,19 +214,6 @@
  "fb_url": "https://www.facebook.com/profile.php?id=61575357581041",
  "flyers": [
   {
-   "id": "carrefour-2450",
-   "store": "carrefour",
-   "title": "عروض أسعار شير من كارفور",
-   "valid_from": "2026-12-01",
-   "valid_to": "2026-12-31",
-   "pages": [
-    "/assets/flyers/carrefour-2450/p1.webp",
-    "/assets/flyers/carrefour-2450/p2.webp",
-    "/assets/flyers/carrefour-2450/p3.webp",
-    "/assets/flyers/carrefour-2450/p4.webp"
-   ]
-  },
-  {
    "id": "elfar-2433",
    "store": "elfar",
    "title": "عروض عيد الشكر من محمود الفار ماركت من 25 نوفمبر حتى 10 ديسمبر 2026",
@@ -982,22 +969,6 @@
    ]
   },
   {
-   "id": "carrefour-2777",
-   "store": "carrefour",
-   "title": "عروض أكثر كل يوم من كارفور من ٢٨ ديسمبر حتى ٣١ ديسمبر ٢٠٢٦",
-   "valid_from": "2026-12-28",
-   "valid_to": "2026-12-31",
-   "pages": [
-    "/assets/flyers/carrefour-2777/p1.webp",
-    "/assets/flyers/carrefour-2777/p2.webp",
-    "/assets/flyers/carrefour-2777/p3.webp",
-    "/assets/flyers/carrefour-2777/p4.webp",
-    "/assets/flyers/carrefour-2777/p5.webp",
-    "/assets/flyers/carrefour-2777/p6.webp",
-    "/assets/flyers/carrefour-2777/p7.webp"
-   ]
-  },
-  {
    "id": "hyperone-2801",
    "store": "hyperone",
    "title": "عروض توفير الشتاء للدواجن من هايبر وان من ٢٧ ديسمبر حتى ٣١ ديسمبر ٢٠٢٦",
@@ -1479,6 +1450,31 @@
    "pages": [
     "/assets/flyers/bim-2960/p1.webp",
     "/assets/flyers/bim-2960/p2.webp"
+   ]
+  },
+  {
+   "id": "bim-2959",
+   "store": "bim",
+   "title": "عروض البيض لمدة ٤٨ ساعة من بيم من ١ يناير حتى ٢ يناير ٢٠٢٧",
+   "valid_from": "2027-01-01",
+   "valid_to": "2027-01-02",
+   "pages": [
+    "/assets/flyers/bim-2959/p1.webp",
+    "/assets/flyers/bim-2959/p2.webp",
+    "/assets/flyers/bim-2959/p3.webp",
+    "/assets/flyers/bim-2959/p4.webp"
+   ]
+  },
+  {
+   "id": "carrefour-2953",
+   "store": "carrefour",
+   "title": "عروض الفريش من كارفور من ١ يناير حتى ٣ يناير ٢٠٢٧",
+   "valid_from": "2027-01-01",
+   "valid_to": "2027-01-03",
+   "pages": [
+    "/assets/flyers/carrefour-2953/p1.webp",
+    "/assets/flyers/carrefour-2953/p2.webp",
+    "/assets/flyers/carrefour-2953/p3.webp"
    ]
   }
  ]
